@@ -1,0 +1,5770 @@
+{
+ "counts": {
+  "configurations": 2268,
+  "rooms": 324,
+  "plans": 84,
+  "rated_mw": 97.9362688821651,
+  "settings_mw": [
+   19.58725377643302,
+   39.17450755286604,
+   68.55538821751556,
+   97.9362688821651
+  ],
+  "person_days": 3873611,
+  "rooms_by_ceiling": {
+   "2.4": 60,
+   "2.7": 60,
+   "3.0": 60,
+   "3.3": 84,
+   "3.6": 60
+  },
+  "few_by_ceiling": {
+   "2.4": 54,
+   "2.7": 54,
+   "3.0": 54,
+   "3.3": 66,
+   "3.6": 42
+  },
+  "many_by_ceiling": {
+   "2.4": 6,
+   "2.7": 6,
+   "3.0": 6,
+   "3.3": 18,
+   "3.6": 18
+  }
+ },
+ "kinds": {
+  "classroom": {
+   "plans": 12,
+   "ceilings": [
+    2.4,
+    2.7,
+    3.0,
+    3.3,
+    3.6
+   ],
+   "fixtures": [
+    2,
+    4
+   ],
+   "day_h": [
+    9
+   ],
+   "area_m2": [
+    47.519999999999996,
+    89.10000000000001
+   ]
+  },
+  "dental": {
+   "plans": 6,
+   "ceilings": [
+    2.4,
+    2.7,
+    3.0,
+    3.3
+   ],
+   "fixtures": [
+    2,
+    3
+   ],
+   "day_h": [
+    9
+   ],
+   "area_m2": [
+    55.440000000000005,
+    82.60000000000001
+   ]
+  },
+  "exam": {
+   "plans": 6,
+   "ceilings": [
+    2.4,
+    2.7,
+    3.0,
+    3.3
+   ],
+   "fixtures": [
+    1,
+    1
+   ],
+   "day_h": [
+    9
+   ],
+   "area_m2": [
+    14.8,
+    19.27
+   ]
+  },
+  "hall": {
+   "plans": 6,
+   "ceilings": [
+    3.3,
+    3.6
+   ],
+   "fixtures": [
+    3,
+    8
+   ],
+   "day_h": [
+    9
+   ],
+   "area_m2": [
+    79.68,
+    147.66
+   ]
+  },
+  "infusion": {
+   "plans": 6,
+   "ceilings": [
+    2.4,
+    2.7,
+    3.0,
+    3.3
+   ],
+   "fixtures": [
+    2,
+    4
+   ],
+   "day_h": [
+    10
+   ],
+   "area_m2": [
+    52.36,
+    75.9
+   ]
+  },
+  "lobby": {
+   "plans": 6,
+   "ceilings": [
+    3.3,
+    3.6
+   ],
+   "fixtures": [
+    3,
+    10
+   ],
+   "day_h": [
+    12
+   ],
+   "area_m2": [
+    91.91,
+    171.98999999999998
+   ]
+  },
+  "office": {
+   "plans": 12,
+   "ceilings": [
+    2.4,
+    2.7,
+    3.0,
+    3.3,
+    3.6
+   ],
+   "fixtures": [
+    1,
+    8
+   ],
+   "day_h": [
+    10
+   ],
+   "area_m2": [
+    45.760000000000005,
+    152.55
+   ]
+  },
+  "restaurant": {
+   "plans": 6,
+   "ceilings": [
+    3.3,
+    3.6
+   ],
+   "fixtures": [
+    2,
+    4
+   ],
+   "day_h": [
+    10
+   ],
+   "area_m2": [
+    49.46999999999999,
+    77.44000000000001
+   ]
+  },
+  "shop": {
+   "plans": 6,
+   "ceilings": [
+    3.3,
+    3.6
+   ],
+   "fixtures": [
+    3,
+    8
+   ],
+   "day_h": [
+    10
+   ],
+   "area_m2": [
+    95.92000000000002,
+    143.59000000000003
+   ]
+  },
+  "waiting": {
+   "plans": 12,
+   "ceilings": [
+    2.4,
+    2.7,
+    3.0,
+    3.3,
+    3.6
+   ],
+   "fixtures": [
+    1,
+    2
+   ],
+   "day_h": [
+    9
+   ],
+   "area_m2": [
+    21.150000000000002,
+    39.95
+   ]
+  },
+  "ward": {
+   "plans": 6,
+   "ceilings": [
+    2.4,
+    2.7,
+    3.0,
+    3.3
+   ],
+   "fixtures": [
+    2,
+    3
+   ],
+   "day_h": [
+    12
+   ],
+   "area_m2": [
+    51.06,
+    76.8
+   ]
+  }
+ },
+ "m2_per_fixture": [
+  14.8,
+  20.9,
+  45.8
+ ],
+ "fix_z": {
+  "2.4": [
+   2.25
+  ],
+  "2.7": [
+   2.55
+  ],
+  "3.0": [
+   2.85
+  ],
+  "3.3": [
+   3.15
+  ],
+  "3.6": [
+   3.2
+  ]
+ },
+ "area_m2": [
+  14.8,
+  66.815,
+  171.98999999999998
+ ],
+ "by_aim": [
+  {
+   "ceiling": 2.4,
+   "tilt": 60,
+   "n": 60,
+   "check_median": 22.954506055270706,
+   "check_low": 19.74943713204696,
+   "check_high": 24.30070893237097,
+   "eye_sets": 0,
+   "conform_rated": 0,
+   "mw_median": 4.2665969568832445,
+   "bz_at_output": 0.04177900431428769,
+   "bz_rated": 0.9855293929576874,
+   "up_over_bz": 1.239856311988265,
+   "room_at_output": 0.040728646963066266,
+   "room_rated": 0.9341265559196472,
+   "acgih_median": 2.678563819351087,
+   "acgih_conform": 0
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 75,
+   "n": 60,
+   "check_median": 13.933524309329083,
+   "check_low": 12.744246169861391,
+   "check_high": 14.244316614726554,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 7.028822516992527,
+   "bz_at_output": 0.06406911372560559,
+   "bz_rated": 0.8879728615283966,
+   "up_over_bz": 1.7435559769079403,
+   "room_at_output": 0.06876883687878269,
+   "room_rated": 0.9303833544254303,
+   "acgih_median": 2.2349798498196676,
+   "acgih_conform": 0
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 90,
+   "n": 60,
+   "check_median": 7.221102607566214,
+   "check_low": 6.846270861340814,
+   "check_high": 7.328997723039724,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 13.56250932530266,
+   "bz_at_output": 0.09155282984333903,
+   "bz_rated": 0.6498513221740723,
+   "up_over_bz": 2.3557835760099017,
+   "room_at_output": 0.10877612181304391,
+   "room_rated": 0.7675086557865143,
+   "acgih_median": 1.1582869102675617,
+   "acgih_conform": 0
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 95,
+   "n": 60,
+   "check_median": 5.2332656254829555,
+   "check_low": 5.0741096941900405,
+   "check_high": 5.273669777482468,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 18.7141792406955,
+   "bz_at_output": 0.10402509788434045,
+   "bz_rated": 0.5453694760799408,
+   "up_over_bz": 2.707048979598758,
+   "room_at_output": 0.1321584386164968,
+   "room_rated": 0.6838532388210297,
+   "acgih_median": 0.8394317878268022,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 100,
+   "n": 60,
+   "check_median": 3.5051979164731106,
+   "check_low": 3.343151963601181,
+   "check_high": 3.5273864855957293,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 27.94029831316062,
+   "bz_at_output": 0.12093764334275017,
+   "bz_rated": 0.4234796315431595,
+   "up_over_bz": 3.2950962461583306,
+   "room_at_output": 0.1681055566952671,
+   "room_rated": 0.5859308242797852,
+   "acgih_median": 0.5622444500780077,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 105,
+   "n": 60,
+   "check_median": 2.1078049401371044,
+   "check_low": 2.068978768889934,
+   "check_high": 2.1153843093956484,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 46.46363001750638,
+   "bz_at_output": 0.14124719714144957,
+   "bz_rated": 0.2955673933029175,
+   "up_over_bz": 4.273538055821387,
+   "room_at_output": 0.2274141064454625,
+   "room_rated": 0.4778241515159607,
+   "acgih_median": 0.33809834927424864,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 110,
+   "n": 60,
+   "check_median": 1.1239150615953997,
+   "check_low": 1.1116029300458388,
+   "check_high": 1.2639455748403836,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 87.13849679103268,
+   "bz_at_output": 0.15656003833909526,
+   "bz_rated": 0.17621011286973953,
+   "up_over_bz": 6.025097422111736,
+   "room_at_output": 0.32307819759816164,
+   "room_rated": 0.36238980293273926,
+   "acgih_median": 0.18027940812452647,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 60,
+   "n": 60,
+   "check_median": 8.60732993174152,
+   "check_low": 8.166946760655465,
+   "check_high": 8.74680712230456,
+   "eye_sets": 0,
+   "conform_rated": 0,
+   "mw_median": 11.378241363476807,
+   "bz_at_output": 0.1009536082615547,
+   "bz_rated": 0.8784433305263519,
+   "up_over_bz": 1.2868176661913138,
+   "room_at_output": 0.1021746591530589,
+   "room_rated": 0.8843658566474915,
+   "acgih_median": 0.9983126976903269,
+   "acgih_conform": 32
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 75,
+   "n": 60,
+   "check_median": 5.10253727256028,
+   "check_low": 4.945896052278087,
+   "check_high": 5.129555401875257,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 19.19364107326319,
+   "bz_at_output": 0.15080544117800218,
+   "bz_rated": 0.7721303403377533,
+   "up_over_bz": 1.7622599372942767,
+   "room_at_output": 0.17201127937910277,
+   "room_rated": 0.8785008192062378,
+   "acgih_median": 0.8184625607959448,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 90,
+   "n": 60,
+   "check_median": 2.630225777051159,
+   "check_low": 2.588880256306192,
+   "check_high": 2.6387409000444864,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 37.234928812243,
+   "bz_at_output": 0.20168959952537138,
+   "bz_rated": 0.5272978246212006,
+   "up_over_bz": 2.469157633381471,
+   "room_at_output": 0.2713885706412942,
+   "room_rated": 0.7118346691131592,
+   "acgih_median": 0.4218962468992652,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 95,
+   "n": 60,
+   "check_median": 1.8935922830575969,
+   "check_low": 1.8733703510780781,
+   "check_high": 2.026541657519836,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 51.719828960437354,
+   "bz_at_output": 0.22372422998914754,
+   "bz_rated": 0.4240248501300812,
+   "up_over_bz": 2.934799547132974,
+   "room_at_output": 0.3329245674415131,
+   "room_rated": 0.6296673119068146,
+   "acgih_median": 0.30373798490983017,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 100,
+   "n": 60,
+   "check_median": 1.2660794823375885,
+   "check_low": 1.256649804309183,
+   "check_high": 1.6126359471850666,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 77.35396619427563,
+   "bz_at_output": 0.2417002746450035,
+   "bz_rated": 0.3060687482357025,
+   "up_over_bz": 3.691045172558041,
+   "room_at_output": 0.42450277112784607,
+   "room_rated": 0.5352030098438263,
+   "acgih_median": 0.20308301535743167,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 105,
+   "n": 60,
+   "check_median": 0.7605371640566364,
+   "check_low": 0.7584462642860889,
+   "check_high": 1.1871155465898888,
+   "eye_sets": 60,
+   "conform_rated": 56,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.18962612003087997,
+   "bz_rated": 0.18962612003087997,
+   "up_over_bz": 4.988958750859943,
+   "room_at_output": 0.4321885108947754,
+   "room_rated": 0.4321885108947754,
+   "acgih_median": 0.12199248366527762,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 110,
+   "n": 60,
+   "check_median": 0.405430543431865,
+   "check_low": 0.40334562486833603,
+   "check_high": 0.8066631746833196,
+   "eye_sets": 60,
+   "conform_rated": 60,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.10505880042910576,
+   "bz_rated": 0.10505880042910576,
+   "up_over_bz": 7.382852454414669,
+   "room_at_output": 0.3256520479917526,
+   "room_rated": 0.3256520479917526,
+   "acgih_median": 0.06503229728209997,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 60,
+   "n": 60,
+   "check_median": 4.448108429929441,
+   "check_low": 4.300162338489896,
+   "check_high": 4.545706592356852,
+   "eye_sets": 0,
+   "conform_rated": 0,
+   "mw_median": 22.01751115166919,
+   "bz_at_output": 0.1775754765376939,
+   "bz_rated": 0.7863836884498596,
+   "up_over_bz": 1.330078240045311,
+   "room_at_output": 0.1869477637745525,
+   "room_rated": 0.8325349688529968,
+   "acgih_median": 0.5128991370670857,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 75,
+   "n": 60,
+   "check_median": 2.6066489168845006,
+   "check_low": 2.5729215822109732,
+   "check_high": 2.616896718242991,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 37.57171461718856,
+   "bz_at_output": 0.25996608214618033,
+   "bz_rated": 0.6760746240615845,
+   "up_over_bz": 1.8435799197693554,
+   "room_at_output": 0.3203055830967737,
+   "room_rated": 0.8319604694843292,
+   "acgih_median": 0.41811444652882934,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 90,
+   "n": 60,
+   "check_median": 1.3444213318668736,
+   "check_low": 1.3361205151141367,
+   "check_high": 1.7608785762895867,
+   "eye_sets": 60,
+   "conform_rated": 0,
+   "mw_median": 72.84641099197273,
+   "bz_at_output": 0.3172425550867612,
+   "bz_rated": 0.42590753734111786,
+   "up_over_bz": 2.6887228437987383,
+   "room_at_output": 0.49486822796990837,
+   "room_rated": 0.6630636751651764,
+   "acgih_median": 0.215649287264556,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 95,
+   "n": 60,
+   "check_median": 0.9680041182082365,
+   "check_low": 0.9636121626518289,
+   "check_high": 1.4595203025882166,
+   "eye_sets": 60,
+   "conform_rated": 54,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.31747083365917206,
+   "bz_rated": 0.31747083365917206,
+   "up_over_bz": 3.285986272985464,
+   "room_at_output": 0.582644522190094,
+   "room_rated": 0.582644522190094,
+   "acgih_median": 0.15527081667983522,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 100,
+   "n": 60,
+   "check_median": 0.6468152950464747,
+   "check_low": 0.64438948837137,
+   "check_high": 1.1660670687642793,
+   "eye_sets": 60,
+   "conform_rated": 56,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.21145764738321304,
+   "bz_rated": 0.21145764738321304,
+   "up_over_bz": 4.287977165242076,
+   "room_at_output": 0.4908343106508255,
+   "room_rated": 0.4908343106508255,
+   "acgih_median": 0.10375114858888433,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 105,
+   "n": 60,
+   "check_median": 0.3883595479293659,
+   "check_low": 0.38709562123398167,
+   "check_high": 0.8740684482118662,
+   "eye_sets": 60,
+   "conform_rated": 60,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.12591954320669174,
+   "bz_rated": 0.12591954320669174,
+   "up_over_bz": 6.074781011742351,
+   "room_at_output": 0.3942839205265045,
+   "room_rated": 0.3942839205265045,
+   "acgih_median": 0.06229405747159472,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 110,
+   "n": 60,
+   "check_median": 0.21115483619610695,
+   "check_low": 0.2067201170439407,
+   "check_high": 0.5498968337295762,
+   "eye_sets": 60,
+   "conform_rated": 60,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.06277992576360703,
+   "bz_rated": 0.06277992576360703,
+   "up_over_bz": 9.359026674345731,
+   "room_at_output": 0.29568009078502655,
+   "room_rated": 0.29568009078502655,
+   "acgih_median": 0.03386988055665835,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 60,
+   "n": 84,
+   "check_median": 2.7105577002898213,
+   "check_low": 2.647686018927421,
+   "check_high": 2.922000448192482,
+   "eye_sets": 0,
+   "conform_rated": 0,
+   "mw_median": 36.13140994424044,
+   "bz_at_output": 0.283366414709737,
+   "bz_rated": 0.7751711905002594,
+   "up_over_bz": 1.3604170173508687,
+   "room_at_output": 0.316068066323008,
+   "room_rated": 0.8584649562835693,
+   "acgih_median": 0.31170812488299615,
+   "acgih_conform": 84
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 75,
+   "n": 84,
+   "check_median": 1.5815631291502594,
+   "check_low": 1.5671182293810209,
+   "check_high": 2.024946343473684,
+   "eye_sets": 80,
+   "conform_rated": 0,
+   "mw_median": 61.92371787994695,
+   "bz_at_output": 0.3927702413015557,
+   "bz_rated": 0.6173063516616821,
+   "up_over_bz": 1.9066678840879892,
+   "room_at_output": 0.5196060730434393,
+   "room_rated": 0.8350014388561249,
+   "acgih_median": 0.2536748681126473,
+   "acgih_conform": 84
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 90,
+   "n": 84,
+   "check_median": 0.8135315126993494,
+   "check_low": 0.8100958178732175,
+   "check_high": 1.4375405467609668,
+   "eye_sets": 81,
+   "conform_rated": 68,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.37069670855998993,
+   "bz_rated": 0.37188495695590973,
+   "up_over_bz": 2.8128505344633856,
+   "room_at_output": 0.6491552293300629,
+   "room_rated": 0.6523865163326263,
+   "acgih_median": 0.1304878091494965,
+   "acgih_conform": 84
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 95,
+   "n": 84,
+   "check_median": 0.5858529817871844,
+   "check_low": 0.5834939245686375,
+   "check_high": 1.1867579762002343,
+   "eye_sets": 83,
+   "conform_rated": 72,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.2840910255908966,
+   "bz_rated": 0.2840910255908966,
+   "up_over_bz": 3.4682471504114796,
+   "room_at_output": 0.5693128705024719,
+   "room_rated": 0.5693128705024719,
+   "acgih_median": 0.09397260737360234,
+   "acgih_conform": 84
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 100,
+   "n": 84,
+   "check_median": 0.39170235094853584,
+   "check_low": 0.3899357994211758,
+   "check_high": 0.9150251498121428,
+   "eye_sets": 84,
+   "conform_rated": 84,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.19614682346582413,
+   "bz_rated": 0.19614682346582413,
+   "up_over_bz": 4.569778990021451,
+   "room_at_output": 0.4756883829832077,
+   "room_rated": 0.4756883829832077,
+   "acgih_median": 0.06283025328421901,
+   "acgih_conform": 84
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 105,
+   "n": 84,
+   "check_median": 0.27193888303872965,
+   "check_low": 0.23466439761168562,
+   "check_high": 0.640149829807279,
+   "eye_sets": 84,
+   "conform_rated": 84,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.11491847410798073,
+   "bz_rated": 0.11491847410798073,
+   "up_over_bz": 6.597251287340156,
+   "room_at_output": 0.3796638399362564,
+   "room_rated": 0.3796638399362564,
+   "acgih_median": 0.04361982729431168,
+   "acgih_conform": 84
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 110,
+   "n": 84,
+   "check_median": 0.16657251610261728,
+   "check_low": 0.11312073736055353,
+   "check_high": 0.3922128490019953,
+   "eye_sets": 84,
+   "conform_rated": 84,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.05711081251502037,
+   "bz_rated": 0.05711081251502037,
+   "up_over_bz": 10.425380238139736,
+   "room_at_output": 0.28585612773895264,
+   "room_rated": 0.28585612773895264,
+   "acgih_median": 0.02671874026687206,
+   "acgih_conform": 84
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 60,
+   "n": 60,
+   "check_median": 2.5255444007283643,
+   "check_low": 2.476790971992719,
+   "check_high": 2.766172672064815,
+   "eye_sets": 0,
+   "conform_rated": 0,
+   "mw_median": 38.77828521562086,
+   "bz_at_output": 0.3199560093309281,
+   "bz_rated": 0.8110231757164001,
+   "up_over_bz": 1.203514279205511,
+   "room_at_output": 0.3372821523012952,
+   "room_rated": 0.8542923927307129,
+   "acgih_median": 0.2912938640425456,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 75,
+   "n": 60,
+   "check_median": 1.4713062099855923,
+   "check_low": 1.455935647225384,
+   "check_high": 1.9037185886054924,
+   "eye_sets": 57,
+   "conform_rated": 0,
+   "mw_median": 66.56416473340516,
+   "bz_at_output": 0.43980136106582335,
+   "bz_rated": 0.6627527475357056,
+   "up_over_bz": 1.7754726290553933,
+   "room_at_output": 0.6043952006770924,
+   "room_rated": 0.892280638217926,
+   "acgih_median": 0.23597458460724763,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 90,
+   "n": 60,
+   "check_median": 0.7568834196494669,
+   "check_low": 0.7529193034930614,
+   "check_high": 1.381278953612237,
+   "eye_sets": 57,
+   "conform_rated": 44,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.38505859673023224,
+   "bz_rated": 0.3898196965456009,
+   "up_over_bz": 2.847427424126732,
+   "room_at_output": 0.7240752430656006,
+   "room_rated": 0.7442799210548401,
+   "acgih_median": 0.12139044794616136,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 95,
+   "n": 60,
+   "check_median": 0.5448164697272689,
+   "check_low": 0.5438056457411299,
+   "check_high": 1.12818470757155,
+   "eye_sets": 59,
+   "conform_rated": 49,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.29109714925289154,
+   "bz_rated": 0.29109714925289154,
+   "up_over_bz": 3.5888187154044853,
+   "room_at_output": 0.6693918704986572,
+   "room_rated": 0.6693918704986572,
+   "acgih_median": 0.08739022552069342,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 100,
+   "n": 60,
+   "check_median": 0.36517266652916686,
+   "check_low": 0.363180721149566,
+   "check_high": 0.8787693514206006,
+   "eye_sets": 59,
+   "conform_rated": 60,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.1904669851064682,
+   "bz_rated": 0.1904669851064682,
+   "up_over_bz": 4.8669294124146685,
+   "room_at_output": 0.5859349370002747,
+   "room_rated": 0.5859349370002747,
+   "acgih_median": 0.058452813220476005,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 105,
+   "n": 60,
+   "check_median": 0.27363677275082543,
+   "check_low": 0.217342577954996,
+   "check_high": 0.6107757559427129,
+   "eye_sets": 60,
+   "conform_rated": 60,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.11067073419690132,
+   "bz_rated": 0.11067073419690132,
+   "up_over_bz": 7.306111154345702,
+   "room_at_output": 0.49411754310131073,
+   "room_rated": 0.49411754310131073,
+   "acgih_median": 0.04389217398919701,
+   "acgih_conform": 60
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 110,
+   "n": 60,
+   "check_median": 0.1662234292616931,
+   "check_low": 0.10033304899241202,
+   "check_high": 0.3732270738281316,
+   "eye_sets": 60,
+   "conform_rated": 60,
+   "mw_median": 97.9362688821651,
+   "bz_at_output": 0.056540729478001595,
+   "bz_rated": 0.056540729478001595,
+   "up_over_bz": 12.209142123842076,
+   "room_at_output": 0.39919471740722656,
+   "room_rated": 0.39919471740722656,
+   "acgih_median": 0.02666274567153623,
+   "acgih_conform": 60
+  }
+ ],
+ "best_any_output": {
+  "2.4": 110,
+  "2.7": 105,
+  "3.0": 95,
+  "3.3": 90,
+  "3.6": 90
+ },
+ "best_any_output_gain": {
+  "2.4": 7.932455941665258,
+  "2.7": 4.22989921842902,
+  "3.0": 3.116616697767658,
+  "3.3": 2.053846302418461,
+  "3.6": 2.146793828624474
+ },
+ "table": {
+  "few|2.4": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 54,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 19.74943713204696,
+     "check_high": 24.30070893237097
+    },
+    {
+     "tilt": 75,
+     "n": 54,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 12.953068579451154,
+     "check_high": 14.244316614726554
+    },
+    {
+     "tilt": 90,
+     "n": 54,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 6.846270861340814,
+     "check_high": 7.328997723039724
+    },
+    {
+     "tilt": 95,
+     "n": 54,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 5.0741096941900405,
+     "check_high": 5.273669777482468
+    },
+    {
+     "tilt": 100,
+     "n": 54,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 3.3870056851995693,
+     "check_high": 3.5273864855957293,
+     "bz": 0.08296064138412476,
+     "room": 0.11617208123207093,
+     "limit_median": 0.1400373395517968,
+     "limit_high": 0.36667723547970543,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.36222361033905803,
+     "up_over_bz": 3.3415784263065347,
+     "margin": 1.4174800579459512,
+     "each_well_mixed": 1.095735070180893,
+     "room_share_of_default_rated": 0.13134769184736114,
+     "ozone_ppb_2ach": 0.17587898970492385,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2,
+     "limit_high_reflecting_room": 0.3746705688967764
+    },
+    {
+     "tilt": 105,
+     "n": 54,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 2.068978768889934,
+     "check_high": 2.1153843093956484,
+     "bz": 0.11369137167930604,
+     "room": 0.18925838470458986,
+     "limit_median": 0.19249681739787844,
+     "limit_high": 0.4795065194779311,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.7244472206781161,
+     "up_over_bz": 4.3584363488751805,
+     "margin": 1.1818183527674144,
+     "each_well_mixed": 1.7850850845336916,
+     "room_share_of_default_rated": 0.21398129163278876,
+     "ozone_ppb_2ach": 0.28652816702607076,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.4932445385033602
+    },
+    {
+     "tilt": 110,
+     "n": 54,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 1.1116029300458388,
+     "check_high": 1.1270337931380303,
+     "bz": 0.11795115172863006,
+     "room": 0.25236933380365373,
+     "limit_median": 0.2016346946327297,
+     "limit_high": 0.40509033976730446,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 1.2677826361867028,
+     "up_over_bz": 6.1608845262193475,
+     "margin": 1.2675497729254586,
+     "each_well_mixed": 2.380347556436062,
+     "room_share_of_default_rated": 0.2853364520684435,
+     "ozone_ppb_2ach": 0.3820751336392328,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.4242321422226939
+    }
+   ],
+   "best": 110,
+   "best_by_breathing_zone": 110
+  },
+  "few|2.7": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 54,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 8.185555394279294,
+     "check_high": 8.74680712230456
+    },
+    {
+     "tilt": 75,
+     "n": 54,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 4.9533417191811,
+     "check_high": 5.129555401875257
+    },
+    {
+     "tilt": 90,
+     "n": 54,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.5976834537600055,
+     "check_high": 2.6387409000444864,
+     "bz": 0.1043604850769043,
+     "room": 0.14015339612960817,
+     "limit_median": 0.13791128696625815,
+     "limit_high": 0.3299389911006909,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.3219765425236071,
+     "up_over_bz": 2.499420307208516,
+     "margin": 1.894843104874641,
+     "each_well_mixed": 1.3219268322944644,
+     "room_share_of_default_rated": 0.16512745850348717,
+     "ozone_ppb_2ach": 0.2121855565774652,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2,
+     "limit_high_reflecting_room": 0.33898199576805776
+    },
+    {
+     "tilt": 95,
+     "n": 54,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.8815095124873809,
+     "check_high": 1.8987612665761386,
+     "bz": 0.16401167511940004,
+     "room": 0.2488642454147339,
+     "limit_median": 0.21485577145754714,
+     "limit_high": 0.4593443001194351,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.6439530850472142,
+     "up_over_bz": 2.9856795145987993,
+     "margin": 1.3166478819678156,
+     "each_well_mixed": 2.34728756275177,
+     "room_share_of_default_rated": 0.2932095938632894,
+     "ozone_ppb_2ach": 0.37676859700726706,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.4758740223753013
+    },
+    {
+     "tilt": 100,
+     "n": 54,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 1.256649804309183,
+     "check_high": 1.2698610292702366,
+     "bz": 0.20671159029006958,
+     "room": 0.3718008577823639,
+     "limit_median": 0.2664572020888686,
+     "limit_high": 0.49895188618521535,
+     "limit_high_who": "staff: nurse",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W01",
+     "mw_m3": 1.1269178988326245,
+     "up_over_bz": 3.762731369465131,
+     "margin": 1.1249824946532927,
+     "each_well_mixed": 3.5068256906032564,
+     "room_share_of_default_rated": 0.43805239409427554,
+     "ozone_ppb_2ach": 0.5628887641907363,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.5193731983235543
+    },
+    {
+     "tilt": 105,
+     "n": 54,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.7584462642860889,
+     "check_high": 0.7614500508639067,
+     "bz": 0.18586084246635437,
+     "room": 0.4287034422159195,
+     "limit_median": 0.26307424737508905,
+     "limit_high": 0.46910266389237393,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 1.6098827126180355,
+     "up_over_bz": 5.125184643385864,
+     "margin": 1.3132837785819902,
+     "each_well_mixed": 4.043530866980553,
+     "room_share_of_default_rated": 0.50509450230765,
+     "ozone_ppb_2ach": 0.6490365628324812,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.5077247658853135
+    },
+    {
+     "tilt": 110,
+     "n": 54,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.40334562486833603,
+     "check_high": 0.4727596074315288,
+     "bz": 0.09855488687753677,
+     "room": 0.32300250232219696,
+     "limit_median": 0.15477910356805155,
+     "limit_high": 0.3009660730507753,
+     "limit_high_who": "staff: nurse",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.6098827126180355,
+     "up_over_bz": 7.618421454983391,
+     "margin": 2.115239932262684,
+     "each_well_mixed": 3.046559601902962,
+     "room_share_of_default_rated": 0.3805586148580202,
+     "ozone_ppb_2ach": 0.4890103816518982,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.33199304434442867
+    }
+   ],
+   "best": 105,
+   "best_by_breathing_zone": 100
+  },
+  "few|3.0": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 54,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 4.345455130359257,
+     "check_high": 4.545706592356852,
+     "bz": 0.15216507315635683,
+     "room": 0.1638543248176575,
+     "limit_median": 0.2579276140696206,
+     "limit_high": 0.47187950740395634,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W05",
+     "mw_m3": 0.2897788882712464,
+     "up_over_bz": 1.3321932827013097,
+     "margin": 1.099939008031666,
+     "each_well_mixed": 1.5454739916801454,
+     "room_share_of_default_rated": 0.20000000000000004,
+     "ozone_ppb_2ach": 0.2480676321029555,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 54,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.5795826124055092,
+     "check_high": 2.616896718242991,
+     "bz": 0.13002549409866335,
+     "room": 0.16170910000801086,
+     "limit_median": 0.16303231782601668,
+     "limit_high": 0.3315156240584228,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.2897788882712464,
+     "up_over_bz": 1.8443928143006652,
+     "margin": 1.910660044450301,
+     "each_well_mixed": 1.5252402312755586,
+     "room_share_of_default_rated": 0.19738154630702134,
+     "ozone_ppb_2ach": 0.24481986406601314,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 90,
+     "n": 54,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 1.3361205151141367,
+     "check_high": 1.3463093181721038,
+     "bz": 0.2892688140273094,
+     "room": 0.45755972564220426,
+     "limit_median": 0.32943181094564383,
+     "limit_high": 0.6215760581913424,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.0142261089493623,
+     "up_over_bz": 2.7483604933045376,
+     "margin": 1.061101939419845,
+     "each_well_mixed": 4.315703332257271,
+     "room_share_of_default_rated": 0.5584957567051,
+     "ozone_ppb_2ach": 0.6927235995269123,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6703160518551505
+    },
+    {
+     "tilt": 95,
+     "n": 54,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.9636121626518289,
+     "check_high": 0.9687651149080215,
+     "bz": 0.3107844740152359,
+     "room": 0.576405256986618,
+     "limit_median": 0.3523507498209215,
+     "limit_high": 0.7275646390898036,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.4488944413562321,
+     "up_over_bz": 3.3715919117759565,
+     "margin": 1.0322419589757255,
+     "each_well_mixed": 5.436654383897782,
+     "room_share_of_default_rated": 0.7035581851477658,
+     "ozone_ppb_2ach": 0.872650065181295,
+     "fail_with_reflection": 15,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.7885824402914247
+    },
+    {
+     "tilt": 100,
+     "n": 54,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.64438948837137,
+     "check_high": 0.7282170812602824,
+     "bz": 0.20729686319828033,
+     "room": 0.4882834702730179,
+     "limit_median": 0.24656829034957042,
+     "limit_high": 0.5344124678291815,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.4488944413562321,
+     "up_over_bz": 4.41441074648435,
+     "margin": 1.3732168960790634,
+     "each_well_mixed": 4.605489691615105,
+     "room_share_of_default_rated": 0.595997048984085,
+     "ozone_ppb_2ach": 0.7392378834091556,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.587510495422334
+    },
+    {
+     "tilt": 105,
+     "n": 54,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.38709562123398167,
+     "check_high": 0.5268450991260588,
+     "bz": 0.11914871633052826,
+     "room": 0.39122723042964935,
+     "limit_median": 0.17336083480502423,
+     "limit_high": 0.34298659128912373,
+     "limit_high_who": "staff: nurse",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.4488944413562321,
+     "up_over_bz": 6.310658609317654,
+     "margin": 1.8980911119014299,
+     "each_well_mixed": 3.690055237412453,
+     "room_share_of_default_rated": 0.47753055143954243,
+     "ozone_ppb_2ach": 0.5922993657621293,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.3774400412803154
+    },
+    {
+     "tilt": 110,
+     "n": 54,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.2067201170439407,
+     "check_high": 0.3371976865009082,
+     "bz": 0.060051046311855316,
+     "room": 0.2932324707508087,
+     "limit_median": 0.10869477686110698,
+     "limit_high": 0.20874759244925312,
+     "limit_high_who": "staff: nurse",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.4488944413562321,
+     "up_over_bz": 9.82660220258214,
+     "margin": 2.9656193978581955,
+     "each_well_mixed": 2.765768664121628,
+     "room_share_of_default_rated": 0.35791849995674824,
+     "ozone_ppb_2ach": 0.4439399738505615,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.23633823549067595
+    }
+   ],
+   "best": 95,
+   "best_by_breathing_zone": 95
+  },
+  "few|3.3": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 66,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.647686018927421,
+     "check_high": 2.917808557907573,
+     "bz": 0.14162039160728454,
+     "room": 0.1570343852043152,
+     "limit_median": 0.1820720912261714,
+     "limit_high": 0.3547111816363966,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W05",
+     "mw_m3": 0.2622089781629337,
+     "up_over_bz": 1.3810441671687779,
+     "margin": 1.7136148245399672,
+     "each_well_mixed": 1.481148321247101,
+     "room_share_of_default_rated": 0.2,
+     "ozone_ppb_2ach": 0.23774256883196973,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 66,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.5671182293810209,
+     "check_high": 1.7107314856301306,
+     "bz": 0.23309503793716432,
+     "room": 0.30900753736495973,
+     "limit_median": 0.2387800088294663,
+     "limit_high": 0.49214323378607594,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.5244179563258674,
+     "up_over_bz": 1.9483736928646644,
+     "margin": 1.4613631776813591,
+     "each_well_mixed": 2.9145590924263,
+     "room_share_of_default_rated": 0.39355398113975415,
+     "ozone_ppb_2ach": 0.46782267225106844,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4
+    },
+    {
+     "tilt": 90,
+     "n": 66,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.8100958178732175,
+     "check_high": 0.9402214116069594,
+     "bz": 0.33758580684661865,
+     "room": 0.6127599477767944,
+     "limit_median": 0.33969819596560846,
+     "limit_high": 0.7567081170632867,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.3110448908146686,
+     "up_over_bz": 2.982817108063222,
+     "margin": 1.0635792672396933,
+     "each_well_mixed": 5.779551827430725,
+     "room_share_of_default_rated": 0.780414998892811,
+     "ozone_ppb_2ach": 0.9276893329588785,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.822161944510181
+    },
+    {
+     "tilt": 95,
+     "n": 66,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.5834939245686375,
+     "check_high": 0.7401378302907163,
+     "bz": 0.23657336831092834,
+     "room": 0.5368184149265289,
+     "limit_median": 0.2501359388724662,
+     "limit_high": 0.5935645076701986,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.3110448908146686,
+     "up_over_bz": 3.715687172242457,
+     "margin": 1.3510996993724982,
+     "each_well_mixed": 5.063271289587021,
+     "room_share_of_default_rated": 0.6836953756695798,
+     "ozone_ppb_2ach": 0.8127174745511223,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.6510128526918563
+    },
+    {
+     "tilt": 100,
+     "n": 66,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.3899357994211758,
+     "check_high": 0.6033475850874412,
+     "bz": 0.14988026767969131,
+     "room": 0.45164358615875244,
+     "limit_median": 0.19457352015103363,
+     "limit_high": 0.3810752194797425,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.3110448908146686,
+     "up_over_bz": 4.994435145989508,
+     "margin": 1.6574194124852148,
+     "each_well_mixed": 4.259902304649353,
+     "room_share_of_default_rated": 0.5752161675560744,
+     "ozone_ppb_2ach": 0.6837668465423091,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.4313495681388452
+    },
+    {
+     "tilt": 105,
+     "n": 66,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.23466439761168562,
+     "check_high": 0.44445153113621194,
+     "bz": 0.08744494616985321,
+     "room": 0.3599589318037033,
+     "limit_median": 0.13507523432677715,
+     "limit_high": 0.25496110088596474,
+     "limit_high_who": "staff: nurse",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W00",
+     "mw_m3": 1.3110448908146686,
+     "up_over_bz": 7.393361631115857,
+     "margin": 2.249964124194969,
+     "each_well_mixed": 3.39513264477253,
+     "room_share_of_default_rated": 0.4584460038295,
+     "ozone_ppb_2ach": 0.5449606531058818,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.2864869032764262
+    },
+    {
+     "tilt": 110,
+     "n": 66,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.11312073736055353,
+     "check_high": 0.25009965506005405,
+     "bz": 0.04322642274200916,
+     "room": 0.26913610100746155,
+     "limit_median": 0.07927119827429158,
+     "limit_high": 0.13181126567494927,
+     "limit_high_who": "staff: nurse",
+     "limit_high_kind": "infusion",
+     "limit_high_plan": "v2I04",
+     "mw_m3": 1.3110448908146686,
+     "up_over_bz": 11.943765886292166,
+     "margin": 3.9984061543782596,
+     "each_well_mixed": 2.5384917047023774,
+     "room_share_of_default_rated": 0.3427734641139804,
+     "ozone_ppb_2ach": 0.4074592194294534,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.1560094497633257
+    }
+   ],
+   "best": 90,
+   "best_by_breathing_zone": 90
+  },
+  "few|3.6": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 42,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.476790971992719,
+     "check_high": 2.766172672064815,
+     "bz": 0.14969265460968018,
+     "room": 0.1536218225955963,
+     "limit_median": 0.17615058161275488,
+     "limit_high": 0.33081210636747693,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.24035822998268921,
+     "up_over_bz": 1.2303260593476595,
+     "margin": 1.8075516581066287,
+     "each_well_mixed": 1.4489610307216645,
+     "room_share_of_default_rated": 0.2,
+     "ozone_ppb_2ach": 0.23257611181785037,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 42,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.462092791244967,
+     "check_high": 1.647214322171522,
+     "bz": 0.23689826726913454,
+     "room": 0.31797542572021487,
+     "limit_median": 0.2254049538329735,
+     "limit_high": 0.47110329614105534,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.48071645996537843,
+     "up_over_bz": 1.8794169630469788,
+     "margin": 1.517713855659202,
+     "each_well_mixed": 2.9991442153930667,
+     "room_share_of_default_rated": 0.41397168754763863,
+     "ozone_ppb_2ach": 0.4813996274625191,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4
+    },
+    {
+     "tilt": 90,
+     "n": 42,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.7529193034930614,
+     "check_high": 0.8926221523834834,
+     "bz": 0.34311994910240173,
+     "room": 0.6692782342433929,
+     "limit_median": 0.3189363813367239,
+     "limit_high": 0.5315578766989527,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 1.2017911499134462,
+     "up_over_bz": 3.0434375106155693,
+     "margin": 1.1202948496514407,
+     "each_well_mixed": 6.312632305383683,
+     "room_share_of_default_rated": 0.8713322403487462,
+     "ozone_ppb_2ach": 1.0132553228092402,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.5756266776191113
+    },
+    {
+     "tilt": 95,
+     "n": 42,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.5438056457411299,
+     "check_high": 0.7190794244752258,
+     "bz": 0.25713369250297546,
+     "room": 0.6041715443134308,
+     "limit_median": 0.24397918570645194,
+     "limit_high": 0.3852079090063736,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 1.2017911499134462,
+     "up_over_bz": 3.8092416638838484,
+     "margin": 1.3906669638472637,
+     "each_well_mixed": 5.698546005964279,
+     "room_share_of_default_rated": 0.7865699470366131,
+     "ozone_ppb_2ach": 0.9146868997727396,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.4254291083338642
+    },
+    {
+     "tilt": 100,
+     "n": 42,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.363180721149566,
+     "check_high": 0.5840067622098762,
+     "bz": 0.17634885758161545,
+     "room": 0.5302501022815704,
+     "limit_median": 0.19181872885943257,
+     "limit_high": 0.27681968300282395,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o07",
+     "mw_m3": 1.2017911499134462,
+     "up_over_bz": 5.224501545712382,
+     "margin": 1.7123089400814626,
+     "each_well_mixed": 5.001318964719773,
+     "room_share_of_default_rated": 0.6903317423559463,
+     "ozone_ppb_2ach": 0.8027733625079402,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.3087100094508084
+    },
+    {
+     "tilt": 105,
+     "n": 42,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.217342577954996,
+     "check_high": 0.4238431399440236,
+     "bz": 0.10410714894533157,
+     "room": 0.4488369822502136,
+     "limit_median": 0.13015134901358902,
+     "limit_high": 0.1977033719334089,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o09",
+     "mw_m3": 1.2017911499134462,
+     "up_over_bz": 8.041506915575578,
+     "margin": 2.359363419523715,
+     "each_well_mixed": 4.233430416584015,
+     "room_share_of_default_rated": 0.5843401343203174,
+     "ozone_ppb_2ach": 0.6795177820966992,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.2247856101810748
+    },
+    {
+     "tilt": 110,
+     "n": 42,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.10033304899241202,
+     "check_high": 0.2325667028644571,
+     "bz": 0.05118863098323345,
+     "room": 0.3600689023733139,
+     "limit_median": 0.07533795609842436,
+     "limit_high": 0.12300452914501137,
+     "limit_high_who": "staff: counter",
+     "limit_high_kind": "restaurant",
+     "limit_high_plan": "v2R02",
+     "mw_m3": 1.2017911499134462,
+     "up_over_bz": 13.689691257528604,
+     "margin": 4.299841669866271,
+     "each_well_mixed": 3.396169887185097,
+     "room_share_of_default_rated": 0.468773116071122,
+     "ozone_ppb_2ach": 0.5451271433027971,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.14635422611260285
+    }
+   ],
+   "best": 90,
+   "best_by_breathing_zone": 90
+  },
+  "many|2.4": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 6,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 20.820691327807292,
+     "check_high": 24.261090719111394
+    },
+    {
+     "tilt": 75,
+     "n": 6,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 12.744246169861391,
+     "check_high": 14.229688291275412
+    },
+    {
+     "tilt": 90,
+     "n": 6,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 6.9855237769849,
+     "check_high": 7.317516409626982
+    },
+    {
+     "tilt": 95,
+     "n": 6,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 5.110781084748166,
+     "check_high": 5.230834569993528
+    },
+    {
+     "tilt": 100,
+     "n": 6,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 3.343151963601181,
+     "check_high": 3.5123073337516235,
+     "bz": 0.1416830599308014,
+     "room": 0.18554524779319764,
+     "limit_median": 0.2225930150382876,
+     "limit_high": 0.25757312955311723,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o10",
+     "mw_m3": 0.45342264675838034,
+     "up_over_bz": 2.8223133679145604,
+     "margin": 1.4235656293378283,
+     "each_well_mixed": 1.7500627771854402,
+     "room_share_of_default_rated": 0.14567015922284485,
+     "ozone_ppb_2ach": 0.28090665485476746,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2,
+     "limit_high_reflecting_room": 0.2625345219020785
+    },
+    {
+     "tilt": 105,
+     "n": 6,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 2.0956010806411247,
+     "check_high": 2.1079396190162303,
+     "bz": 0.20883172750473022,
+     "room": 0.30466594696044924,
+     "limit_median": 0.3313953168300315,
+     "limit_high": 0.3898001943484813,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.9068452935167607,
+     "up_over_bz": 3.4792974591355863,
+     "margin": 1.1859922255110624,
+     "each_well_mixed": 2.8736092117309573,
+     "room_share_of_default_rated": 0.2391909118199173,
+     "ozone_ppb_2ach": 0.4612497114677242,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.39749210184480643
+    },
+    {
+     "tilt": 110,
+     "n": 6,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 1.1208297759858936,
+     "check_high": 1.2639455748403836,
+     "bz": 0.23560788333415983,
+     "room": 0.4054364532232284,
+     "limit_median": 0.39462768777056023,
+     "limit_high": 0.5398910435544487,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.586979263654331,
+     "up_over_bz": 4.59890575268949,
+     "margin": 1.1302475810731287,
+     "each_well_mixed": 3.8240766268014905,
+     "room_share_of_default_rated": 0.31830506789157653,
+     "ozone_ppb_2ach": 0.6138114513073174,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.5501627525037446
+    }
+   ],
+   "best": 110,
+   "best_by_breathing_zone": 110
+  },
+  "many|2.7": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 6,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 8.166946760655465,
+     "check_high": 8.613096303569222
+    },
+    {
+     "tilt": 75,
+     "n": 6,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 4.945896052278087,
+     "check_high": 5.124748627233446
+    },
+    {
+     "tilt": 90,
+     "n": 6,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.588880256306192,
+     "check_high": 2.6361622267383016,
+     "bz": 0.1739605009555817,
+     "room": 0.2229300379753113,
+     "limit_median": 0.23392257288245588,
+     "limit_high": 0.2490126021968446,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o02",
+     "mw_m3": 0.40304235267411587,
+     "up_over_bz": 2.1973997352171306,
+     "margin": 1.8966966256042794,
+     "each_well_mixed": 2.1026761181831364,
+     "room_share_of_default_rated": 0.18029868932287121,
+     "ozone_ppb_2ach": 0.33750544397713644,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2,
+     "limit_high_reflecting_room": 0.25623417850949654
+    },
+    {
+     "tilt": 95,
+     "n": 6,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.8733703510780781,
+     "check_high": 2.026541657519836,
+     "bz": 0.290645968914032,
+     "room": 0.3984994769096375,
+     "limit_median": 0.37943488204342357,
+     "limit_high": 0.4252319638444377,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.8060847053482317,
+     "up_over_bz": 2.515875005480961,
+     "margin": 1.23362872444458,
+     "each_well_mixed": 3.758647066211701,
+     "room_share_of_default_rated": 0.3222936399024632,
+     "ozone_ppb_2ach": 0.603309200054677,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.43599447195589874
+    },
+    {
+     "tilt": 100,
+     "n": 6,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.2692627458144468,
+     "check_high": 1.6126359471850666,
+     "bz": 0.2264335870742798,
+     "room": 0.3423460960388184,
+     "limit_median": 0.29573247380902645,
+     "limit_high": 0.3900146325955316,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.8060847053482317,
+     "up_over_bz": 2.991775255186469,
+     "margin": 1.550256897326312,
+     "each_well_mixed": 3.2290083778381353,
+     "room_share_of_default_rated": 0.27687858025411777,
+     "ozone_ppb_2ach": 0.5182956598707297,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.3992818241157005
+    },
+    {
+     "tilt": 105,
+     "n": 6,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.8979075863407133,
+     "check_high": 1.1871155465898888,
+     "bz": 0.2777208402752876,
+     "room": 0.4874052852392196,
+     "limit_median": 0.4000971721299228,
+     "limit_high": 0.5681147736577462,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.4106482343594053,
+     "up_over_bz": 3.7768488566699085,
+     "margin": 1.2033971189031654,
+     "each_well_mixed": 4.59720665037632,
+     "room_share_of_default_rated": 0.3941978160314301,
+     "ozone_ppb_2ach": 0.7379083531564447,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.5817557286596239
+    },
+    {
+     "tilt": 110,
+     "n": 6,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.6081126540340551,
+     "check_high": 0.8066631746833196,
+     "bz": 0.2409268021583557,
+     "room": 0.5246932804584503,
+     "limit_median": 0.3848771576694926,
+     "limit_high": 0.5733970179634074,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 2.015211763370579,
+     "up_over_bz": 5.1401032178330155,
+     "margin": 1.239674787921961,
+     "each_well_mixed": 4.9489070212841035,
+     "room_share_of_default_rated": 0.42435515474883223,
+     "ozone_ppb_2ach": 0.7943605993220222,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.588875868198132
+    }
+   ],
+   "best": 110,
+   "best_by_breathing_zone": 95
+  },
+  "many|3.0": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 6,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 4.300162338489896,
+     "check_high": 4.458706803258489,
+     "bz": 0.23736385107040406,
+     "room": 0.24016653299331667,
+     "limit_median": 0.2641957017420764,
+     "limit_high": 0.34118024458533963,
+     "limit_high_who": "worker",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o02",
+     "mw_m3": 0.36273811740670425,
+     "up_over_bz": 1.2132195234257188,
+     "margin": 1.1214013884801586,
+     "each_well_mixed": 2.265250739192963,
+     "room_share_of_default_rated": 0.2,
+     "ozone_ppb_2ach": 0.36360067527255235,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 6,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.5729215822109732,
+     "check_high": 2.604315351000628,
+     "bz": 0.21327427625656128,
+     "room": 0.25278624296188357,
+     "limit_median": 0.240753952733871,
+     "limit_high": 0.30479781458195576,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o02",
+     "mw_m3": 0.36273811740670425,
+     "up_over_bz": 1.6939947795022665,
+     "margin": 1.9198903842727435,
+     "each_well_mixed": 2.384279843616486,
+     "room_share_of_default_rated": 0.21050913281820002,
+     "ozone_ppb_2ach": 0.38270631421868473,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 90,
+     "n": 6,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.3444113631885093,
+     "check_high": 1.7608785762895867,
+     "bz": 0.2987562298774719,
+     "room": 0.4188189268112183,
+     "limit_median": 0.33674444617929633,
+     "limit_high": 0.4121841970195772,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.7254762348134085,
+     "up_over_bz": 2.3086959071973365,
+     "margin": 1.4197458210138734,
+     "each_well_mixed": 3.950300117683411,
+     "room_share_of_default_rated": 0.3487737625981995,
+     "ozone_ppb_2ach": 0.634071877990271,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.42402933539049825
+    },
+    {
+     "tilt": 95,
+     "n": 6,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.0445311393249401,
+     "check_high": 1.4595203025882166,
+     "bz": 0.24329028129577637,
+     "room": 0.3720825433731079,
+     "limit_median": 0.30208368205338554,
+     "limit_high": 0.3860366622840505,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.7254762348134085,
+     "up_over_bz": 2.680769666915186,
+     "margin": 1.7128915545516328,
+     "each_well_mixed": 3.509482549095154,
+     "room_share_of_default_rated": 0.3098537824863902,
+     "ozone_ppb_2ach": 0.56331522273903,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.3964247546678679
+    },
+    {
+     "tilt": 100,
+     "n": 6,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.8701870110531597,
+     "check_high": 1.1660670687642793,
+     "bz": 0.31911391466856,
+     "room": 0.5555212676525115,
+     "limit_median": 0.4320260255748758,
+     "limit_high": 0.58807227336556,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.2695834109234647,
+     "up_over_bz": 3.253530689903113,
+     "margin": 1.225119435098475,
+     "each_well_mixed": 5.239676596498489,
+     "room_share_of_default_rated": 0.46261338807599023,
+     "ozone_ppb_2ach": 0.8410327014727669,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6036957089751933
+    },
+    {
+     "tilt": 105,
+     "n": 6,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.6413835453039469,
+     "check_high": 0.8740684482118662,
+     "bz": 0.304178848862648,
+     "room": 0.6398148834705353,
+     "limit_median": 0.4509243228667094,
+     "limit_high": 0.6332293063866147,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.8136905870335212,
+     "up_over_bz": 4.227169849822994,
+     "margin": 1.1440751602986694,
+     "each_well_mixed": 6.034733980894089,
+     "room_share_of_default_rated": 0.5328093598189553,
+     "ozone_ppb_2ach": 0.9686492151085423,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.6519288058727291
+    },
+    {
+     "tilt": 110,
+     "n": 6,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.43118004653165815,
+     "check_high": 0.5498968337295762,
+     "bz": 0.171357661485672,
+     "room": 0.47877003252506256,
+     "limit_median": 0.27815405803287285,
+     "limit_high": 0.38793168714349713,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.8136905870335212,
+     "up_over_bz": 5.95490840131928,
+     "margin": 1.8185229276875086,
+     "each_well_mixed": 4.515758946776391,
+     "room_share_of_default_rated": 0.398698375296433,
+     "ozone_ppb_2ach": 0.7248349924392626,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.4026686383632146
+    }
+   ],
+   "best": 105,
+   "best_by_breathing_zone": 100
+  },
+  "many|3.3": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 18,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.687654804157555,
+     "check_high": 2.922000448192482,
+     "bz": 0.21515845060348512,
+     "room": 0.2255666494369507,
+     "limit_median": 0.23658197353883365,
+     "limit_high": 0.32948477053818426,
+     "limit_high_who": "staff: receptionist",
+     "limit_high_kind": "lobby",
+     "limit_high_plan": "v2L03",
+     "mw_m3": 0.3261379474768342,
+     "up_over_bz": 1.2612074111034905,
+     "margin": 1.711156479490941,
+     "each_well_mixed": 2.127544637489319,
+     "room_share_of_default_rated": 0.2,
+     "ozone_ppb_2ach": 0.3414971479665933,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 18,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.5703082064575937,
+     "check_high": 2.024946343473684,
+     "bz": 0.3584401369094849,
+     "room": 0.45956685543060305,
+     "limit_median": 0.39672793461052963,
+     "limit_high": 0.5387875268891568,
+     "limit_high_who": "staff: cashier",
+     "limit_high_kind": "shop",
+     "limit_high_plan": "v2S01",
+     "mw_m3": 0.6522758949536684,
+     "up_over_bz": 1.7718408414345073,
+     "margin": 1.2346006145088206,
+     "each_well_mixed": 4.334634580421448,
+     "room_share_of_default_rated": 0.4074776626578026,
+     "ozone_ppb_2ach": 0.6957622982886659,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4
+    },
+    {
+     "tilt": 90,
+     "n": 18,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 0.9359026546316838,
+     "check_high": 1.4375405467609668,
+     "bz": 0.22917752265930177,
+     "room": 0.3724701762199402,
+     "limit_median": 0.28513899149931027,
+     "limit_high": 0.3778628417738107,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.6522758949536684,
+     "up_over_bz": 2.479936485440655,
+     "margin": 1.7390813814837727,
+     "each_well_mixed": 3.513138702106476,
+     "room_share_of_default_rated": 0.3302528783840018,
+     "ozone_ppb_2ach": 0.563902080379474,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.3895284060164921
+    },
+    {
+     "tilt": 95,
+     "n": 18,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.7942407366560216,
+     "check_high": 1.1867579762002343,
+     "bz": 0.31084368824958797,
+     "room": 0.5720329105854034,
+     "limit_median": 0.40935190650397457,
+     "limit_high": 0.5956960690540052,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.1414828161689197,
+     "up_over_bz": 2.8768074608679064,
+     "margin": 1.2037597026694806,
+     "each_well_mixed": 5.395414412641525,
+     "room_share_of_default_rated": 0.5071963537280766,
+     "ozone_ppb_2ach": 0.8660305412859677,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6136719362322546
+    },
+    {
+     "tilt": 100,
+     "n": 18,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.6241158413298062,
+     "check_high": 0.9150251498121428,
+     "bz": 0.3267097473144531,
+     "room": 0.6857586205005646,
+     "limit_median": 0.43634202111719933,
+     "limit_high": 0.6786454497869088,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.6306897373841711,
+     "up_over_bz": 3.5276065102216227,
+     "margin": 1.0928661361988823,
+     "each_well_mixed": 6.468075308561326,
+     "room_share_of_default_rated": 0.6080319251204239,
+     "ozone_ppb_2ach": 1.0382058415063098,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.7007497529796105
+    },
+    {
+     "tilt": 105,
+     "n": 18,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.46956002787293966,
+     "check_high": 0.640149829807279,
+     "bz": 0.21454965323209763,
+     "room": 0.5495308041572571,
+     "limit_median": 0.31012152195332066,
+     "limit_high": 0.45532912971775635,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.6306897373841711,
+     "up_over_bz": 4.728048198737693,
+     "margin": 1.5621342901880582,
+     "each_well_mixed": 5.183174544811249,
+     "room_share_of_default_rated": 0.4872447283576461,
+     "ozone_ppb_2ach": 0.831963425479468,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.47384494544932143
+    },
+    {
+     "tilt": 110,
+     "n": 18,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.3005897496322079,
+     "check_high": 0.3922128490019953,
+     "bz": 0.1208653524518013,
+     "room": 0.41146624088287354,
+     "limit_median": 0.1867817351242705,
+     "limit_high": 0.2489565828027054,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.6306897373841711,
+     "up_over_bz": 6.91320738405859,
+     "margin": 2.549636001330779,
+     "each_well_mixed": 3.880949584007263,
+     "room_share_of_default_rated": 0.3648289690962357,
+     "ozone_ppb_2ach": 0.6229402622097843,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.26861589473306247
+    }
+   ],
+   "best": 100,
+   "best_by_breathing_zone": 75
+  },
+  "many|3.6": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 18,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.5006145671210143,
+     "check_high": 2.7529489150509603,
+     "bz": 0.21262527704238893,
+     "room": 0.21346125602722169,
+     "limit_median": 0.2332440685374151,
+     "limit_high": 0.3097067529432331,
+     "limit_high_who": "staff: receptionist",
+     "limit_high_kind": "lobby",
+     "limit_high_plan": "v2L03",
+     "mw_m3": 0.298959785187098,
+     "up_over_bz": 1.1325506029539283,
+     "margin": 1.8162342107635672,
+     "each_well_mixed": 2.013366566848755,
+     "room_share_of_default_rated": 0.2,
+     "ozone_ppb_2ach": 0.3231701597582076,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 18,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.455935647225384,
+     "check_high": 1.9037185886054924,
+     "bz": 0.35204766988754277,
+     "room": 0.45420656204223636,
+     "limit_median": 0.3869910776256077,
+     "limit_high": 0.5086336633495678,
+     "limit_high_who": "staff: cashier",
+     "limit_high_kind": "shop",
+     "limit_high_plan": "v2S01",
+     "mw_m3": 0.597919570374196,
+     "up_over_bz": 1.702332302726992,
+     "margin": 1.3132193040313245,
+     "each_well_mixed": 4.284076293182373,
+     "room_share_of_default_rated": 0.4255634680462234,
+     "ozone_ppb_2ach": 0.6876470697787747,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4
+    },
+    {
+     "tilt": 90,
+     "n": 18,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.9087653080611658,
+     "check_high": 1.381278953612237,
+     "bz": 0.39025242328643794,
+     "room": 0.6790702819824218,
+     "limit_median": 0.4893506827899352,
+     "limit_high": 0.6507101621128359,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.0463592481548427,
+     "up_over_bz": 2.551559722331736,
+     "margin": 1.0342381782010905,
+     "each_well_mixed": 6.404990899658203,
+     "room_share_of_default_rated": 0.6362468717937491,
+     "ozone_ppb_2ach": 1.0280800160162287,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6758400876963498
+    },
+    {
+     "tilt": 95,
+     "n": 18,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.7611194162500773,
+     "check_high": 1.12818470757155,
+     "bz": 0.3021783113479614,
+     "room": 0.613977900147438,
+     "limit_median": 0.39492541426675276,
+     "limit_high": 0.5802813260967614,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.0463592481548427,
+     "up_over_bz": 3.0516366603753284,
+     "margin": 1.26625668561531,
+     "each_well_mixed": 5.791039554190636,
+     "room_share_of_default_rated": 0.5752593342457804,
+     "ozone_ppb_2ach": 0.9295332547530449,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6041566813292525
+    },
+    {
+     "tilt": 100,
+     "n": 18,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.6041337679582772,
+     "check_high": 0.8787693514206006,
+     "bz": 0.31597404181957245,
+     "room": 0.763828307390213,
+     "limit_median": 0.4242522339645478,
+     "limit_high": 0.6509943197306735,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.49479892593549,
+     "up_over_bz": 3.8881691753949617,
+     "margin": 1.137955025836325,
+     "each_well_mixed": 7.204428595304489,
+     "room_share_of_default_rated": 0.715659901572776,
+     "ozone_ppb_2ach": 1.1563996236190859,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.6819622505705348
+    },
+    {
+     "tilt": 105,
+     "n": 18,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.45034615306270775,
+     "check_high": 0.6107757559427129,
+     "bz": 0.20616916567087173,
+     "room": 0.6399892866611481,
+     "limit_median": 0.2983289703809545,
+     "limit_high": 0.42877883464491556,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.49479892593549,
+     "up_over_bz": 5.4682754094247965,
+     "margin": 1.6372621052329293,
+     "each_well_mixed": 6.036378951787949,
+     "room_share_of_default_rated": 0.5996303952971526,
+     "ozone_ppb_2ach": 0.9689132532202898,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.4566868252440808
+    },
+    {
+     "tilt": 110,
+     "n": 18,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.2852582885042775,
+     "check_high": 0.3732270738281316,
+     "bz": 0.11486296728253365,
+     "room": 0.5136029124259949,
+     "limit_median": 0.17691501094494733,
+     "limit_high": 0.23466586734479747,
+     "limit_high_who": "staff: guard",
+     "limit_high_kind": "lobby",
+     "limit_high_plan": "v2L03",
+     "mw_m3": 1.49479892593549,
+     "up_over_bz": 8.572158820313753,
+     "margin": 2.6793340304687887,
+     "each_well_mixed": 4.844302670001984,
+     "room_share_of_default_rated": 0.481214176272342,
+     "ozone_ppb_2ach": 0.7775703111192352,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.27129765410152384
+    }
+   ],
+   "best": 100,
+   "best_by_breathing_zone": 90
+  },
+  "all|2.4": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 60,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 19.74943713204696,
+     "check_high": 24.30070893237097
+    },
+    {
+     "tilt": 75,
+     "n": 60,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 12.744246169861391,
+     "check_high": 14.244316614726554
+    },
+    {
+     "tilt": 90,
+     "n": 60,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 6.846270861340814,
+     "check_high": 7.328997723039724
+    },
+    {
+     "tilt": 95,
+     "n": 60,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 5.0741096941900405,
+     "check_high": 5.273669777482468
+    },
+    {
+     "tilt": 100,
+     "n": 60,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 3.343151963601181,
+     "check_high": 3.5273864855957293,
+     "bz": 0.0846959263086319,
+     "room": 0.11718616485595704,
+     "limit_median": 0.1425006489710568,
+     "limit_high": 0.36667723547970543,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.38773255017332753,
+     "up_over_bz": 3.2950962461583306,
+     "margin": 1.4174800579459512,
+     "each_well_mixed": 1.105299906921387,
+     "room_share_of_default_rated": 0.12544998759893652,
+     "ozone_ppb_2ach": 0.17741426394081453,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2,
+     "limit_high_reflecting_room": 0.3746705688967764
+    },
+    {
+     "tilt": 105,
+     "n": 60,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 2.068978768889934,
+     "check_high": 2.1153843093956484,
+     "bz": 0.118226957321167,
+     "room": 0.19112966060638428,
+     "limit_median": 0.2009196435768152,
+     "limit_high": 0.4795065194779311,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.7754651003466551,
+     "up_over_bz": 4.273538055821387,
+     "margin": 1.1818183527674144,
+     "each_well_mixed": 1.8027349588394166,
+     "room_share_of_default_rated": 0.20460788679561434,
+     "ozone_ppb_2ach": 0.28936118948358625,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.4932445385033602
+    },
+    {
+     "tilt": 110,
+     "n": 60,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 1.1116029300458388,
+     "check_high": 1.2639455748403836,
+     "bz": 0.12334707900881767,
+     "room": 0.25367286205291745,
+     "limit_median": 0.20825166697642977,
+     "limit_high": 0.5398910435544487,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.3570639256066461,
+     "up_over_bz": 6.025097422111736,
+     "margin": 1.1302475810731287,
+     "each_well_mixed": 2.3926424348831175,
+     "room_share_of_default_rated": 0.2715615570988415,
+     "ozone_ppb_2ach": 0.38404861323175504,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.5501627525037446
+    }
+   ],
+   "best": 110,
+   "best_by_breathing_zone": 110
+  },
+  "all|2.7": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 60,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 8.166946760655465,
+     "check_high": 8.74680712230456
+    },
+    {
+     "tilt": 75,
+     "n": 60,
+     "setting": 0.0,
+     "mw": 0.0,
+     "check_low": 4.945896052278087,
+     "check_high": 5.129555401875257
+    },
+    {
+     "tilt": 90,
+     "n": 60,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.588880256306192,
+     "check_high": 2.6387409000444864,
+     "bz": 0.10545956492424012,
+     "room": 0.14236693382263185,
+     "limit_median": 0.14808822297259974,
+     "limit_high": 0.3299389911006909,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.34465115570962446,
+     "up_over_bz": 2.469157633381471,
+     "margin": 1.894843104874641,
+     "each_well_mixed": 1.3428049198150638,
+     "room_share_of_default_rated": 0.16098194288314702,
+     "ozone_ppb_2ach": 0.21553674706139103,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2,
+     "limit_high_reflecting_room": 0.33898199576805776
+    },
+    {
+     "tilt": 95,
+     "n": 60,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.8733703510780781,
+     "check_high": 2.026541657519836,
+     "bz": 0.16960994005203248,
+     "room": 0.2518669247627258,
+     "limit_median": 0.22616530841966861,
+     "limit_high": 0.4593443001194351,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.6893023114192489,
+     "up_over_bz": 2.934799547132974,
+     "margin": 1.23362872444458,
+     "each_well_mixed": 2.37560883436203,
+     "room_share_of_default_rated": 0.2847994671769877,
+     "ozone_ppb_2ach": 0.38131451031562624,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.4758740223753013
+    },
+    {
+     "tilt": 100,
+     "n": 60,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.256649804309183,
+     "check_high": 1.6126359471850666,
+     "bz": 0.12242749929428101,
+     "room": 0.21408120393753052,
+     "limit_median": 0.16397136331767592,
+     "limit_high": 0.3900146325955316,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.6893023114192489,
+     "up_over_bz": 3.691045172558041,
+     "margin": 1.550256897326312,
+     "each_well_mixed": 2.019213915538788,
+     "room_share_of_default_rated": 0.24207312203241624,
+     "ozone_ppb_2ach": 0.32410873132358214,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.3992818241157005
+    },
+    {
+     "tilt": 105,
+     "n": 60,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.7584462642860889,
+     "check_high": 1.1871155465898888,
+     "bz": 0.13273828402161597,
+     "room": 0.3025319576263428,
+     "limit_median": 0.18866464051701776,
+     "limit_high": 0.5681147736577462,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.2062790449836853,
+     "up_over_bz": 4.988958750859943,
+     "margin": 1.2033971189031654,
+     "each_well_mixed": 2.8534814243316653,
+     "room_share_of_default_rated": 0.34208914257861506,
+     "ozone_ppb_2ach": 0.4580189534048298,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.5817557286596239
+    },
+    {
+     "tilt": 110,
+     "n": 60,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.40334562486833603,
+     "check_high": 0.8066631746833196,
+     "bz": 0.10505880042910576,
+     "room": 0.3256520479917526,
+     "limit_median": 0.16060625729627964,
+     "limit_high": 0.5733970179634074,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.723255778548122,
+     "up_over_bz": 7.382852454414669,
+     "margin": 1.239674787921961,
+     "each_well_mixed": 3.071550116658211,
+     "room_share_of_default_rated": 0.3682322712302061,
+     "ozone_ppb_2ach": 0.4930216674151927,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.588875868198132
+    }
+   ],
+   "best": 110,
+   "best_by_breathing_zone": 95
+  },
+  "all|3.0": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 60,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 4.300162338489896,
+     "check_high": 4.545706592356852,
+     "bz": 0.15727673768997194,
+     "room": 0.16650699377059938,
+     "limit_median": 0.2579276140696206,
+     "limit_high": 0.47187950740395634,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W05",
+     "mw_m3": 0.310186040138662,
+     "up_over_bz": 1.330078240045311,
+     "margin": 1.099939008031666,
+     "each_well_mixed": 1.5704939652442935,
+     "room_share_of_default_rated": 0.2,
+     "ozone_ppb_2ach": 0.25208364636831965,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 60,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.5729215822109732,
+     "check_high": 2.616896718242991,
+     "bz": 0.1352149248123169,
+     "room": 0.16639209389686585,
+     "limit_median": 0.16856135806256545,
+     "limit_high": 0.3315156240584228,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.310186040138662,
+     "up_over_bz": 1.8435799197693554,
+     "margin": 1.910660044450301,
+     "each_well_mixed": 1.5694102296352388,
+     "room_share_of_default_rated": 0.1998619879307991,
+     "ozone_ppb_2ach": 0.25190969344008457,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 90,
+     "n": 60,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.3361205151141367,
+     "check_high": 1.7608785762895867,
+     "bz": 0.17036301493644715,
+     "room": 0.26522547006607056,
+     "limit_median": 0.19520729589722208,
+     "limit_high": 0.4121841970195772,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.620372080277324,
+     "up_over_bz": 2.6887228437987383,
+     "margin": 1.4197458210138734,
+     "each_well_mixed": 2.5016066336631777,
+     "room_share_of_default_rated": 0.31857577157567085,
+     "ozone_ppb_2ach": 0.4015387107169799,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.42402933539049825
+    },
+    {
+     "tilt": 95,
+     "n": 60,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 0.9636121626518289,
+     "check_high": 1.4595203025882166,
+     "bz": 0.12698833346366883,
+     "room": 0.2330578088760376,
+     "limit_median": 0.14820699873694015,
+     "limit_high": 0.3860366622840505,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.620372080277324,
+     "up_over_bz": 3.285986272985464,
+     "margin": 1.7128915545516328,
+     "each_well_mixed": 2.198201253318787,
+     "room_share_of_default_rated": 0.279937561298028,
+     "ozone_ppb_2ach": 0.35283840603730937,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.3964247546678679
+    },
+    {
+     "tilt": 100,
+     "n": 60,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.64438948837137,
+     "check_high": 1.1660670687642793,
+     "bz": 0.14802035316824913,
+     "room": 0.3435840174555778,
+     "limit_median": 0.17732139995239082,
+     "limit_high": 0.58807227336556,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.0856511404853169,
+     "up_over_bz": 4.287977165242076,
+     "margin": 1.225119435098475,
+     "each_well_mixed": 3.24068445264101,
+     "room_share_of_default_rated": 0.412696199330752,
+     "ozone_ppb_2ach": 0.5201698138482141,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6036957089751933
+    },
+    {
+     "tilt": 105,
+     "n": 60,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.38709562123398167,
+     "check_high": 0.8740684482118662,
+     "bz": 0.12591954320669174,
+     "room": 0.3942839205265045,
+     "limit_median": 0.18054248529175337,
+     "limit_high": 0.6332293063866147,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.5509302006933101,
+     "up_over_bz": 6.074781011742351,
+     "margin": 1.1440751602986694,
+     "each_well_mixed": 3.718885938405991,
+     "room_share_of_default_rated": 0.47359442579297156,
+     "ozone_ppb_2ach": 0.5969270487680141,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.6519288058727291
+    },
+    {
+     "tilt": 110,
+     "n": 60,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.2067201170439407,
+     "check_high": 0.5498968337295762,
+     "bz": 0.06277992576360703,
+     "room": 0.29568009078502655,
+     "limit_median": 0.11323388173181952,
+     "limit_high": 0.38793168714349713,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.5509302006933101,
+     "up_over_bz": 9.359026674345731,
+     "margin": 1.8185229276875086,
+     "each_well_mixed": 2.7888546162843704,
+     "room_share_of_default_rated": 0.3551563620113063,
+     "ozone_ppb_2ach": 0.4476455538335852,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.4026686383632146
+    }
+   ],
+   "best": 105,
+   "best_by_breathing_zone": 90
+  },
+  "all|3.3": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 84,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.647686018927421,
+     "check_high": 2.922000448192482,
+     "bz": 0.1550342381000519,
+     "room": 0.1716929912567139,
+     "limit_median": 0.19754452039347192,
+     "limit_high": 0.3547111816363966,
+     "limit_high_who": "in-patient",
+     "limit_high_kind": "ward",
+     "limit_high_plan": "v2W05",
+     "mw_m3": 0.28606465725282637,
+     "up_over_bz": 1.3604170173508687,
+     "margin": 1.711156479490941,
+     "each_well_mixed": 1.6194082935333254,
+     "room_share_of_default_rated": 0.20000000000000004,
+     "ozone_ppb_2ach": 0.25993499919592394,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 84,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.5671182293810209,
+     "check_high": 2.024946343473684,
+     "bz": 0.24692254066467287,
+     "room": 0.33400057554245,
+     "limit_median": 0.26179932134253264,
+     "limit_high": 0.5387875268891568,
+     "limit_high_who": "staff: cashier",
+     "limit_high_kind": "shop",
+     "limit_high_plan": "v2S01",
+     "mw_m3": 0.5721293145056527,
+     "up_over_bz": 1.9066678840879892,
+     "margin": 1.2346006145088206,
+     "each_well_mixed": 3.1502934285163886,
+     "room_share_of_default_rated": 0.3890672217866543,
+     "ozone_ppb_2ach": 0.5056609399113716,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4
+    },
+    {
+     "tilt": 90,
+     "n": 84,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 0.8100958178732175,
+     "check_high": 1.4375405467609668,
+     "bz": 0.1487539827823639,
+     "room": 0.2609546065330505,
+     "limit_median": 0.14056280857781656,
+     "limit_high": 0.3778628417738107,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.5721293145056527,
+     "up_over_bz": 2.8128505344633856,
+     "margin": 1.7390813814837727,
+     "each_well_mixed": 2.461323848819733,
+     "room_share_of_default_rated": 0.30397817013144524,
+     "ozone_ppb_2ach": 0.3950728270434781,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4,
+     "limit_high_reflecting_room": 0.3895284060164921
+    },
+    {
+     "tilt": 95,
+     "n": 84,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.5834939245686375,
+     "check_high": 1.1867579762002343,
+     "bz": 0.1988637179136276,
+     "room": 0.39851900935173035,
+     "limit_median": 0.19267135284746667,
+     "limit_high": 0.5956960690540052,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.0012263003848922,
+     "up_over_bz": 3.4682471504114796,
+     "margin": 1.2037597026694806,
+     "each_well_mixed": 3.758831296205521,
+     "room_share_of_default_rated": 0.4642228042446627,
+     "ozone_ppb_2ach": 0.6033387712403296,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6136719362322546
+    },
+    {
+     "tilt": 100,
+     "n": 84,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.3899357994211758,
+     "check_high": 0.9150251498121428,
+     "bz": 0.19614682346582413,
+     "room": 0.4756883829832077,
+     "limit_median": 0.21017845500685978,
+     "limit_high": 0.6786454497869088,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.430323286264132,
+     "up_over_bz": 4.569778990021451,
+     "margin": 1.0928661361988823,
+     "each_well_mixed": 4.486692828297615,
+     "room_share_of_default_rated": 0.5541150858883489,
+     "ozone_ppb_2ach": 0.7201695220241863,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.7007497529796105
+    },
+    {
+     "tilt": 105,
+     "n": 84,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.23466439761168562,
+     "check_high": 0.640149829807279,
+     "bz": 0.11491847410798073,
+     "room": 0.3796638399362564,
+     "limit_median": 0.1495557364007487,
+     "limit_high": 0.45532912971775635,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.430323286264132,
+     "up_over_bz": 6.597251287340156,
+     "margin": 1.5621342901880582,
+     "each_well_mixed": 3.5809893382787705,
+     "room_share_of_default_rated": 0.4422589846647687,
+     "ozone_ppb_2ach": 0.5747929441161338,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.47384494544932143
+    },
+    {
+     "tilt": 110,
+     "n": 84,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.11312073736055353,
+     "check_high": 0.3922128490019953,
+     "bz": 0.05711081251502037,
+     "room": 0.28585612773895264,
+     "limit_median": 0.09116849026400399,
+     "limit_high": 0.2489565828027054,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.430323286264132,
+     "up_over_bz": 10.425380238139736,
+     "margin": 2.549636001330779,
+     "each_well_mixed": 2.6961949968338015,
+     "room_share_of_default_rated": 0.3329852030028914,
+     "ozone_ppb_2ach": 0.4327725423740556,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.26861589473306247
+    }
+   ],
+   "best": 100,
+   "best_by_breathing_zone": 75
+  },
+  "all|3.6": {
+   "rows": [
+    {
+     "tilt": 60,
+     "n": 60,
+     "setting": 0.2,
+     "mw": 19.58725377643302,
+     "check_low": 2.476790971992719,
+     "check_high": 2.766172672064815,
+     "bz": 0.16220463514328004,
+     "room": 0.17085847854614258,
+     "limit_median": 0.19865543298481025,
+     "limit_high": 0.33081210636747693,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o03",
+     "mw_m3": 0.2667366097915356,
+     "up_over_bz": 1.203514279205511,
+     "margin": 1.8075516581066287,
+     "each_well_mixed": 1.611537169647217,
+     "room_share_of_default_rated": 0.2,
+     "ozone_ppb_2ach": 0.2586715867574569,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.2
+    },
+    {
+     "tilt": 75,
+     "n": 60,
+     "setting": 0.4,
+     "mw": 39.17450755286604,
+     "check_low": 1.455935647225384,
+     "check_high": 1.9037185886054924,
+     "bz": 0.26510109901428225,
+     "room": 0.3569122552871704,
+     "limit_median": 0.25426931744798,
+     "limit_high": 0.5086336633495678,
+     "limit_high_who": "staff: cashier",
+     "limit_high_kind": "shop",
+     "limit_high_plan": "v2S01",
+     "mw_m3": 0.5334732195830711,
+     "up_over_bz": 1.7754726290553933,
+     "margin": 1.3132193040313245,
+     "each_well_mixed": 3.3663963918685913,
+     "room_share_of_default_rated": 0.41778699930396673,
+     "ozone_ppb_2ach": 0.540348130182968,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.4
+    },
+    {
+     "tilt": 90,
+     "n": 60,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.7529193034930614,
+     "check_high": 1.381278953612237,
+     "bz": 0.2728737875819206,
+     "room": 0.5209959447383881,
+     "limit_median": 0.24068618300708894,
+     "limit_high": 0.6507101621128359,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.9335781342703742,
+     "up_over_bz": 2.847427424126732,
+     "margin": 1.0342381782010905,
+     "each_well_mixed": 4.914033750772476,
+     "room_share_of_default_rated": 0.6098567061718114,
+     "ozone_ppb_2ach": 0.788763009400693,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6758400876963498
+    },
+    {
+     "tilt": 95,
+     "n": 60,
+     "setting": 0.7,
+     "mw": 68.55538821751556,
+     "check_low": 0.5438056457411299,
+     "check_high": 1.12818470757155,
+     "bz": 0.20376800447702406,
+     "room": 0.46857430934906,
+     "limit_median": 0.1877432967664024,
+     "limit_high": 0.5802813260967614,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 0.9335781342703742,
+     "up_over_bz": 3.5888187154044853,
+     "margin": 1.26625668561531,
+     "each_well_mixed": 4.419592885780334,
+     "room_share_of_default_rated": 0.5484940675302986,
+     "ozone_ppb_2ach": 0.7093991538755703,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 0.7,
+     "limit_high_reflecting_room": 0.6041566813292525
+    },
+    {
+     "tilt": 100,
+     "n": 60,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.363180721149566,
+     "check_high": 0.8787693514206006,
+     "bz": 0.1904669851064682,
+     "room": 0.5859349370002747,
+     "limit_median": 0.20674772656204804,
+     "limit_high": 0.6509943197306735,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.3336830489576776,
+     "up_over_bz": 4.8669294124146685,
+     "margin": 1.137955025836325,
+     "each_well_mixed": 5.526538325786591,
+     "room_share_of_default_rated": 0.6858716547005131,
+     "ozone_ppb_2ach": 0.8870775461667214,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.6819622505705348
+    },
+    {
+     "tilt": 105,
+     "n": 60,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.217342577954996,
+     "check_high": 0.6107757559427129,
+     "bz": 0.11067073419690132,
+     "room": 0.49411754310131073,
+     "limit_median": 0.14907189541921156,
+     "limit_high": 0.42877883464491556,
+     "limit_high_who": "worker, standing desk",
+     "limit_high_kind": "office",
+     "limit_high_plan": "v2o08",
+     "mw_m3": 1.3336830489576776,
+     "up_over_bz": 7.306111154345702,
+     "margin": 1.6372621052329293,
+     "each_well_mixed": 4.660516666531563,
+     "room_share_of_default_rated": 0.5783939401846748,
+     "ozone_ppb_2ach": 0.7480703913923373,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.4566868252440808
+    },
+    {
+     "tilt": 110,
+     "n": 60,
+     "setting": 1.0,
+     "mw": 97.9362688821651,
+     "check_low": 0.10033304899241202,
+     "check_high": 0.3732270738281316,
+     "bz": 0.056540729478001595,
+     "room": 0.39919471740722656,
+     "limit_median": 0.08964785815663509,
+     "limit_high": 0.23466586734479747,
+     "limit_high_who": "staff: guard",
+     "limit_high_kind": "lobby",
+     "limit_high_plan": "v2L03",
+     "mw_m3": 1.3336830489576776,
+     "up_over_bz": 12.209142123842076,
+     "margin": 2.6793340304687887,
+     "each_well_mixed": 3.765204574584961,
+     "room_share_of_default_rated": 0.4672811332560459,
+     "ozone_ppb_2ach": 0.6043617610058203,
+     "fail_with_reflection": 0,
+     "setting_with_reflection": 1.0,
+     "limit_high_reflecting_room": 0.27129765410152384
+    }
+   ],
+   "best": 100,
+   "best_by_breathing_zone": 90
+  }
+ },
+ "table_few_highest_share": 0.7567081170632867,
+ "table_few_highest_reflecting": 0.822161944510181,
+ "table_many_highest_share": 0.6786454497869088,
+ "any_row_highest_share": 0.7567081170632867,
+ "any_row_highest_reflecting": 0.822161944510181,
+ "ozone_best_rows_ppb": [
+  0.3820751336392328,
+  1.1563996236190859
+ ],
+ "mw_m3_best_rows": [
+  1.2017911499134462,
+  2.015211763370579
+ ],
+ "up_over_bz_best_rows": [
+  2.982817108063222,
+  6.1608845262193475
+ ],
+ "share_of_default_rated_best_rows": [
+  0.2853364520684435,
+  0.50509450230765,
+  0.7035581851477658,
+  0.780414998892811,
+  0.8713322403487462
+ ],
+ "occupants": [
+  {
+   "ceiling": 2.4,
+   "tilt": 60,
+   "median": 0.10035,
+   "highest": 0.2265,
+   "median8": 0.09659999999999999,
+   "highest8": 0.1775,
+   "who": "staff: nurse",
+   "kind": "ward",
+   "typical_person_day": 0.0075386445969343185
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 75,
+   "median": 0.15639999999999998,
+   "highest": 0.3193,
+   "median8": 0.14595000000000002,
+   "highest8": 0.2551,
+   "who": "staff: nurse",
+   "kind": "ward",
+   "typical_person_day": 0.013748788507655263
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 90,
+   "median": 0.1905,
+   "highest": 0.3755,
+   "median8": 0.17670000000000002,
+   "highest8": 0.3536,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.022416690830141306
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 95,
+   "median": 0.196,
+   "highest": 0.4341,
+   "median8": 0.18935000000000002,
+   "highest8": 0.4142,
+   "who": "worker, standing desk",
+   "kind": "office"
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 100,
+   "median": 0.20255,
+   "highest": 0.5413,
+   "median8": 0.1971,
+   "highest8": 0.516,
+   "who": "worker, standing desk",
+   "kind": "office"
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 105,
+   "median": 0.23859999999999998,
+   "highest": 0.5794,
+   "median8": 0.22265000000000001,
+   "highest8": 0.5515,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.032332605216652155
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 110,
+   "median": 0.26485000000000003,
+   "highest": 0.6465,
+   "median8": 0.25635,
+   "highest8": 0.613,
+   "who": "worker, standing desk",
+   "kind": "office"
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 60,
+   "median": 0.2102,
+   "highest": 0.3583,
+   "median8": 0.18719999999999998,
+   "highest8": 0.2818,
+   "who": "staff: nurse",
+   "kind": "ward",
+   "typical_person_day": 0.019712229259312153
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 75,
+   "median": 0.2612,
+   "highest": 0.4819,
+   "median8": 0.23775,
+   "highest8": 0.4428,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.036301844753324986
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 90,
+   "median": 0.2839,
+   "highest": 0.6312,
+   "median8": 0.2599,
+   "highest8": 0.5954,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.048306647688150406
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 95,
+   "median": 0.29879999999999995,
+   "highest": 0.6058,
+   "median8": 0.2835,
+   "highest8": 0.5656,
+   "who": "worker, standing desk",
+   "kind": "office"
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 100,
+   "median": 0.3238,
+   "highest": 0.6397,
+   "median8": 0.31645,
+   "highest8": 0.608,
+   "who": "worker, standing desk",
+   "kind": "office"
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 105,
+   "median": 0.35425,
+   "highest": 0.733,
+   "median8": 0.3378,
+   "highest8": 0.695,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.0701576191931963
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 110,
+   "median": 0.38844999999999996,
+   "highest": 0.7594,
+   "median8": 0.37534999999999996,
+   "highest8": 0.7174,
+   "who": "worker, standing desk",
+   "kind": "office"
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 60,
+   "median": 0.29075,
+   "highest": 0.527,
+   "median8": 0.27390000000000003,
+   "highest8": 0.3816,
+   "who": "in-patient",
+   "kind": "ward",
+   "typical_person_day": 0.03727190103381872
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 75,
+   "median": 0.32305,
+   "highest": 0.6345,
+   "median8": 0.32065,
+   "highest8": 0.5985,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.06199528090655804
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 90,
+   "median": 0.3647,
+   "highest": 0.6606,
+   "median8": 0.3596,
+   "highest8": 0.5894,
+   "who": "in-patient",
+   "kind": "ward",
+   "typical_person_day": 0.0686553567647934
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 95,
+   "median": 0.38275000000000003,
+   "highest": 0.7512,
+   "median8": 0.36519999999999997,
+   "highest8": 0.6782,
+   "who": "in-patient",
+   "kind": "ward"
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 100,
+   "median": 0.39155,
+   "highest": 0.7941,
+   "median8": 0.37844999999999995,
+   "highest8": 0.7248,
+   "who": "in-patient",
+   "kind": "ward"
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 105,
+   "median": 0.4613,
+   "highest": 0.7687,
+   "median8": 0.4382,
+   "highest8": 0.7268,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.08920673653483391
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 110,
+   "median": 0.4616,
+   "highest": 0.8049,
+   "median8": 0.4168,
+   "highest8": 0.6901,
+   "who": "staff: nurse",
+   "kind": "infusion"
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 60,
+   "median": 0.3621,
+   "highest": 0.6507,
+   "median8": 0.33325000000000005,
+   "highest8": 0.5399,
+   "who": "in-patient",
+   "kind": "ward",
+   "typical_person_day": 0.026576103176921606
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 75,
+   "median": 0.41459999999999997,
+   "highest": 0.844,
+   "median8": 0.39095,
+   "highest8": 0.8127,
+   "who": "staff: cashier",
+   "kind": "shop",
+   "typical_person_day": 0.04159105569124222
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 90,
+   "median": 0.42569999999999997,
+   "highest": 0.9295,
+   "median8": 0.41545,
+   "highest8": 0.7081,
+   "who": "in-patient",
+   "kind": "ward",
+   "typical_person_day": 0.051664259284734726
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 95,
+   "median": 0.4508,
+   "highest": 0.9037,
+   "median8": 0.43125,
+   "highest8": 0.7484,
+   "who": "in-patient",
+   "kind": "ward"
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 100,
+   "median": 0.4945,
+   "highest": 0.9031,
+   "median8": 0.47345000000000004,
+   "highest8": 0.7407,
+   "who": "in-patient",
+   "kind": "ward"
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 105,
+   "median": 0.50435,
+   "highest": 0.8623,
+   "median8": 0.4713,
+   "highest8": 0.7098,
+   "who": "staff: nurse",
+   "kind": "infusion",
+   "typical_person_day": 0.04849171359091997
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 110,
+   "median": 0.50395,
+   "highest": 0.8595,
+   "median8": 0.471,
+   "highest8": 0.6982,
+   "who": "staff: nurse",
+   "kind": "ward"
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 60,
+   "median": 0.38405,
+   "highest": 0.6004,
+   "median8": 0.3675,
+   "highest8": 0.5448,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.02876252867281437
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 75,
+   "median": 0.4274,
+   "highest": 0.8582,
+   "median8": 0.41064999999999996,
+   "highest8": 0.8095,
+   "who": "staff: cashier",
+   "kind": "shop",
+   "typical_person_day": 0.04570873826742172
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 90,
+   "median": 0.44655,
+   "highest": 0.7561,
+   "median8": 0.4367,
+   "highest8": 0.7186,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.05192959122359753
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 95,
+   "median": 0.47245000000000004,
+   "highest": 0.7899,
+   "median8": 0.45805,
+   "highest8": 0.7494,
+   "who": "worker, standing desk",
+   "kind": "office"
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 100,
+   "median": 0.5184,
+   "highest": 0.7799,
+   "median8": 0.50275,
+   "highest8": 0.7376,
+   "who": "worker, standing desk",
+   "kind": "office"
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 105,
+   "median": 0.5102,
+   "highest": 0.7352,
+   "median8": 0.4943,
+   "highest8": 0.7028,
+   "who": "worker, standing desk",
+   "kind": "office",
+   "typical_person_day": 0.048634144477546215
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 110,
+   "median": 0.5156000000000001,
+   "highest": 0.7342,
+   "median8": 0.49385,
+   "highest8": 0.6756,
+   "who": "staff: counter",
+   "kind": "restaurant"
+  }
+ ],
+ "occupants_all": {
+  "median": 0.3671,
+  "highest": 0.9295,
+  "over": 0
+ },
+ "occupants_by_tilt": {
+  "60": {
+   "median": 0.26570000000000005,
+   "highest": 0.6507
+  },
+  "75": {
+   "median": 0.3093,
+   "highest": 0.8582
+  },
+  "90": {
+   "median": 0.35914999999999997,
+   "highest": 0.9295
+  },
+  "95": {
+   "median": 0.37555,
+   "highest": 0.9037
+  },
+  "100": {
+   "median": 0.40135,
+   "highest": 0.9031
+  },
+  "105": {
+   "median": 0.43,
+   "highest": 0.8623
+  },
+  "110": {
+   "median": 0.4488,
+   "highest": 0.8595
+  }
+ },
+ "typical_person_day": 0.03230991214513779,
+ "by_kind": {
+  "classroom": {
+   "60": {
+    "median": 0.3097,
+    "highest": 0.4899
+   },
+   "75": {
+    "median": 0.32305,
+    "highest": 0.5538
+   },
+   "90": {
+    "median": 0.3425,
+    "highest": 0.517
+   },
+   "95": {
+    "median": 0.36435,
+    "highest": 0.6341
+   },
+   "100": {
+    "median": 0.38645,
+    "highest": 0.5845
+   },
+   "105": {
+    "median": 0.42574999999999996,
+    "highest": 0.5551
+   },
+   "110": {
+    "median": 0.41300000000000003,
+    "highest": 0.5524
+   }
+  },
+  "dental": {
+   "60": {
+    "median": 0.24880000000000002,
+    "highest": 0.4132
+   },
+   "75": {
+    "median": 0.38485,
+    "highest": 0.5257
+   },
+   "90": {
+    "median": 0.41925,
+    "highest": 0.5178
+   },
+   "95": {
+    "median": 0.3987,
+    "highest": 0.5853
+   },
+   "100": {
+    "median": 0.39280000000000004,
+    "highest": 0.6768
+   },
+   "105": {
+    "median": 0.3881,
+    "highest": 0.6455
+   },
+   "110": {
+    "median": 0.39990000000000003,
+    "highest": 0.5977
+   }
+  },
+  "exam": {
+   "60": {
+    "median": 0.08145,
+    "highest": 0.3382
+   },
+   "75": {
+    "median": 0.1111,
+    "highest": 0.3487
+   },
+   "90": {
+    "median": 0.10855000000000001,
+    "highest": 0.2505
+   },
+   "95": {
+    "median": 0.0947,
+    "highest": 0.2357
+   },
+   "100": {
+    "median": 0.1051,
+    "highest": 0.2265
+   },
+   "105": {
+    "median": 0.0955,
+    "highest": 0.2028
+   },
+   "110": {
+    "median": 0.09575,
+    "highest": 0.2245
+   }
+  },
+  "hall": {
+   "60": {
+    "median": 0.3572,
+    "highest": 0.5177
+   },
+   "75": {
+    "median": 0.51105,
+    "highest": 0.6284
+   },
+   "90": {
+    "median": 0.5142,
+    "highest": 0.654
+   },
+   "95": {
+    "median": 0.49965000000000004,
+    "highest": 0.5978
+   },
+   "100": {
+    "median": 0.5234,
+    "highest": 0.6225
+   },
+   "105": {
+    "median": 0.52475,
+    "highest": 0.7098
+   },
+   "110": {
+    "median": 0.523,
+    "highest": 0.585
+   }
+  },
+  "infusion": {
+   "60": {
+    "median": 0.1859,
+    "highest": 0.3509
+   },
+   "75": {
+    "median": 0.22375,
+    "highest": 0.4642
+   },
+   "90": {
+    "median": 0.28274999999999995,
+    "highest": 0.5565
+   },
+   "95": {
+    "median": 0.31795,
+    "highest": 0.5748
+   },
+   "100": {
+    "median": 0.3429,
+    "highest": 0.6822
+   },
+   "105": {
+    "median": 0.37385,
+    "highest": 0.8623
+   },
+   "110": {
+    "median": 0.46209999999999996,
+    "highest": 0.8411
+   }
+  },
+  "lobby": {
+   "60": {
+    "median": 0.32855,
+    "highest": 0.5638
+   },
+   "75": {
+    "median": 0.4071,
+    "highest": 0.6552
+   },
+   "90": {
+    "median": 0.39155,
+    "highest": 0.6323
+   },
+   "95": {
+    "median": 0.43645,
+    "highest": 0.6241
+   },
+   "100": {
+    "median": 0.44930000000000003,
+    "highest": 0.603
+   },
+   "105": {
+    "median": 0.48185,
+    "highest": 0.5842
+   },
+   "110": {
+    "median": 0.41795000000000004,
+    "highest": 0.6752
+   }
+  },
+  "office": {
+   "60": {
+    "median": 0.29645,
+    "highest": 0.6004
+   },
+   "75": {
+    "median": 0.45325000000000004,
+    "highest": 0.7192
+   },
+   "90": {
+    "median": 0.53945,
+    "highest": 0.7561
+   },
+   "95": {
+    "median": 0.5611999999999999,
+    "highest": 0.7899
+   },
+   "100": {
+    "median": 0.5830500000000001,
+    "highest": 0.7829
+   },
+   "105": {
+    "median": 0.58355,
+    "highest": 0.7687
+   },
+   "110": {
+    "median": 0.5823499999999999,
+    "highest": 0.7728
+   }
+  },
+  "restaurant": {
+   "60": {
+    "median": 0.29655,
+    "highest": 0.3704
+   },
+   "75": {
+    "median": 0.30485,
+    "highest": 0.4551
+   },
+   "90": {
+    "median": 0.3374,
+    "highest": 0.3676
+   },
+   "95": {
+    "median": 0.31725000000000003,
+    "highest": 0.4335
+   },
+   "100": {
+    "median": 0.3486,
+    "highest": 0.5516
+   },
+   "105": {
+    "median": 0.39949999999999997,
+    "highest": 0.6789
+   },
+   "110": {
+    "median": 0.512,
+    "highest": 0.7342
+   }
+  },
+  "shop": {
+   "60": {
+    "median": 0.5407,
+    "highest": 0.5694
+   },
+   "75": {
+    "median": 0.7424999999999999,
+    "highest": 0.8582
+   },
+   "90": {
+    "median": 0.45915,
+    "highest": 0.6824
+   },
+   "95": {
+    "median": 0.49685,
+    "highest": 0.6078
+   },
+   "100": {
+    "median": 0.54355,
+    "highest": 0.6001
+   },
+   "105": {
+    "median": 0.54365,
+    "highest": 0.6554
+   },
+   "110": {
+    "median": 0.54635,
+    "highest": 0.724
+   }
+  },
+  "waiting": {
+   "60": {
+    "median": 0.21905,
+    "highest": 0.5207
+   },
+   "75": {
+    "median": 0.2281,
+    "highest": 0.52
+   },
+   "90": {
+    "median": 0.2531,
+    "highest": 0.4681
+   },
+   "95": {
+    "median": 0.27565,
+    "highest": 0.5114
+   },
+   "100": {
+    "median": 0.26795,
+    "highest": 0.558
+   },
+   "105": {
+    "median": 0.29069999999999996,
+    "highest": 0.6104
+   },
+   "110": {
+    "median": 0.2802,
+    "highest": 0.6508
+   }
+  },
+  "ward": {
+   "60": {
+    "median": 0.31845,
+    "highest": 0.6507
+   },
+   "75": {
+    "median": 0.3317,
+    "highest": 0.733
+   },
+   "90": {
+    "median": 0.46975,
+    "highest": 0.9295
+   },
+   "95": {
+    "median": 0.48019999999999996,
+    "highest": 0.9037
+   },
+   "100": {
+    "median": 0.49824999999999997,
+    "highest": 0.9031
+   },
+   "105": {
+    "median": 0.5168,
+    "highest": 0.8503
+   },
+   "110": {
+    "median": 0.54375,
+    "highest": 0.8595
+   }
+  }
+ },
+ "reflection": [
+  {
+   "ceiling": 2.4,
+   "tilt": 60,
+   "check_add_median": 0.0006522811650067073,
+   "check_add_high": 0.003927917464567887,
+   "bz_add_median": 0.05624507469579166
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 75,
+   "check_add_median": 0.002422780908964306,
+   "check_add_high": 0.006777669648186269,
+   "bz_add_median": 0.05357083310193065
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 90,
+   "check_add_median": 0.0043426903913384995,
+   "check_add_high": 0.00908786276767537,
+   "bz_add_median": 0.056765040398027926
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 95,
+   "check_add_median": 0.005561956369829146,
+   "check_add_high": 0.017513575605100584,
+   "bz_add_median": 0.05986705357533424
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 100,
+   "check_add_median": 0.015948610854395584,
+   "check_add_high": 0.04227562274073593,
+   "bz_add_median": 0.06618244769453395
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 105,
+   "check_add_median": 0.025305773554781363,
+   "check_add_high": 0.06064152610477147,
+   "bz_add_median": 0.07881827092677701
+  },
+  {
+   "ceiling": 2.4,
+   "tilt": 110,
+   "check_add_median": 0.034737505101848254,
+   "check_add_high": 0.0632016832308182,
+   "bz_add_median": 0.10672118881511275
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 60,
+   "check_add_median": 0.0015168157150087236,
+   "check_add_high": 0.007129044695332931,
+   "bz_add_median": 0.058846224758586044
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 75,
+   "check_add_median": 0.005038279735748996,
+   "check_add_high": 0.012607450270981646,
+   "bz_add_median": 0.0592924977971707
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 90,
+   "check_add_median": 0.009414745031577132,
+   "check_add_high": 0.027417512947244926,
+   "bz_add_median": 0.06674191856063885
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 95,
+   "check_add_median": 0.01844067912909375,
+   "check_add_high": 0.035900127607636945,
+   "bz_add_median": 0.07238471743512703
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 100,
+   "check_add_median": 0.024396831277606723,
+   "check_add_high": 0.041712806077506936,
+   "bz_add_median": 0.08453831204685913
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 105,
+   "check_add_median": 0.03285553250503148,
+   "check_add_high": 0.054231870481167954,
+   "bz_add_median": 0.10890352495990333
+  },
+  {
+   "ceiling": 2.7,
+   "tilt": 110,
+   "check_add_median": 0.043122950763499035,
+   "check_add_high": 0.06872604856341358,
+   "bz_add_median": 0.15993131468767777
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 60,
+   "check_add_median": 0.002248820111547367,
+   "check_add_high": 0.007539587899850986,
+   "bz_add_median": 0.06249748100934005
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 75,
+   "check_add_median": 0.009460417324613224,
+   "check_add_high": 0.018639635208738126,
+   "bz_add_median": 0.06576841363088864
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 90,
+   "check_add_median": 0.020611836251519744,
+   "check_add_high": 0.04041771314273235,
+   "bz_add_median": 0.07681298588093867
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 95,
+   "check_add_median": 0.027330756602078288,
+   "check_add_high": 0.04599108782325523,
+   "bz_add_median": 0.087504144660639
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 100,
+   "check_add_median": 0.03626975052027037,
+   "check_add_high": 0.058661880789443455,
+   "bz_add_median": 0.10736666069776282
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 105,
+   "check_add_median": 0.04512656083495292,
+   "check_add_high": 0.08257385879817036,
+   "bz_add_median": 0.1488549998879321
+  },
+  {
+   "ceiling": 3.0,
+   "tilt": 110,
+   "check_add_median": 0.05738442366013885,
+   "check_add_high": 0.18949024025445382,
+   "bz_add_median": 0.23514611429009669
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 60,
+   "check_add_median": 0.002852888400899811,
+   "check_add_high": 0.007145189007617958,
+   "bz_add_median": 0.06669868998250345
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 75,
+   "check_add_median": 0.01566192732211058,
+   "check_add_high": 0.027274971260220715,
+   "bz_add_median": 0.07009100402061727
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 90,
+   "check_add_median": 0.02974691187527534,
+   "check_add_high": 0.050769586239870046,
+   "bz_add_median": 0.0857731760462398
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 95,
+   "check_add_median": 0.039356716118068236,
+   "check_add_high": 0.07149651079549568,
+   "bz_add_median": 0.09793651017482481
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 100,
+   "check_add_median": 0.0454109618636902,
+   "check_add_high": 0.13346132683708034,
+   "bz_add_median": 0.12126459613343524
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 105,
+   "check_add_median": 0.05521658388379502,
+   "check_add_high": 0.19227859095633693,
+   "bz_add_median": 0.1695959724685046
+  },
+  {
+   "ceiling": 3.3,
+   "tilt": 110,
+   "check_add_median": 0.07694493251475121,
+   "check_add_high": 0.23763651782913153,
+   "bz_add_median": 0.27453429589377576
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 60,
+   "check_add_median": 0.0026347380019670075,
+   "check_add_high": 0.00732385278794867,
+   "bz_add_median": 0.06769062764454925
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 75,
+   "check_add_median": 0.019856736898338445,
+   "check_add_high": 0.032384440409465975,
+   "bz_add_median": 0.07285776671247038
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 90,
+   "check_add_median": 0.032226064606892035,
+   "check_add_high": 0.04605691474690299,
+   "bz_add_median": 0.09495013466646204
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 95,
+   "check_add_median": 0.04270426438910735,
+   "check_add_high": 0.08201480904130953,
+   "bz_add_median": 0.11697297420657785
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 100,
+   "check_add_median": 0.055616935865891004,
+   "check_add_high": 0.183464167018625,
+   "bz_add_median": 0.15688360258328973
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 105,
+   "check_add_median": 0.07452669253914002,
+   "check_add_high": 0.2165177338494495,
+   "bz_add_median": 0.25213606774049646
+  },
+  {
+   "ceiling": 3.6,
+   "tilt": 110,
+   "check_add_median": 0.10595577456287508,
+   "check_add_high": 0.26527561380886544,
+   "bz_add_median": 0.4532138510909306
+  }
+ ],
+ "reflection_by_tilt": {
+  "60": {
+   "median": 0.002211108748873092,
+   "highest": 0.007539587899850986
+  },
+  "75": {
+   "median": 0.009289732413385487,
+   "highest": 0.032384440409465975
+  },
+  "90": {
+   "median": 0.020342455191652564,
+   "highest": 0.050769586239870046
+  },
+  "95": {
+   "median": 0.02683326903810046,
+   "highest": 0.08201480904130953
+  },
+  "100": {
+   "median": 0.03499129499803966,
+   "highest": 0.183464167018625
+  },
+  "105": {
+   "median": 0.042937892780948506,
+   "highest": 0.2165177338494495
+  },
+  "110": {
+   "median": 0.055993082160790575,
+   "highest": 0.26527561380886544
+  }
+ },
+ "pathogen": {
+  "office": {
+   "days": 20,
+   "vent_ach": 2.0,
+   "dep": 0.87,
+   "ks": [
+    0.41,
+    1.14,
+    1.8,
+    2.36,
+    2.62,
+    4.11,
+    5.9,
+    6.3,
+    8.4,
+    12.4,
+    20.06,
+    20.8
+   ],
+   "conds": [
+    {
+     "tilt": 60,
+     "what": "today",
+     "mw": 13.422837492632114,
+     "cut": 0.36070877083018216,
+     "cut_low_day": 0.33943118572073017,
+     "cut_high_day": 0.37716780619007706,
+     "each": 1.6193467469074707,
+     "each_formula": 1.6862665460122517,
+     "room_mean": 0.17878144041690539,
+     "bz": 0.16685749189812682,
+     "up": 0.2338489638187877,
+     "cut_by_k": {
+      "0.41": 0.08057934811397369,
+      "1.14": 0.19635942957663793,
+      "1.8": 0.2788325951764611,
+      "2.36": 0.33679459739923606,
+      "2.62": 0.36070877083018216,
+      "4.11": 0.47067197294025964,
+      "5.9": 0.5620978060437953,
+      "6.3": 0.5784837846006506,
+      "8.4": 0.6481882071431175,
+      "12.4": 0.7338560388395284,
+      "20.06": 0.821026957157182,
+      "20.8": 0.8266874271490382
+     }
+    },
+    {
+     "tilt": 60,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.8132990443677617,
+     "cut_low_day": 0.7741825694702515,
+     "cut_high_day": 0.8438865492640653,
+     "each": 12.502176271305743,
+     "each_formula": 12.303408571243287,
+     "room_mean": 1.3044326305389404,
+     "bz": 1.2174326181411743,
+     "up": 1.7062186002731323,
+     "cut_by_k": {
+      "0.41": 0.3920856637679163,
+      "1.14": 0.6458775950463311,
+      "1.8": 0.745418184104874,
+      "2.36": 0.7957645370640809,
+      "2.62": 0.8132990443677617,
+      "4.11": 0.8768835721203507,
+      "5.9": 0.9148868528088825,
+      "6.3": 0.9206686920839076,
+      "8.4": 0.9424506159002497,
+      "12.4": 0.9639492394759308,
+      "20.06": 0.9808458340485281,
+      "20.8": 0.9817827078829271
+     }
+    },
+    {
+     "tilt": 75,
+     "what": "today",
+     "mw": 22.147497588121485,
+     "cut": 0.485733166353551,
+     "cut_low_day": 0.45956431466287073,
+     "cut_high_day": 0.5016678883596226,
+     "each": 2.710760438409068,
+     "each_formula": 2.8059871472523845,
+     "room_mean": 0.29749651688426465,
+     "bz": 0.24938763284355575,
+     "up": 0.46722050778272095,
+     "cut_by_k": {
+      "0.41": 0.12773288485411233,
+      "1.14": 0.29001959035668523,
+      "1.8": 0.3927333259842379,
+      "2.36": 0.45942070618944736,
+      "2.62": 0.485733166353551,
+      "4.11": 0.5986075044420451,
+      "5.9": 0.683465144336013,
+      "6.3": 0.6979066228295837,
+      "8.4": 0.756958796663555,
+      "12.4": 0.8246644150854971,
+      "20.06": 0.8885279510827182,
+      "20.8": 0.8925046514640298
+     }
+    },
+    {
+     "tilt": 75,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.8139044430282484,
+     "cut_low_day": 0.776374284564662,
+     "cut_high_day": 0.837577757013545,
+     "each": 12.55218442343388,
+     "each_formula": 12.408079542160035,
+     "room_mean": 1.3155300617218018,
+     "bz": 1.102792501449585,
+     "up": 2.066049814224243,
+     "cut_by_k": {
+      "0.41": 0.3944662424927238,
+      "1.14": 0.647533312482429,
+      "1.8": 0.7464648354851248,
+      "2.36": 0.7964819843620435,
+      "2.62": 0.8139044430282484,
+      "4.11": 0.877123640625119,
+      "5.9": 0.9149620419679995,
+      "6.3": 0.9207231731295803,
+      "8.4": 0.9424350282847497,
+      "12.4": 0.9638641818377465,
+      "20.06": 0.9806886800899065,
+      "20.8": 0.9816213358133219
+     }
+    },
+    {
+     "tilt": 90,
+     "what": "today",
+     "mw": 42.48114866560643,
+     "cut": 0.5888569842989347,
+     "cut_low_day": 0.5581943017862294,
+     "cut_high_day": 0.6027246359931586,
+     "each": 4.110539351024086,
+     "each_formula": 4.2996094355411545,
+     "room_mean": 0.45585341767823945,
+     "bz": 0.33502140281690174,
+     "up": 0.8184074017508248,
+     "cut_by_k": {
+      "0.41": 0.18281496614439913,
+      "1.14": 0.38351435964057845,
+      "1.8": 0.495637663535034,
+      "2.36": 0.5632168108355027,
+      "2.62": 0.5888569842989347,
+      "4.11": 0.6929052314170703,
+      "5.9": 0.765440058349344,
+      "6.3": 0.7773466043750281,
+      "8.4": 0.8248012420002097,
+      "12.4": 0.8768910799095024,
+      "20.06": 0.9237751134154578,
+      "20.8": 0.9266169445111319
+     }
+    },
+    {
+     "tilt": 90,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.7697475285225648,
+     "cut_low_day": 0.732231453122814,
+     "cut_high_day": 0.785469209874218,
+     "each": 9.594578475898187,
+     "each_formula": 9.91234274482727,
+     "room_mean": 1.050926923751831,
+     "bz": 0.7723601460456848,
+     "up": 1.8867608308792114,
+     "cut_by_k": {
+      "0.41": 0.3402744326972895,
+      "1.14": 0.5896139553232392,
+      "1.8": 0.69497837979917,
+      "2.36": 0.7501836635181721,
+      "2.62": 0.7697475285225648,
+      "4.11": 0.8423724355547566,
+      "5.9": 0.8873184835837842,
+      "6.3": 0.894286299900933,
+      "8.4": 0.9209247699324339,
+      "12.4": 0.9479981151331802,
+      "20.06": 0.9701631584491788,
+      "20.8": 0.9714301957952094
+     }
+    },
+    {
+     "tilt": 105,
+     "what": "today",
+     "mw": 97.9362688821651,
+     "cut": 0.6441052316965896,
+     "cut_low_day": 0.6088791917184744,
+     "cut_high_day": 0.6670770565376843,
+     "each": 5.194181481738568,
+     "each_formula": 5.8470023803710935,
+     "room_mean": 0.6199111938476562,
+     "bz": 0.3100951910018921,
+     "up": 1.356624960899353,
+     "cut_by_k": {
+      "0.41": 0.22864492828153496,
+      "1.14": 0.4469418714186365,
+      "1.8": 0.5573320166872546,
+      "2.36": 0.6206419013172412,
+      "2.62": 0.6441052316965896,
+      "4.11": 0.7365885394495996,
+      "5.9": 0.7988704235554349,
+      "6.3": 0.8089511770206063,
+      "8.4": 0.8487836363944158,
+      "12.4": 0.8919497677082617,
+      "20.06": 0.9304205940926593,
+      "20.8": 0.932746932274774
+     }
+    },
+    {
+     "tilt": 105,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.6441052316965896,
+     "cut_low_day": 0.6088791917184744,
+     "cut_high_day": 0.6670770565376843,
+     "each": 5.194181481738568,
+     "each_formula": 5.8470023803710935,
+     "room_mean": 0.6199111938476562,
+     "bz": 0.3100951910018921,
+     "up": 1.356624960899353,
+     "cut_by_k": {
+      "0.41": 0.22864492828153496,
+      "1.14": 0.4469418714186365,
+      "1.8": 0.5573320166872546,
+      "2.36": 0.6206419013172412,
+      "2.62": 0.6441052316965896,
+      "4.11": 0.7365885394495996,
+      "5.9": 0.7988704235554349,
+      "6.3": 0.8089511770206063,
+      "8.4": 0.8487836363944158,
+      "12.4": 0.8919497677082617,
+      "20.06": 0.9304205940926593,
+      "20.8": 0.932746932274774
+     }
+    }
+   ]
+  },
+  "classroom": {
+   "days": 20,
+   "vent_ach": 3.0,
+   "dep": 0.87,
+   "ks": [
+    0.41,
+    1.14,
+    1.8,
+    2.36,
+    2.62,
+    4.11,
+    5.9,
+    6.3,
+    8.4,
+    12.4,
+    20.06,
+    20.8
+   ],
+   "conds": [
+    {
+     "tilt": 60,
+     "what": "today",
+     "mw": 12.93416441232024,
+     "cut": 0.2775001785622649,
+     "cut_low_day": 0.2568210059148778,
+     "cut_high_day": 0.298540486885283,
+     "each": 1.4864027078912099,
+     "each_formula": 1.6116000678160578,
+     "room_mean": 0.17086514713910705,
+     "bz": 0.16322706122960834,
+     "up": 0.2207765058441567,
+     "cut_by_k": {
+      "0.41": 0.05749644401405054,
+      "1.14": 0.1443656495226108,
+      "1.8": 0.20962602919276613,
+      "2.36": 0.25734040829016286,
+      "2.62": 0.2775001785622649,
+      "4.11": 0.37404622502343254,
+      "5.9": 0.459613188474927,
+      "6.3": 0.4755088882532984,
+      "8.4": 0.5452006899108996,
+      "12.4": 0.6359071093384087,
+      "20.06": 0.7349362759084749,
+      "20.8": 0.7416416270019861
+     }
+    },
+    {
+     "tilt": 60,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.7328574063017207,
+     "cut_low_day": 0.6852639102426308,
+     "cut_high_day": 0.7777750587396706,
+     "each": 10.616645302137481,
+     "each_formula": 12.20288319683075,
+     "room_mean": 1.2937747240066528,
+     "bz": 1.235939860343933,
+     "up": 1.671698808670044,
+     "cut_by_k": {
+      "0.41": 0.31216012078084143,
+      "1.14": 0.5517364660078901,
+      "1.8": 0.6567148568802987,
+      "2.36": 0.7127875487996664,
+      "2.62": 0.7328574063017207,
+      "4.11": 0.8084429019170448,
+      "5.9": 0.856380206468175,
+      "6.3": 0.8639318961957461,
+      "8.4": 0.893260300795651,
+      "12.4": 0.924294039269317,
+      "20.06": 0.9517637787445702,
+      "20.8": 0.9534408520807724
+     }
+    },
+    {
+     "tilt": 75,
+     "what": "today",
+     "mw": 21.860350706843285,
+     "cut": 0.39099883398215424,
+     "cut_low_day": 0.35935947587242445,
+     "cut_high_day": 0.42271966441331377,
+     "each": 2.484667636033058,
+     "each_formula": 2.73886322110758,
+     "room_mean": 0.2903799004566985,
+     "bz": 0.2538635297267514,
+     "up": 0.45309519251667374,
+     "cut_by_k": {
+      "0.41": 0.0933224140488503,
+      "1.14": 0.22095505006307384,
+      "1.8": 0.307770459040982,
+      "2.36": 0.3669741659659374,
+      "2.62": 0.39099883398215424,
+      "4.11": 0.4987279915401569,
+      "5.9": 0.5852615909597291,
+      "6.3": 0.6005159951366734,
+      "8.4": 0.6646476437690163,
+      "12.4": 0.7420474824454721,
+      "20.06": 0.819780108749008,
+      "20.8": 0.8248153333510079
+     }
+    },
+    {
+     "tilt": 75,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.7318921622827899,
+     "cut_low_day": 0.6777677179303894,
+     "cut_high_day": 0.781628774905448,
+     "each": 10.56449036384355,
+     "each_formula": 12.270344993591308,
+     "room_mean": 1.3009271621704102,
+     "bz": 1.1373306512832642,
+     "up": 2.0299057960510254,
+     "cut_by_k": {
+      "0.41": 0.31202158779226874,
+      "1.14": 0.5511125521815041,
+      "1.8": 0.6558680225366098,
+      "2.36": 0.7118481379003483,
+      "2.62": 0.7318921622827899,
+      "4.11": 0.807423507364397,
+      "5.9": 0.8553605351330346,
+      "6.3": 0.8629136404475586,
+      "8.4": 0.8922469303458953,
+      "12.4": 0.9232753659690038,
+      "20.06": 0.9507284672605939,
+      "20.8": 0.9524049651360711
+     }
+    },
+    {
+     "tilt": 90,
+     "what": "today",
+     "mw": 42.39903836041332,
+     "cut": 0.4889663031816352,
+     "cut_low_day": 0.4458952089478353,
+     "cut_high_day": 0.5317257632673842,
+     "each": 3.7028861405699094,
+     "each_formula": 4.209825754624131,
+     "room_mean": 0.44633436753860595,
+     "bz": 0.33813555518207783,
+     "up": 0.802963342816863,
+     "cut_by_k": {
+      "0.41": 0.13503063514430827,
+      "1.14": 0.29922696081656885,
+      "1.8": 0.3997324619738857,
+      "2.36": 0.4638654797988577,
+      "2.62": 0.4889663031816352,
+      "4.11": 0.5956125992595785,
+      "5.9": 0.6750458696745939,
+      "6.3": 0.6885340912051177,
+      "8.4": 0.7436941604576148,
+      "12.4": 0.8071990421675317,
+      "20.06": 0.8679751464544061,
+      "20.8": 0.8718179619649662
+     }
+    },
+    {
+     "tilt": 90,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.6803091166259616,
+     "cut_low_day": 0.6224823304475855,
+     "cut_high_day": 0.7344161301802448,
+     "each": 8.235443731005928,
+     "each_formula": 9.724150428771972,
+     "room_mean": 1.0309743881225586,
+     "bz": 0.7810491919517517,
+     "up": 1.8547409772872925,
+     "cut_by_k": {
+      "0.41": 0.2626205179784916,
+      "1.14": 0.490179196053671,
+      "1.8": 0.5982649033893492,
+      "2.36": 0.6583690656535769,
+      "2.62": 0.6803091166259616,
+      "4.11": 0.7650639803036645,
+      "5.9": 0.8206288880751339,
+      "6.3": 0.8295135354063963,
+      "8.4": 0.8643564149287262,
+      "12.4": 0.9017910638143416,
+      "20.06": 0.9353683180876796,
+      "20.8": 0.9374311692274345
+     }
+    },
+    {
+     "tilt": 105,
+     "what": "today",
+     "mw": 97.9362688821651,
+     "cut": 0.5399915458713006,
+     "cut_low_day": 0.49094197833337283,
+     "cut_high_day": 0.5924928820142948,
+     "each": 4.542888861640935,
+     "each_formula": 5.66503239440918,
+     "room_mean": 0.6006183624267578,
+     "bz": 0.297914981842041,
+     "up": 1.323466181755066,
+     "cut_by_k": {
+      "0.41": 0.1672185425600997,
+      "1.14": 0.34945246861338164,
+      "1.8": 0.45258551923516316,
+      "2.36": 0.5157595780763057,
+      "2.62": 0.5399915458713006,
+      "4.11": 0.640188586996263,
+      "5.9": 0.7122349441818318,
+      "6.3": 0.7242726364147077,
+      "8.4": 0.7729590162907678,
+      "12.4": 0.828044471055599,
+      "20.06": 0.880046911309216,
+      "20.8": 0.8833230512688501
+     }
+    },
+    {
+     "tilt": 105,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.5399915458713006,
+     "cut_low_day": 0.49094197833337283,
+     "cut_high_day": 0.5924928820142948,
+     "each": 4.542888861640935,
+     "each_formula": 5.66503239440918,
+     "room_mean": 0.6006183624267578,
+     "bz": 0.297914981842041,
+     "up": 1.323466181755066,
+     "cut_by_k": {
+      "0.41": 0.1672185425600997,
+      "1.14": 0.34945246861338164,
+      "1.8": 0.45258551923516316,
+      "2.36": 0.5157595780763057,
+      "2.62": 0.5399915458713006,
+      "4.11": 0.640188586996263,
+      "5.9": 0.7122349441818318,
+      "6.3": 0.7242726364147077,
+      "8.4": 0.7729590162907678,
+      "12.4": 0.828044471055599,
+      "20.06": 0.880046911309216,
+      "20.8": 0.8833230512688501
+     }
+    }
+   ]
+  },
+  "waiting": {
+   "days": 10,
+   "vent_ach": 2.0,
+   "dep": 0.87,
+   "ks": [
+    0.41,
+    1.14,
+    1.8,
+    2.36,
+    2.62,
+    4.11,
+    5.9,
+    6.3,
+    8.4,
+    12.4,
+    20.06,
+    20.8
+   ],
+   "conds": [
+    {
+     "tilt": 60,
+     "what": "today",
+     "mw": 12.834470558391539,
+     "cut": 0.2558585991086383,
+     "cut_low_day": 0.24176993596929963,
+     "cut_high_day": 0.2622232675391961,
+     "each": 0.9867938789082311,
+     "each_formula": 1.1196778343828835,
+     "room_mean": 0.11871054223737101,
+     "bz": 0.11275758534426156,
+     "up": 0.16104202400803744,
+     "cut_by_k": {
+      "0.41": 0.05216731525550503,
+      "1.14": 0.13182761533771595,
+      "1.8": 0.19233439275996583,
+      "2.36": 0.23692816161855462,
+      "2.62": 0.2558585991086383,
+      "4.11": 0.34724226967504956,
+      "5.9": 0.4292282753636766,
+      "6.3": 0.4445622058895557,
+      "8.4": 0.5121855370283492,
+      "12.4": 0.6012416531894212,
+      "20.06": 0.7001768199260466,
+      "20.8": 0.7069613199786196
+     }
+    },
+    {
+     "tilt": 60,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.6995403045785636,
+     "cut_low_day": 0.6719378426311414,
+     "cut_high_day": 0.7194288192548661,
+     "each": 6.682029918603317,
+     "each_formula": 8.543949588775636,
+     "room_mean": 0.9058470726013184,
+     "bz": 0.8604217171669006,
+     "up": 1.2288668155670166,
+     "cut_by_k": {
+      "0.41": 0.290072098469917,
+      "1.14": 0.5203698578142804,
+      "1.8": 0.6235257478286453,
+      "2.36": 0.6793800063482835,
+      "2.62": 0.6995403045785636,
+      "4.11": 0.7765992111222988,
+      "5.9": 0.8268858279515972,
+      "6.3": 0.8349587921935238,
+      "8.4": 0.8668446046058905,
+      "12.4": 0.9017922480177377,
+      "20.06": 0.9341185708054353,
+      "20.8": 0.936138871796041
+     }
+    },
+    {
+     "tilt": 75,
+     "what": "today",
+     "mw": 21.927829161532458,
+     "cut": 0.36119873520022616,
+     "cut_low_day": 0.34260640894952765,
+     "cut_high_day": 0.37105091757748443,
+     "each": 1.6227901025674616,
+     "each_formula": 1.878118900904475,
+     "room_mean": 0.1991220208762166,
+     "bz": 0.16696810401572512,
+     "up": 0.32623248528714477,
+     "cut_by_k": {
+      "0.41": 0.08410148454739345,
+      "1.14": 0.20126882841213126,
+      "1.8": 0.2823769452807567,
+      "2.36": 0.3383391890876687,
+      "2.62": 0.36119873520022616,
+      "4.11": 0.46478113171961216,
+      "5.9": 0.5493143761485874,
+      "6.3": 0.5643488497704305,
+      "8.4": 0.628043044183897,
+      "12.4": 0.7061661137341742,
+      "20.06": 0.7866232681712064,
+      "20.8": 0.7919333271853917
+     }
+    },
+    {
+     "tilt": 75,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.6952345578744545,
+     "cut_low_day": 0.6684445071245368,
+     "cut_high_day": 0.7147126705812794,
+     "each": 6.54707819621402,
+     "each_formula": 8.388242918014527,
+     "room_mean": 0.8893387317657471,
+     "bz": 0.7457296848297119,
+     "up": 1.457052230834961,
+     "cut_by_k": {
+      "0.41": 0.2857670267408623,
+      "1.14": 0.5150850243181484,
+      "1.8": 0.6186073381598486,
+      "2.36": 0.6748841396649258,
+      "2.62": 0.6952345578744545,
+      "4.11": 0.77317451497053,
+      "5.9": 0.8241065619448305,
+      "6.3": 0.8322811610879592,
+      "8.4": 0.8645433345476785,
+      "12.4": 0.8998282671879879,
+      "20.06": 0.932411611418525,
+      "20.8": 0.934450134678619
+     }
+    },
+    {
+     "tilt": 90,
+     "what": "today",
+     "mw": 42.432625906164354,
+     "cut": 0.4501586408976467,
+     "cut_low_day": 0.4278863721129458,
+     "cut_high_day": 0.46363946388917976,
+     "each": 2.349687374346366,
+     "each_formula": 2.830897520975033,
+     "room_mean": 0.30013756583704765,
+     "bz": 0.21126311858019398,
+     "up": 0.5693650515643958,
+     "cut_by_k": {
+      "0.41": 0.12001586618812712,
+      "1.14": 0.27040634263906127,
+      "1.8": 0.3648321042465085,
+      "2.36": 0.42601453632833897,
+      "2.62": 0.4501586408976467,
+      "4.11": 0.5540286250272436,
+      "5.9": 0.6328871190774514,
+      "6.3": 0.6464249684808518,
+      "8.4": 0.7023210775908033,
+      "12.4": 0.7680096410514653,
+      "20.06": 0.8328690469331119,
+      "20.8": 0.8370612450837254
+     }
+    },
+    {
+     "tilt": 90,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.6380003390605736,
+     "cut_low_day": 0.6112413870431406,
+     "cut_high_day": 0.6572960083668913,
+     "each": 5.058184221366547,
+     "each_formula": 6.533829450130463,
+     "room_mean": 0.6927300095558167,
+     "bz": 0.4876040816307068,
+     "up": 1.3141182661056519,
+     "cut_by_k": {
+      "0.41": 0.23631964917809994,
+      "1.14": 0.4511445728575111,
+      "1.8": 0.5564609638111919,
+      "2.36": 0.6160431609349228,
+      "2.62": 0.6380003390605736,
+      "4.11": 0.7241039247651462,
+      "5.9": 0.7820250368745129,
+      "6.3": 0.7914336819173757,
+      "8.4": 0.8288384363088241,
+      "12.4": 0.8701827362308621,
+      "20.06": 0.9087221057336835,
+      "20.8": 0.911147678880271
+     }
+    },
+    {
+     "tilt": 105,
+     "what": "today",
+     "mw": 97.9362688821651,
+     "cut": 0.4975538113034713,
+     "cut_low_day": 0.4710258061579684,
+     "cut_high_day": 0.5141024211955116,
+     "each": 2.8420544738243496,
+     "each_formula": 3.7621038100719453,
+     "room_mean": 0.3988659679889679,
+     "bz": 0.1684759557247162,
+     "up": 0.9299979209899902,
+     "cut_by_k": {
+      "0.41": 0.1488125190180794,
+      "1.14": 0.31678184764801065,
+      "1.8": 0.4139901404963161,
+      "2.36": 0.47427011022544185,
+      "2.62": 0.4975538113034713,
+      "4.11": 0.5949765832100818,
+      "5.9": 0.6665034291918782,
+      "6.3": 0.6786091119963896,
+      "8.4": 0.728117583401308,
+      "12.4": 0.785386517308092,
+      "20.06": 0.8409821389449448,
+      "20.8": 0.8445430279560888
+     }
+    },
+    {
+     "tilt": 105,
+     "what": "full",
+     "mw": 97.9362688821651,
+     "cut": 0.4975538113034713,
+     "cut_low_day": 0.4710258061579684,
+     "cut_high_day": 0.5141024211955116,
+     "each": 2.8420544738243496,
+     "each_formula": 3.7621038100719453,
+     "room_mean": 0.3988659679889679,
+     "bz": 0.1684759557247162,
+     "up": 0.9299979209899902,
+     "cut_by_k": {
+      "0.41": 0.1488125190180794,
+      "1.14": 0.31678184764801065,
+      "1.8": 0.4139901404963161,
+      "2.36": 0.47427011022544185,
+      "2.62": 0.4975538113034713,
+      "4.11": 0.5949765832100818,
+      "5.9": 0.6665034291918782,
+      "6.3": 0.6786091119963896,
+      "8.4": 0.728117583401308,
+      "12.4": 0.785386517308092,
+      "20.06": 0.8409821389449448,
+      "20.8": 0.8445430279560888
+     }
+    }
+   ]
+  }
+ },
+ "pathogen_summary": {
+  "each_today": {
+   "60": [
+    1.6193467469074707,
+    1.4864027078912099,
+    0.9867938789082311
+   ],
+   "75": [
+    2.710760438409068,
+    2.484667636033058,
+    1.6227901025674616
+   ],
+   "90": [
+    4.110539351024086,
+    3.7028861405699094,
+    2.349687374346366
+   ],
+   "105": [
+    5.194181481738568,
+    4.542888861640935,
+    2.8420544738243496
+   ]
+  },
+  "cut_today": {
+   "60": [
+    0.36070877083018216,
+    0.2775001785622649,
+    0.2558585991086383
+   ],
+   "75": [
+    0.485733166353551,
+    0.39099883398215424,
+    0.36119873520022616
+   ],
+   "90": [
+    0.5888569842989347,
+    0.4889663031816352,
+    0.4501586408976467
+   ],
+   "105": [
+    0.6441052316965896,
+    0.5399915458713006,
+    0.4975538113034713
+   ]
+  },
+  "each_rated": {
+   "60": [
+    12.502176271305743,
+    10.616645302137481,
+    6.682029918603317
+   ],
+   "75": [
+    12.55218442343388,
+    10.56449036384355,
+    6.54707819621402
+   ],
+   "90": [
+    9.594578475898187,
+    8.235443731005928,
+    5.058184221366547
+   ],
+   "105": [
+    5.194181481738568,
+    4.542888861640935,
+    2.8420544738243496
+   ]
+  },
+  "mw_today": {
+   "60": [
+    13.422837492632114,
+    12.93416441232024,
+    12.834470558391539
+   ],
+   "75": [
+    22.147497588121485,
+    21.860350706843285,
+    21.927829161532458
+   ],
+   "90": [
+    42.48114866560643,
+    42.39903836041332,
+    42.432625906164354
+   ],
+   "105": [
+    97.9362688821651,
+    97.9362688821651,
+    97.9362688821651
+   ]
+  },
+  "up_vs_default_today": [
+   3.2075782976426126,
+   3.0562974875671647,
+   2.8800892816326966
+  ],
+  "default_rated_vs_up": [
+   2.406957923064537,
+   2.336981076464778,
+   2.3511266163775484
+  ],
+  "formula_over_run_up": [
+   0.12568311310024094,
+   0.24701100267791176,
+   0.3237268478564912
+  ],
+  "formula_over_run_default": [
+   0.04132518204182034,
+   0.08422842562125576,
+   0.13466232241090959
+  ],
+  "formula_over_run_level": [
+   0.04599641759176043,
+   0.13690391624523413,
+   0.20479751982432526
+  ],
+  "each_per_room_fluence": {
+   "office": [
+    0.9603148154347037,
+    0.9660630274316967,
+    0.956026218810902,
+    0.888349472744512
+   ],
+   "classroom": [
+    0.9223148705283267,
+    0.907189383129645,
+    0.8795818060884366,
+    0.8019175435120744
+   ],
+   "waiting": [
+    0.8813194729822511,
+    0.8640507806965518,
+    0.8300149888636992,
+    0.7554428631702215
+   ]
+  },
+  "each_per_bz_fluence": {
+   "office": [
+    1.028940708649345,
+    1.1524243703451316,
+    1.3008357542850324,
+    1.7758991373704542
+   ],
+   "classroom": [
+    0.9654738918550286,
+    1.0376817932536633,
+    1.1610361084552265,
+    1.6167243379552043
+   ],
+   "waiting": [
+    0.9278481106406692,
+    1.03044553692582,
+    1.1791867886833793,
+    1.7885071349355923
+   ]
+  }
+ },
+ "geometry": [
+  {
+   "LZ": 2.4,
+   "fix_z": 2.25,
+   "tilt": 60,
+   "skin": {
+    "mj": 544.0851440429688,
+    "floor_m": 0.2865745976181414,
+    "line_m": 0.5335025773133618,
+    "off_axis_deg": 27.513432762387357
+   },
+   "eye": {
+    "mj": 403.75634765625,
+    "floor_m": 0.5452678241011475,
+    "line_m": 0.7069773688032736,
+    "off_axis_deg": 11.898151520926252
+   }
+  },
+  {
+   "LZ": 2.4,
+   "fix_z": 2.25,
+   "tilt": 75,
+   "skin": {
+    "mj": 269.57769775390625,
+    "floor_m": 0.4577390086064327,
+    "line_m": 0.641891735419611,
+    "off_axis_deg": 29.51338973303658
+   },
+   "eye": {
+    "mj": 328.0638427734375,
+    "floor_m": 0.6289077833832234,
+    "line_m": 0.7733207613920626,
+    "off_axis_deg": 20.586143132394163
+   }
+  },
+  {
+   "LZ": 2.4,
+   "fix_z": 2.25,
+   "tilt": 90,
+   "skin": {
+    "mj": 93.33091735839844,
+    "floor_m": 0.8000781211856752,
+    "line_m": 0.9179460768476545,
+    "off_axis_deg": 29.355999105767545
+   },
+   "eye": {
+    "mj": 168.36941528320312,
+    "floor_m": 0.8852191818979072,
+    "line_m": 0.9930322250561661,
+    "off_axis_deg": 27.4355510164842
+   }
+  },
+  {
+   "LZ": 2.4,
+   "fix_z": 2.25,
+   "tilt": 95,
+   "skin": {
+    "mj": 56.45269775390625,
+    "floor_m": 0.9712491956238622,
+    "line_m": 1.0704321557202958,
+    "off_axis_deg": 29.859669534805278
+   },
+   "eye": {
+    "mj": 121.84364318847656,
+    "floor_m": 0.9712491956238622,
+    "line_m": 1.0704321557202958,
+    "off_axis_deg": 29.859669534805278
+   }
+  },
+  {
+   "LZ": 2.4,
+   "fix_z": 2.25,
+   "tilt": 100,
+   "skin": {
+    "mj": 31.497648239135742,
+    "floor_m": 1.1424206755832105,
+    "line_m": 1.2278538186608368,
+    "off_axis_deg": 31.499749799215156
+   },
+   "eye": {
+    "mj": 81.53394317626953,
+    "floor_m": 1.3135924025358854,
+    "line_m": 1.3885333989501296,
+    "off_axis_deg": 28.910208193638624
+   }
+  },
+  {
+   "LZ": 2.4,
+   "fix_z": 2.25,
+   "tilt": 105,
+   "skin": {
+    "mj": 15.965333938598633,
+    "floor_m": 1.3135924025358854,
+    "line_m": 1.3885333989501296,
+    "off_axis_deg": 33.91018070908214
+   },
+   "eye": {
+    "mj": 49.359134674072266,
+    "floor_m": 1.4847642910576744,
+    "line_m": 1.5514589907567646,
+    "off_axis_deg": 31.861038174346238
+   }
+  },
+  {
+   "LZ": 2.4,
+   "fix_z": 2.25,
+   "tilt": 110,
+   "skin": {
+    "mj": 7.027347564697266,
+    "floor_m": 1.5682490235928728,
+    "line_m": 1.631534553725418,
+    "off_axis_deg": 36.13461014518783
+   },
+   "eye": {
+    "mj": 26.3249568939209,
+    "floor_m": 1.8271083711701392,
+    "line_m": 1.8817080007269988,
+    "off_axis_deg": 33.83610372412754
+   }
+  },
+  {
+   "LZ": 2.7,
+   "fix_z": 2.55,
+   "tilt": 60,
+   "skin": {
+    "mj": 200.13433837890625,
+    "floor_m": 0.5452678241011475,
+    "line_m": 0.9272631773126763,
+    "off_axis_deg": 24.794139077034842
+   },
+   "eye": {
+    "mj": 148.53111267089844,
+    "floor_m": 0.8943360665879463,
+    "line_m": 1.1671919293757986,
+    "off_axis_deg": 11.00207133846956
+   }
+  },
+  {
+   "LZ": 2.7,
+   "fix_z": 2.55,
+   "tilt": 75,
+   "skin": {
+    "mj": 100.11759948730469,
+    "floor_m": 0.8000781211856752,
+    "line_m": 1.0966426035860544,
+    "off_axis_deg": 28.150132634658117
+   },
+   "eye": {
+    "mj": 120.16009521484375,
+    "floor_m": 0.9712491956238622,
+    "line_m": 1.2271206134687818,
+    "off_axis_deg": 22.675803921409955
+   }
+  },
+  {
+   "LZ": 2.7,
+   "fix_z": 2.55,
+   "tilt": 90,
+   "skin": {
+    "mj": 33.717552185058594,
+    "floor_m": 1.3135924025358854,
+    "line_m": 1.5126218959145075,
+    "off_axis_deg": 29.72451824763887
+   },
+   "eye": {
+    "mj": 61.70429992675781,
+    "floor_m": 1.4847642910576744,
+    "line_m": 1.663437705476222,
+    "off_axis_deg": 26.799871334171698
+   }
+  },
+  {
+   "LZ": 2.7,
+   "fix_z": 2.55,
+   "tilt": 95,
+   "skin": {
+    "mj": 20.408987045288086,
+    "floor_m": 1.5682490235928728,
+    "line_m": 1.7383627354496525,
+    "off_axis_deg": 30.701689023242697
+   },
+   "eye": {
+    "mj": 44.327857971191406,
+    "floor_m": 1.7392104530504633,
+    "line_m": 1.8940308867597693,
+    "off_axis_deg": 28.45411500116203
+   }
+  },
+  {
+   "LZ": 2.7,
+   "fix_z": 2.55,
+   "tilt": 100,
+   "skin": {
+    "mj": 11.435680389404297,
+    "floor_m": 1.8271083711701392,
+    "line_m": 1.9750506322623729,
+    "off_axis_deg": 32.31745503402597
+   },
+   "eye": {
+    "mj": 29.679798126220703,
+    "floor_m": 2.0812373723340634,
+    "line_m": 2.2122497598598576,
+    "off_axis_deg": 29.90359525229872
+   }
+  },
+  {
+   "LZ": 2.7,
+   "fix_z": 2.55,
+   "tilt": 105,
+   "skin": {
+    "mj": 5.750208377838135,
+    "floor_m": 2.1694526959581295,
+    "line_m": 2.295435688491402,
+    "off_axis_deg": 34.070771866481266
+   },
+   "eye": {
+    "mj": 17.819902420043945,
+    "floor_m": 2.594435005930963,
+    "line_m": 2.7006652884058027,
+    "off_axis_deg": 31.1776447436041
+   }
+  },
+  {
+   "LZ": 2.7,
+   "fix_z": 2.55,
+   "tilt": 110,
+   "skin": {
+    "mj": 2.5475242137908936,
+    "floor_m": 2.594435005930963,
+    "line_m": 2.7006652884058027,
+    "off_axis_deg": 36.1696999309568
+   },
+   "eye": {
+    "mj": 9.50783920288086,
+    "floor_m": 3.1077382450907924,
+    "line_m": 3.1969574598358355,
+    "off_axis_deg": 33.60300002474311
+   }
+  },
+  {
+   "LZ": 3.0,
+   "fix_z": 2.85,
+   "tilt": 60,
+   "skin": {
+    "mj": 104.28663635253906,
+    "floor_m": 0.8000781211856752,
+    "line_m": 1.320085224521508,
+    "off_axis_deg": 22.69384142703111
+   },
+   "eye": {
+    "mj": 74.4806900024414,
+    "floor_m": 1.267664387761997,
+    "line_m": 1.646047690682138,
+    "off_axis_deg": 13.630168671143608
+   }
+  },
+  {
+   "LZ": 3.0,
+   "fix_z": 2.85,
+   "tilt": 75,
+   "skin": {
+    "mj": 51.34492874145508,
+    "floor_m": 1.1424206755832105,
+    "line_m": 1.5516523450824926,
+    "off_axis_deg": 27.58636398504259
+   },
+   "eye": {
+    "mj": 61.00471115112305,
+    "floor_m": 1.4062336221268494,
+    "line_m": 1.754990883167203,
+    "off_axis_deg": 21.98010605150466
+   }
+  },
+  {
+   "LZ": 3.0,
+   "fix_z": 2.85,
+   "tilt": 90,
+   "skin": {
+    "mj": 17.220932006835938,
+    "floor_m": 1.8271083711701392,
+    "line_m": 2.107326505314257,
+    "off_axis_deg": 29.885115972520484
+   },
+   "eye": {
+    "mj": 31.469755172729492,
+    "floor_m": 1.998280510839256,
+    "line_m": 2.2573491090214644,
+    "off_axis_deg": 27.719804817100155
+   }
+  },
+  {
+   "LZ": 3.0,
+   "fix_z": 2.85,
+   "tilt": 95,
+   "skin": {
+    "mj": 10.470086097717285,
+    "floor_m": 2.1694526959581295,
+    "line_m": 2.4101919010734387,
+    "off_axis_deg": 30.826688529363278
+   },
+   "eye": {
+    "mj": 22.6749210357666,
+    "floor_m": 2.423354080608114,
+    "line_m": 2.641049980594839,
+    "off_axis_deg": 28.492389900768867
+   }
+  },
+  {
+   "LZ": 3.0,
+   "fix_z": 2.85,
+   "tilt": 100,
+   "skin": {
+    "mj": 5.835450649261475,
+    "floor_m": 2.5117971653778093,
+    "line_m": 2.722429980734123,
+    "off_axis_deg": 32.6862776922311
+   },
+   "eye": {
+    "mj": 15.145190238952637,
+    "floor_m": 2.9366288495484065,
+    "line_m": 3.1186998893769817,
+    "off_axis_deg": 29.71902295231163
+   }
+  },
+  {
+   "LZ": 3.0,
+   "fix_z": 2.85,
+   "tilt": 105,
+   "skin": {
+    "mj": 2.933626413345337,
+    "floor_m": 3.0253140332864614,
+    "line_m": 3.2023467957109197,
+    "off_axis_deg": 34.140430281799844
+   },
+   "eye": {
+    "mj": 9.101967811584473,
+    "floor_m": 3.621102180276055,
+    "line_m": 3.770262722941201,
+    "off_axis_deg": 31.198726596381107
+   }
+  },
+  {
+   "LZ": 3.0,
+   "fix_z": 2.85,
+   "tilt": 110,
+   "skin": {
+    "mj": 1.3008553981781006,
+    "floor_m": 3.621102180276055,
+    "line_m": 3.770262722941201,
+    "off_axis_deg": 36.19457205189892
+   },
+   "eye": {
+    "mj": 4.851631164550781,
+    "floor_m": 4.30564431879829,
+    "line_m": 4.431825019108944,
+    "off_axis_deg": 33.7236227190035
+   }
+  },
+  {
+   "LZ": 3.3,
+   "fix_z": 3.15,
+   "tilt": 60,
+   "skin": {
+    "mj": 63.16330337524414,
+    "floor_m": 0.9712491956238622,
+    "line_m": 1.6630769675514117,
+    "off_axis_deg": 24.267373191923664
+   },
+   "eye": {
+    "mj": 45.23835754394531,
+    "floor_m": 1.6559362910450384,
+    "line_m": 2.136498303299115,
+    "off_axis_deg": 9.188791288989927
+   }
+  },
+  {
+   "LZ": 3.3,
+   "fix_z": 3.15,
+   "tilt": 75,
+   "skin": {
+    "mj": 31.10036849975586,
+    "floor_m": 1.4847642910576744,
+    "line_m": 2.006744876659711,
+    "off_axis_deg": 27.278318363558718
+   },
+   "eye": {
+    "mj": 37.06011199951172,
+    "floor_m": 1.7480266016282473,
+    "line_m": 2.208641437626307,
+    "off_axis_deg": 22.820906788225987
+   }
+  },
+  {
+   "LZ": 3.3,
+   "fix_z": 3.15,
+   "tilt": 90,
+   "skin": {
+    "mj": 10.422380447387695,
+    "floor_m": 2.3406249165554054,
+    "line_m": 2.7020408953233845,
+    "off_axis_deg": 29.975038499783665
+   },
+   "eye": {
+    "mj": 19.055828094482422,
+    "floor_m": 2.594435005930963,
+    "line_m": 2.9246526289458714,
+    "off_axis_deg": 27.54787617733575
+   }
+  },
+  {
+   "LZ": 3.3,
+   "fix_z": 3.15,
+   "tilt": 95,
+   "skin": {
+    "mj": 6.339072227478027,
+    "floor_m": 2.765527255334866,
+    "line_m": 3.0774406574294813,
+    "off_axis_deg": 31.065689708255963
+   },
+   "eye": {
+    "mj": 13.727498054504395,
+    "floor_m": 3.1077382450907924,
+    "line_m": 3.388294113562162,
+    "off_axis_deg": 28.520770048980012
+   }
+  },
+  {
+   "LZ": 3.3,
+   "fix_z": 3.15,
+   "tilt": 100,
+   "skin": {
+    "mj": 3.536938428878784,
+    "floor_m": 3.278854220608168,
+    "line_m": 3.545896924615829,
+    "off_axis_deg": 32.41093482761271
+   },
+   "eye": {
+    "mj": 9.16535758972168,
+    "floor_m": 3.710003369270707,
+    "line_m": 3.9479899949214663,
+    "off_axis_deg": 29.995489307940915
+   }
+  },
+  {
+   "LZ": 3.3,
+   "fix_z": 3.15,
+   "tilt": 105,
+   "skin": {
+    "mj": 1.7768489122390747,
+    "floor_m": 3.9633668767854426,
+    "line_m": 4.186977071826402,
+    "off_axis_deg": 33.831661100978664
+   },
+   "eye": {
+    "mj": 5.507265567779541,
+    "floor_m": 4.647931690547958,
+    "line_m": 4.840017458646197,
+    "off_axis_deg": 31.21355812564874
+   }
+  },
+  {
+   "LZ": 3.3,
+   "fix_z": 3.15,
+   "tilt": 110,
+   "skin": {
+    "mj": 0.7868524193763733,
+    "floor_m": 4.647931690547958,
+    "line_m": 4.840017458646197,
+    "off_axis_deg": 36.210987803720165
+   },
+   "eye": {
+    "mj": 2.933497905731201,
+    "floor_m": 5.503681404296581,
+    "line_m": 5.666834124976661,
+    "off_axis_deg": 33.79364483080555
+   }
+  },
+  {
+   "LZ": 3.6,
+   "fix_z": 3.2,
+   "tilt": 60,
+   "skin": {
+    "mj": 58.484195709228516,
+    "floor_m": 1.064795285489187,
+    "line_m": 1.7589169963360975,
+    "off_axis_deg": 23.009397112987724
+   },
+   "eye": {
+    "mj": 42.561912536621094,
+    "floor_m": 1.6735342840826413,
+    "line_m": 2.181906734945378,
+    "off_axis_deg": 11.036491947448642
+   }
+  },
+  {
+   "LZ": 3.6,
+   "fix_z": 3.2,
+   "tilt": 75,
+   "skin": {
+    "mj": 28.825828552246094,
+    "floor_m": 1.5682490235928728,
+    "line_m": 2.1022380930808002,
+    "off_axis_deg": 26.884960083770252
+   },
+   "eye": {
+    "mj": 34.474220275878906,
+    "floor_m": 1.8271083711701392,
+    "line_m": 2.3018090711438255,
+    "off_axis_deg": 22.460776377743308
+   }
+  },
+  {
+   "LZ": 3.6,
+   "fix_z": 3.2,
+   "tilt": 90,
+   "skin": {
+    "mj": 9.704069137573242,
+    "floor_m": 2.4320783293306976,
+    "line_m": 2.8062439309511205,
+    "off_axis_deg": 29.9899606330338
+   },
+   "eye": {
+    "mj": 17.721967697143555,
+    "floor_m": 2.765527255334866,
+    "line_m": 3.099700146788395,
+    "off_axis_deg": 26.902587773329493
+   }
+  },
+  {
+   "LZ": 3.6,
+   "fix_z": 3.2,
+   "tilt": 95,
+   "skin": {
+    "mj": 5.888606548309326,
+    "floor_m": 2.9366288495484065,
+    "line_m": 3.253273582101573,
+    "off_axis_deg": 30.53085544273372
+   },
+   "eye": {
+    "mj": 12.767867088317871,
+    "floor_m": 3.278854220608168,
+    "line_m": 3.5652328114724847,
+    "off_axis_deg": 28.158624584762997
+   }
+  },
+  {
+   "LZ": 3.6,
+   "fix_z": 3.2,
+   "tilt": 100,
+   "skin": {
+    "mj": 3.283064365386963,
+    "floor_m": 3.367658682230133,
+    "line_m": 3.6470707423903908,
+    "off_axis_deg": 32.57359040417355
+   },
+   "eye": {
+    "mj": 8.520136833190918,
+    "floor_m": 3.800871084370002,
+    "line_m": 4.050508733480277,
+    "off_axis_deg": 30.247374387768097
+   }
+  },
+  {
+   "LZ": 3.6,
+   "fix_z": 3.2,
+   "tilt": 105,
+   "skin": {
+    "mj": 1.6519174575805664,
+    "floor_m": 3.9633668767854426,
+    "line_m": 4.203364961551637,
+    "off_axis_deg": 34.47637972093414
+   },
+   "eye": {
+    "mj": 5.120938301086426,
+    "floor_m": 4.819078438871896,
+    "line_m": 5.018318144557995,
+    "off_axis_deg": 31.215569895896216
+   }
+  },
+  {
+   "LZ": 3.6,
+   "fix_z": 3.2,
+   "tilt": 110,
+   "skin": {
+    "mj": 0.7316209077835083,
+    "floor_m": 4.819078438871896,
+    "line_m": 5.018318144557995,
+    "off_axis_deg": 36.21317120468195
+   },
+   "eye": {
+    "mj": 2.7279927730560303,
+    "floor_m": 5.845990506321405,
+    "line_m": 6.011289795043988,
+    "off_axis_deg": 33.4780748637471
+   }
+  }
+ ],
+ "many_fixtures": [
+  {
+   "key": "v2o05_H30__wall__aerolamp",
+   "tilt": 90,
+   "LX": 10.5,
+   "LY": 10.3,
+   "n_fix": 7,
+   "all": 1.7608785762895867,
+   "alone_low": 1.3360157015816208,
+   "alone_high": 1.3449142728398669
+  },
+  {
+   "key": "v2L02_H33__wall__aerolamp",
+   "tilt": 90,
+   "LX": 8.8,
+   "LY": 13.0,
+   "n_fix": 7,
+   "all": 1.4375405467609668,
+   "alone_low": 0.810810714521628,
+   "alone_high": 0.813527972801318
+  },
+  {
+   "key": "v2o05_H27__wall__aerolamp",
+   "tilt": 100,
+   "LX": 10.5,
+   "LY": 10.3,
+   "n_fix": 7,
+   "all": 1.6126359471850666,
+   "alone_low": 1.2624322887762012,
+   "alone_high": 1.2668862942693662
+  }
+ ]
+}

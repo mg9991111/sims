@@ -1,0 +1,10 @@
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+324 rooms x 2 aims; 0 stored, 648 to do
+   100 of 648, 173 s
+   200 of 648, 251 s
+   300 of 648, 305 s
+   400 of 648, 368 s
+   500 of 648, 391 s
+   600 of 648, 404 s
+   648 of 648, 410 s
+wrote C:\Users\dreth\OneDrive\Desktop\naturo shots\radar_icnirp_abm\results\aim30.json 648

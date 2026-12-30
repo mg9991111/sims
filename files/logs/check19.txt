@@ -1,0 +1,15 @@
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+324 rooms x 7 aims; 0 stored, 2268 to do
+   200 of 2268, 42 s
+   400 of 2268, 72 s
+   600 of 2268, 97 s
+   800 of 2268, 122 s
+   1000 of 2268, 147 s
+   1200 of 2268, 172 s
+   1400 of 2268, 195 s
+   1600 of 2268, 217 s
+   1800 of 2268, 239 s
+   2000 of 2268, 258 s
+   2200 of 2268, 277 s
+   2268 of 2268, 283 s
+wrote C:\Users\dreth\OneDrive\Desktop\naturo shots\radar_icnirp_abm\results\check19.json 2268

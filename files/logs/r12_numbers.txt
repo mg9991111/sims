@@ -1,0 +1,355 @@
+2268 configurations = 324 rooms (a floor plan at a ceiling height) x 7 aims; 84 floor plans of 11 kinds. Fixture rated 97.9 mW; settings 19.6, 39.2, 68.6, 97.9 mW.
+   person-days simulated (the same ones under each of the seven aims): 3,873,611; rooms by ceiling: 2.4 m 60 (54 with up to 4 fixtures, 6 with 5 or more), 2.7 m 60 (54 with up to 4 fixtures, 6 with 5 or more), 3.0 m 60 (54 with up to 4 fixtures, 6 with 5 or more), 3.3 m 84 (66 with up to 4 fixtures, 18 with 5 or more), 3.6 m 60 (42 with up to 4 fixtures, 18 with 5 or more)
+   classroom  12 floor plans, ceilings [2.4, 2.7, 3.0, 3.3, 3.6], fixtures 2 to 4, open [9] h, floor 48 to 89 m2
+   dental      6 floor plans, ceilings [2.4, 2.7, 3.0, 3.3], fixtures 2 to 3, open [9] h, floor 55 to 83 m2
+   exam        6 floor plans, ceilings [2.4, 2.7, 3.0, 3.3], fixtures 1 to 1, open [9] h, floor 15 to 19 m2
+   hall        6 floor plans, ceilings [3.3, 3.6], fixtures 3 to 8, open [9] h, floor 80 to 148 m2
+   infusion    6 floor plans, ceilings [2.4, 2.7, 3.0, 3.3], fixtures 2 to 4, open [10] h, floor 52 to 76 m2
+   lobby       6 floor plans, ceilings [3.3, 3.6], fixtures 3 to 10, open [12] h, floor 92 to 172 m2
+   office     12 floor plans, ceilings [2.4, 2.7, 3.0, 3.3, 3.6], fixtures 1 to 8, open [10] h, floor 46 to 153 m2
+   restaurant  6 floor plans, ceilings [3.3, 3.6], fixtures 2 to 4, open [10] h, floor 49 to 77 m2
+   shop        6 floor plans, ceilings [3.3, 3.6], fixtures 3 to 8, open [10] h, floor 96 to 144 m2
+   waiting    12 floor plans, ceilings [2.4, 2.7, 3.0, 3.3, 3.6], fixtures 1 to 2, open [9] h, floor 21 to 40 m2
+   ward        6 floor plans, ceilings [2.4, 2.7, 3.0, 3.3], fixtures 2 to 3, open [12] h, floor 51 to 77 m2
+   floor per fixture 15 to 46 m2 (median 21); fixture height by ceiling {'2.4': [2.25], '2.7': [2.55], '3.0': [2.85], '3.3': [3.15], '3.6': [3.2]}
+   floor area 15 to 172 m2 (median 67)
+
+A. TODAY'S CHECK at rated output (multiple of the ICNIRP limit), the output it allows (mW a fixture, any level up to rated) and the breathing-zone fluence rate at that output (uW/cm2); medians over rooms
+   ceiling aim          | rooms | check: median, lowest, highest | eye plane sets it | conforms at rated | output mW | breathing zone | above 1.8 m / breathing zone | ACGIH check median, rooms that conform at rated
+   2.4 m  60 (default) |  60 | x22.95, x19.75, x24.30 |   0 |   0 |   4.3 | whole room 0.041 (at rated 0.934), breathing zone 0.042 |  1.2 | x2.68,   0
+   2.4 m  75           |  60 | x13.93, x12.74, x14.24 |  60 |   0 |   7.0 | whole room 0.069 (at rated 0.930), breathing zone 0.064 |  1.7 | x2.23,   0
+   2.4 m  level        |  60 | x 7.22, x 6.85, x 7.33 |  60 |   0 |  13.6 | whole room 0.109 (at rated 0.768), breathing zone 0.092 |  2.4 | x1.16,   0
+   2.4 m  5 up         |  60 | x 5.23, x 5.07, x 5.27 |  60 |   0 |  18.7 | whole room 0.132 (at rated 0.684), breathing zone 0.104 |  2.7 | x0.84,  60
+   2.4 m  10 up        |  60 | x 3.51, x 3.34, x 3.53 |  60 |   0 |  27.9 | whole room 0.168 (at rated 0.586), breathing zone 0.121 |  3.3 | x0.56,  60
+   2.4 m  15 up        |  60 | x 2.11, x 2.07, x 2.12 |  60 |   0 |  46.5 | whole room 0.227 (at rated 0.478), breathing zone 0.141 |  4.3 | x0.34,  60
+   2.4 m  20 up        |  60 | x 1.12, x 1.11, x 1.26 |  60 |   0 |  87.1 | whole room 0.323 (at rated 0.362), breathing zone 0.157 |  6.0 | x0.18,  60
+      best aim at any output level: 20 up (whole room 0.323, 7.9 times the default aim's 0.041)
+
+   2.7 m  60 (default) |  60 | x 8.61, x 8.17, x 8.75 |   0 |   0 |  11.4 | whole room 0.102 (at rated 0.884), breathing zone 0.101 |  1.3 | x1.00,  32
+   2.7 m  75           |  60 | x 5.10, x 4.95, x 5.13 |  60 |   0 |  19.2 | whole room 0.172 (at rated 0.879), breathing zone 0.151 |  1.8 | x0.82,  60
+   2.7 m  level        |  60 | x 2.63, x 2.59, x 2.64 |  60 |   0 |  37.2 | whole room 0.271 (at rated 0.712), breathing zone 0.202 |  2.5 | x0.42,  60
+   2.7 m  5 up         |  60 | x 1.89, x 1.87, x 2.03 |  60 |   0 |  51.7 | whole room 0.333 (at rated 0.630), breathing zone 0.224 |  2.9 | x0.30,  60
+   2.7 m  10 up        |  60 | x 1.27, x 1.26, x 1.61 |  60 |   0 |  77.4 | whole room 0.425 (at rated 0.535), breathing zone 0.242 |  3.7 | x0.20,  60
+   2.7 m  15 up        |  60 | x 0.76, x 0.76, x 1.19 |  60 |  56 |  97.9 | whole room 0.432 (at rated 0.432), breathing zone 0.190 |  5.0 | x0.12,  60
+   2.7 m  20 up        |  60 | x 0.41, x 0.40, x 0.81 |  60 |  60 |  97.9 | whole room 0.326 (at rated 0.326), breathing zone 0.105 |  7.4 | x0.07,  60
+      best aim at any output level: 15 up (whole room 0.432, 4.2 times the default aim's 0.102)
+
+   3.0 m  60 (default) |  60 | x 4.45, x 4.30, x 4.55 |   0 |   0 |  22.0 | whole room 0.187 (at rated 0.833), breathing zone 0.178 |  1.3 | x0.51,  60
+   3.0 m  75           |  60 | x 2.61, x 2.57, x 2.62 |  60 |   0 |  37.6 | whole room 0.320 (at rated 0.832), breathing zone 0.260 |  1.8 | x0.42,  60
+   3.0 m  level        |  60 | x 1.34, x 1.34, x 1.76 |  60 |   0 |  72.8 | whole room 0.495 (at rated 0.663), breathing zone 0.317 |  2.7 | x0.22,  60
+   3.0 m  5 up         |  60 | x 0.97, x 0.96, x 1.46 |  60 |  54 |  97.9 | whole room 0.583 (at rated 0.583), breathing zone 0.317 |  3.3 | x0.16,  60
+   3.0 m  10 up        |  60 | x 0.65, x 0.64, x 1.17 |  60 |  56 |  97.9 | whole room 0.491 (at rated 0.491), breathing zone 0.211 |  4.3 | x0.10,  60
+   3.0 m  15 up        |  60 | x 0.39, x 0.39, x 0.87 |  60 |  60 |  97.9 | whole room 0.394 (at rated 0.394), breathing zone 0.126 |  6.1 | x0.06,  60
+   3.0 m  20 up        |  60 | x 0.21, x 0.21, x 0.55 |  60 |  60 |  97.9 | whole room 0.296 (at rated 0.296), breathing zone 0.063 |  9.4 | x0.03,  60
+      best aim at any output level: 5 up (whole room 0.583, 3.1 times the default aim's 0.187)
+
+   3.3 m  60 (default) |  84 | x 2.71, x 2.65, x 2.92 |   0 |   0 |  36.1 | whole room 0.316 (at rated 0.858), breathing zone 0.283 |  1.4 | x0.31,  84
+   3.3 m  75           |  84 | x 1.58, x 1.57, x 2.02 |  80 |   0 |  61.9 | whole room 0.520 (at rated 0.835), breathing zone 0.393 |  1.9 | x0.25,  84
+   3.3 m  level        |  84 | x 0.81, x 0.81, x 1.44 |  81 |  68 |  97.9 | whole room 0.649 (at rated 0.652), breathing zone 0.371 |  2.8 | x0.13,  84
+   3.3 m  5 up         |  84 | x 0.59, x 0.58, x 1.19 |  83 |  72 |  97.9 | whole room 0.569 (at rated 0.569), breathing zone 0.284 |  3.5 | x0.09,  84
+   3.3 m  10 up        |  84 | x 0.39, x 0.39, x 0.92 |  84 |  84 |  97.9 | whole room 0.476 (at rated 0.476), breathing zone 0.196 |  4.6 | x0.06,  84
+   3.3 m  15 up        |  84 | x 0.27, x 0.23, x 0.64 |  84 |  84 |  97.9 | whole room 0.380 (at rated 0.380), breathing zone 0.115 |  6.6 | x0.04,  84
+   3.3 m  20 up        |  84 | x 0.17, x 0.11, x 0.39 |  84 |  84 |  97.9 | whole room 0.286 (at rated 0.286), breathing zone 0.057 | 10.4 | x0.03,  84
+      best aim at any output level: level (whole room 0.649, 2.1 times the default aim's 0.316)
+
+   3.6 m  60 (default) |  60 | x 2.53, x 2.48, x 2.77 |   0 |   0 |  38.8 | whole room 0.337 (at rated 0.854), breathing zone 0.320 |  1.2 | x0.29,  60
+   3.6 m  75           |  60 | x 1.47, x 1.46, x 1.90 |  57 |   0 |  66.6 | whole room 0.604 (at rated 0.892), breathing zone 0.440 |  1.8 | x0.24,  60
+   3.6 m  level        |  60 | x 0.76, x 0.75, x 1.38 |  57 |  44 |  97.9 | whole room 0.724 (at rated 0.744), breathing zone 0.385 |  2.8 | x0.12,  60
+   3.6 m  5 up         |  60 | x 0.54, x 0.54, x 1.13 |  59 |  49 |  97.9 | whole room 0.669 (at rated 0.669), breathing zone 0.291 |  3.6 | x0.09,  60
+   3.6 m  10 up        |  60 | x 0.37, x 0.36, x 0.88 |  59 |  60 |  97.9 | whole room 0.586 (at rated 0.586), breathing zone 0.190 |  4.9 | x0.06,  60
+   3.6 m  15 up        |  60 | x 0.27, x 0.22, x 0.61 |  60 |  60 |  97.9 | whole room 0.494 (at rated 0.494), breathing zone 0.111 |  7.3 | x0.04,  60
+   3.6 m  20 up        |  60 | x 0.17, x 0.10, x 0.37 |  60 |  60 |  97.9 | whole room 0.399 (at rated 0.399), breathing zone 0.057 | 12.2 | x0.03,  60
+      best aim at any output level: level (whole room 0.724, 2.1 times the default aim's 0.337)
+
+B. MOUNTING TABLE at the fixture's four settings, reflection off. Highest setting that conforms in EVERY room of the group; whole-room and breathing-zone fluence rate (medians); the most exposed person's worst day in 250
+   as a share of the ICNIRP limit (median room, highest room); 222 nm output per m3 of room (median). * = most whole-room fluence at that ceiling
+   up to 4 fixtures, 2.4 m ceiling (54 rooms)
+        60 (default) | check x19.75 to x24.30 | no setting conforms
+        75           | check x12.95 to x14.24 | no setting conforms
+        level        | check x6.85 to x7.33 | no setting conforms
+        5 up         | check x5.07 to x5.27 | no setting conforms
+        10 up        | check x3.39 to x3.53 | 19.6 mW | whole room 0.116, breathing zone 0.083 |  14%,  37% (worker, standing desk, office) | 0.36 mW/m3 | spare  42% | well-mixed 1.1 air changes | 13% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 37%
+        15 up        | check x2.07 to x2.12 | 39.2 mW | whole room 0.189, breathing zone 0.114 |  19%,  48% (worker, standing desk, office) | 0.72 mW/m3 | spare  18% | well-mixed 1.8 air changes | 21% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 49%
+      * 20 up        | check x1.11 to x1.13 | 68.6 mW | whole room 0.252, breathing zone 0.118 |  20%,  41% (worker, standing desk, office) | 1.27 mW/m3 | spare  27% | well-mixed 2.4 air changes | 29% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 42%
+   up to 4 fixtures, 2.7 m ceiling (54 rooms)
+        60 (default) | check x8.19 to x8.75 | no setting conforms
+        75           | check x4.95 to x5.13 | no setting conforms
+        level        | check x2.60 to x2.64 | 19.6 mW | whole room 0.140, breathing zone 0.104 |  14%,  33% (worker, standing desk, office) | 0.32 mW/m3 | spare  89% | well-mixed 1.3 air changes | 17% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 34%
+        5 up         | check x1.88 to x1.90 | 39.2 mW | whole room 0.249, breathing zone 0.164 |  21%,  46% (worker, standing desk, office) | 0.64 mW/m3 | spare  32% | well-mixed 2.3 air changes | 29% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 48%
+        10 up        | check x1.26 to x1.27 | 68.6 mW | whole room 0.372, breathing zone 0.207 |  27%,  50% (staff: nurse, ward) | 1.13 mW/m3 | spare  12% | well-mixed 3.5 air changes | 44% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 52%
+      * 15 up        | check x0.76 to x0.76 | 97.9 mW | whole room 0.429, breathing zone 0.186 |  26%,  47% (worker, standing desk, office) | 1.61 mW/m3 | spare  31% | well-mixed 4.0 air changes | 51% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 51%
+        20 up        | check x0.40 to x0.47 | 97.9 mW | whole room 0.323, breathing zone 0.099 |  15%,  30% (staff: nurse, ward) | 1.61 mW/m3 | spare 112% | well-mixed 3.0 air changes | 38% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 33%
+   up to 4 fixtures, 3.0 m ceiling (54 rooms)
+        60 (default) | check x4.35 to x4.55 | 19.6 mW | whole room 0.164, breathing zone 0.152 |  26%,  47% (in-patient, ward) | 0.29 mW/m3 | spare  10% | well-mixed 1.5 air changes | 20% of the default aim at rated output
+        75           | check x2.58 to x2.62 | 19.6 mW | whole room 0.162, breathing zone 0.130 |  16%,  33% (worker, standing desk, office) | 0.29 mW/m3 | spare  91% | well-mixed 1.5 air changes | 20% of the default aim at rated output
+        level        | check x1.34 to x1.35 | 68.6 mW | whole room 0.458, breathing zone 0.289 |  33%,  62% (in-patient, ward) | 1.01 mW/m3 | spare   6% | well-mixed 4.3 air changes | 56% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 67%
+      * 5 up         | check x0.96 to x0.97 | 97.9 mW | whole room 0.576, breathing zone 0.311 |  35%,  73% (in-patient, ward) | 1.45 mW/m3 | spare   3% | well-mixed 5.4 air changes | 70% of the default aim at rated output | 7.8% reflection: 15 rooms over the check, a reflecting room's highest 79%
+        10 up        | check x0.64 to x0.73 | 97.9 mW | whole room 0.488, breathing zone 0.207 |  25%,  53% (in-patient, ward) | 1.45 mW/m3 | spare  37% | well-mixed 4.6 air changes | 60% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 59%
+        15 up        | check x0.39 to x0.53 | 97.9 mW | whole room 0.391, breathing zone 0.119 |  17%,  34% (staff: nurse, ward) | 1.45 mW/m3 | spare  90% | well-mixed 3.7 air changes | 48% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 38%
+        20 up        | check x0.21 to x0.34 | 97.9 mW | whole room 0.293, breathing zone 0.060 |  11%,  21% (staff: nurse, ward) | 1.45 mW/m3 | spare 197% | well-mixed 2.8 air changes | 36% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 24%
+   up to 4 fixtures, 3.3 m ceiling (66 rooms)
+        60 (default) | check x2.65 to x2.92 | 19.6 mW | whole room 0.157, breathing zone 0.142 |  18%,  35% (in-patient, ward) | 0.26 mW/m3 | spare  71% | well-mixed 1.5 air changes | 20% of the default aim at rated output
+        75           | check x1.57 to x1.71 | 39.2 mW | whole room 0.309, breathing zone 0.233 |  24%,  49% (worker, standing desk, office) | 0.52 mW/m3 | spare  46% | well-mixed 2.9 air changes | 39% of the default aim at rated output
+      * level        | check x0.81 to x0.94 | 97.9 mW | whole room 0.613, breathing zone 0.338 |  34%,  76% (in-patient, ward) | 1.31 mW/m3 | spare   6% | well-mixed 5.8 air changes | 78% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 82%
+        5 up         | check x0.58 to x0.74 | 97.9 mW | whole room 0.537, breathing zone 0.237 |  25%,  59% (in-patient, ward) | 1.31 mW/m3 | spare  35% | well-mixed 5.1 air changes | 68% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 65%
+        10 up        | check x0.39 to x0.60 | 97.9 mW | whole room 0.452, breathing zone 0.150 |  19%,  38% (in-patient, ward) | 1.31 mW/m3 | spare  66% | well-mixed 4.3 air changes | 58% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 43%
+        15 up        | check x0.23 to x0.44 | 97.9 mW | whole room 0.360, breathing zone 0.087 |  14%,  25% (staff: nurse, ward) | 1.31 mW/m3 | spare 125% | well-mixed 3.4 air changes | 46% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 29%
+        20 up        | check x0.11 to x0.25 | 97.9 mW | whole room 0.269, breathing zone 0.043 |   8%,  13% (staff: nurse, infusion) | 1.31 mW/m3 | spare 300% | well-mixed 2.5 air changes | 34% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 16%
+   up to 4 fixtures, 3.6 m ceiling (42 rooms)
+        60 (default) | check x2.48 to x2.77 | 19.6 mW | whole room 0.154, breathing zone 0.150 |  18%,  33% (worker, standing desk, office) | 0.24 mW/m3 | spare  81% | well-mixed 1.4 air changes | 20% of the default aim at rated output
+        75           | check x1.46 to x1.65 | 39.2 mW | whole room 0.318, breathing zone 0.237 |  23%,  47% (worker, standing desk, office) | 0.48 mW/m3 | spare  52% | well-mixed 3.0 air changes | 41% of the default aim at rated output
+      * level        | check x0.75 to x0.89 | 97.9 mW | whole room 0.669, breathing zone 0.343 |  32%,  53% (worker, standing desk, office) | 1.20 mW/m3 | spare  12% | well-mixed 6.3 air changes | 87% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 58%
+        5 up         | check x0.54 to x0.72 | 97.9 mW | whole room 0.604, breathing zone 0.257 |  24%,  39% (worker, standing desk, office) | 1.20 mW/m3 | spare  39% | well-mixed 5.7 air changes | 79% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 43%
+        10 up        | check x0.36 to x0.58 | 97.9 mW | whole room 0.530, breathing zone 0.176 |  19%,  28% (worker, standing desk, office) | 1.20 mW/m3 | spare  71% | well-mixed 5.0 air changes | 69% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 31%
+        15 up        | check x0.22 to x0.42 | 97.9 mW | whole room 0.449, breathing zone 0.104 |  13%,  20% (worker, standing desk, office) | 1.20 mW/m3 | spare 136% | well-mixed 4.2 air changes | 58% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 22%
+        20 up        | check x0.10 to x0.23 | 97.9 mW | whole room 0.360, breathing zone 0.051 |   8%,  12% (staff: counter, restaurant) | 1.20 mW/m3 | spare 330% | well-mixed 3.4 air changes | 47% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 15%
+   5 or more fixtures, 2.4 m ceiling (6 rooms)
+        60 (default) | check x20.82 to x24.26 | no setting conforms
+        75           | check x12.74 to x14.23 | no setting conforms
+        level        | check x6.99 to x7.32 | no setting conforms
+        5 up         | check x5.11 to x5.23 | no setting conforms
+        10 up        | check x3.34 to x3.51 | 19.6 mW | whole room 0.186, breathing zone 0.142 |  22%,  26% (worker, standing desk, office) | 0.45 mW/m3 | spare  42% | well-mixed 1.8 air changes | 15% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 26%
+        15 up        | check x2.10 to x2.11 | 39.2 mW | whole room 0.305, breathing zone 0.209 |  33%,  39% (worker, standing desk, office) | 0.91 mW/m3 | spare  19% | well-mixed 2.9 air changes | 24% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 40%
+      * 20 up        | check x1.12 to x1.26 | 68.6 mW | whole room 0.405, breathing zone 0.236 |  39%,  54% (worker, standing desk, office) | 1.59 mW/m3 | spare  13% | well-mixed 3.8 air changes | 32% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 55%
+   5 or more fixtures, 2.7 m ceiling (6 rooms)
+        60 (default) | check x8.17 to x8.61 | no setting conforms
+        75           | check x4.95 to x5.12 | no setting conforms
+        level        | check x2.59 to x2.64 | 19.6 mW | whole room 0.223, breathing zone 0.174 |  23%,  25% (worker, standing desk, office) | 0.40 mW/m3 | spare  90% | well-mixed 2.1 air changes | 18% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 26%
+        5 up         | check x1.87 to x2.03 | 39.2 mW | whole room 0.398, breathing zone 0.291 |  38%,  43% (worker, standing desk, office) | 0.81 mW/m3 | spare  23% | well-mixed 3.8 air changes | 32% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 44%
+        10 up        | check x1.27 to x1.61 | 39.2 mW | whole room 0.342, breathing zone 0.226 |  30%,  39% (worker, standing desk, office) | 0.81 mW/m3 | spare  55% | well-mixed 3.2 air changes | 28% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 40%
+        15 up        | check x0.90 to x1.19 | 68.6 mW | whole room 0.487, breathing zone 0.278 |  40%,  57% (worker, standing desk, office) | 1.41 mW/m3 | spare  20% | well-mixed 4.6 air changes | 39% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 58%
+      * 20 up        | check x0.61 to x0.81 | 97.9 mW | whole room 0.525, breathing zone 0.241 |  38%,  57% (worker, standing desk, office) | 2.02 mW/m3 | spare  24% | well-mixed 4.9 air changes | 42% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 59%
+   5 or more fixtures, 3.0 m ceiling (6 rooms)
+        60 (default) | check x4.30 to x4.46 | 19.6 mW | whole room 0.240, breathing zone 0.237 |  26%,  34% (worker, office) | 0.36 mW/m3 | spare  12% | well-mixed 2.3 air changes | 20% of the default aim at rated output
+        75           | check x2.57 to x2.60 | 19.6 mW | whole room 0.253, breathing zone 0.213 |  24%,  30% (worker, standing desk, office) | 0.36 mW/m3 | spare  92% | well-mixed 2.4 air changes | 21% of the default aim at rated output
+        level        | check x1.34 to x1.76 | 39.2 mW | whole room 0.419, breathing zone 0.299 |  34%,  41% (worker, standing desk, office) | 0.73 mW/m3 | spare  42% | well-mixed 4.0 air changes | 35% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 42%
+        5 up         | check x1.04 to x1.46 | 39.2 mW | whole room 0.372, breathing zone 0.243 |  30%,  39% (worker, standing desk, office) | 0.73 mW/m3 | spare  71% | well-mixed 3.5 air changes | 31% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 40%
+        10 up        | check x0.87 to x1.17 | 68.6 mW | whole room 0.556, breathing zone 0.319 |  43%,  59% (worker, standing desk, office) | 1.27 mW/m3 | spare  23% | well-mixed 5.2 air changes | 46% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 60%
+      * 15 up        | check x0.64 to x0.87 | 97.9 mW | whole room 0.640, breathing zone 0.304 |  45%,  63% (worker, standing desk, office) | 1.81 mW/m3 | spare  14% | well-mixed 6.0 air changes | 53% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 65%
+        20 up        | check x0.43 to x0.55 | 97.9 mW | whole room 0.479, breathing zone 0.171 |  28%,  39% (worker, standing desk, office) | 1.81 mW/m3 | spare  82% | well-mixed 4.5 air changes | 40% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 40%
+   5 or more fixtures, 3.3 m ceiling (18 rooms)
+        60 (default) | check x2.69 to x2.92 | 19.6 mW | whole room 0.226, breathing zone 0.215 |  24%,  33% (staff: receptionist, lobby) | 0.33 mW/m3 | spare  71% | well-mixed 2.1 air changes | 20% of the default aim at rated output
+        75           | check x1.57 to x2.02 | 39.2 mW | whole room 0.460, breathing zone 0.358 |  40%,  54% (staff: cashier, shop) | 0.65 mW/m3 | spare  23% | well-mixed 4.3 air changes | 41% of the default aim at rated output
+        level        | check x0.94 to x1.44 | 39.2 mW | whole room 0.372, breathing zone 0.229 |  29%,  38% (worker, standing desk, office) | 0.65 mW/m3 | spare  74% | well-mixed 3.5 air changes | 33% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 39%
+        5 up         | check x0.79 to x1.19 | 68.6 mW | whole room 0.572, breathing zone 0.311 |  41%,  60% (worker, standing desk, office) | 1.14 mW/m3 | spare  20% | well-mixed 5.4 air changes | 51% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 61%
+      * 10 up        | check x0.62 to x0.92 | 97.9 mW | whole room 0.686, breathing zone 0.327 |  44%,  68% (worker, standing desk, office) | 1.63 mW/m3 | spare   9% | well-mixed 6.5 air changes | 61% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 70%
+        15 up        | check x0.47 to x0.64 | 97.9 mW | whole room 0.550, breathing zone 0.215 |  31%,  46% (worker, standing desk, office) | 1.63 mW/m3 | spare  56% | well-mixed 5.2 air changes | 49% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 47%
+        20 up        | check x0.30 to x0.39 | 97.9 mW | whole room 0.411, breathing zone 0.121 |  19%,  25% (worker, standing desk, office) | 1.63 mW/m3 | spare 155% | well-mixed 3.9 air changes | 36% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 27%
+   5 or more fixtures, 3.6 m ceiling (18 rooms)
+        60 (default) | check x2.50 to x2.75 | 19.6 mW | whole room 0.213, breathing zone 0.213 |  23%,  31% (staff: receptionist, lobby) | 0.30 mW/m3 | spare  82% | well-mixed 2.0 air changes | 20% of the default aim at rated output
+        75           | check x1.46 to x1.90 | 39.2 mW | whole room 0.454, breathing zone 0.352 |  39%,  51% (staff: cashier, shop) | 0.60 mW/m3 | spare  31% | well-mixed 4.3 air changes | 43% of the default aim at rated output
+        level        | check x0.91 to x1.38 | 68.6 mW | whole room 0.679, breathing zone 0.390 |  49%,  65% (worker, standing desk, office) | 1.05 mW/m3 | spare   3% | well-mixed 6.4 air changes | 64% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 68%
+        5 up         | check x0.76 to x1.13 | 68.6 mW | whole room 0.614, breathing zone 0.302 |  39%,  58% (worker, standing desk, office) | 1.05 mW/m3 | spare  27% | well-mixed 5.8 air changes | 58% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 60%
+      * 10 up        | check x0.60 to x0.88 | 97.9 mW | whole room 0.764, breathing zone 0.316 |  42%,  65% (worker, standing desk, office) | 1.49 mW/m3 | spare  14% | well-mixed 7.2 air changes | 72% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 68%
+        15 up        | check x0.45 to x0.61 | 97.9 mW | whole room 0.640, breathing zone 0.206 |  30%,  43% (worker, standing desk, office) | 1.49 mW/m3 | spare  64% | well-mixed 6.0 air changes | 60% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 46%
+        20 up        | check x0.29 to x0.37 | 97.9 mW | whole room 0.514, breathing zone 0.115 |  18%,  23% (staff: guard, lobby) | 1.49 mW/m3 | spare 168% | well-mixed 4.8 air changes | 48% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 27%
+   every room, 2.4 m ceiling (60 rooms)
+        60 (default) | check x19.75 to x24.30 | no setting conforms
+        75           | check x12.74 to x14.24 | no setting conforms
+        level        | check x6.85 to x7.33 | no setting conforms
+        5 up         | check x5.07 to x5.27 | no setting conforms
+        10 up        | check x3.34 to x3.53 | 19.6 mW | whole room 0.117, breathing zone 0.085 |  14%,  37% (worker, standing desk, office) | 0.39 mW/m3 | spare  42% | well-mixed 1.1 air changes | 13% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 37%
+        15 up        | check x2.07 to x2.12 | 39.2 mW | whole room 0.191, breathing zone 0.118 |  20%,  48% (worker, standing desk, office) | 0.78 mW/m3 | spare  18% | well-mixed 1.8 air changes | 20% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 49%
+      * 20 up        | check x1.11 to x1.26 | 68.6 mW | whole room 0.254, breathing zone 0.123 |  21%,  54% (worker, standing desk, office) | 1.36 mW/m3 | spare  13% | well-mixed 2.4 air changes | 27% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 55%
+   every room, 2.7 m ceiling (60 rooms)
+        60 (default) | check x8.17 to x8.75 | no setting conforms
+        75           | check x4.95 to x5.13 | no setting conforms
+        level        | check x2.59 to x2.64 | 19.6 mW | whole room 0.142, breathing zone 0.105 |  15%,  33% (worker, standing desk, office) | 0.34 mW/m3 | spare  89% | well-mixed 1.3 air changes | 16% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 34%
+        5 up         | check x1.87 to x2.03 | 39.2 mW | whole room 0.252, breathing zone 0.170 |  23%,  46% (worker, standing desk, office) | 0.69 mW/m3 | spare  23% | well-mixed 2.4 air changes | 28% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 48%
+        10 up        | check x1.26 to x1.61 | 39.2 mW | whole room 0.214, breathing zone 0.122 |  16%,  39% (worker, standing desk, office) | 0.69 mW/m3 | spare  55% | well-mixed 2.0 air changes | 24% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 40%
+        15 up        | check x0.76 to x1.19 | 68.6 mW | whole room 0.303, breathing zone 0.133 |  19%,  57% (worker, standing desk, office) | 1.21 mW/m3 | spare  20% | well-mixed 2.9 air changes | 34% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 58%
+      * 20 up        | check x0.40 to x0.81 | 97.9 mW | whole room 0.326, breathing zone 0.105 |  16%,  57% (worker, standing desk, office) | 1.72 mW/m3 | spare  24% | well-mixed 3.1 air changes | 37% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 59%
+   every room, 3.0 m ceiling (60 rooms)
+        60 (default) | check x4.30 to x4.55 | 19.6 mW | whole room 0.167, breathing zone 0.157 |  26%,  47% (in-patient, ward) | 0.31 mW/m3 | spare  10% | well-mixed 1.6 air changes | 20% of the default aim at rated output
+        75           | check x2.57 to x2.62 | 19.6 mW | whole room 0.166, breathing zone 0.135 |  17%,  33% (worker, standing desk, office) | 0.31 mW/m3 | spare  91% | well-mixed 1.6 air changes | 20% of the default aim at rated output
+        level        | check x1.34 to x1.76 | 39.2 mW | whole room 0.265, breathing zone 0.170 |  20%,  41% (worker, standing desk, office) | 0.62 mW/m3 | spare  42% | well-mixed 2.5 air changes | 32% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 42%
+        5 up         | check x0.96 to x1.46 | 39.2 mW | whole room 0.233, breathing zone 0.127 |  15%,  39% (worker, standing desk, office) | 0.62 mW/m3 | spare  71% | well-mixed 2.2 air changes | 28% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 40%
+        10 up        | check x0.64 to x1.17 | 68.6 mW | whole room 0.344, breathing zone 0.148 |  18%,  59% (worker, standing desk, office) | 1.09 mW/m3 | spare  23% | well-mixed 3.2 air changes | 41% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 60%
+      * 15 up        | check x0.39 to x0.87 | 97.9 mW | whole room 0.394, breathing zone 0.126 |  18%,  63% (worker, standing desk, office) | 1.55 mW/m3 | spare  14% | well-mixed 3.7 air changes | 47% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 65%
+        20 up        | check x0.21 to x0.55 | 97.9 mW | whole room 0.296, breathing zone 0.063 |  11%,  39% (worker, standing desk, office) | 1.55 mW/m3 | spare  82% | well-mixed 2.8 air changes | 36% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 40%
+   every room, 3.3 m ceiling (84 rooms)
+        60 (default) | check x2.65 to x2.92 | 19.6 mW | whole room 0.172, breathing zone 0.155 |  20%,  35% (in-patient, ward) | 0.29 mW/m3 | spare  71% | well-mixed 1.6 air changes | 20% of the default aim at rated output
+        75           | check x1.57 to x2.02 | 39.2 mW | whole room 0.334, breathing zone 0.247 |  26%,  54% (staff: cashier, shop) | 0.57 mW/m3 | spare  23% | well-mixed 3.2 air changes | 39% of the default aim at rated output
+        level        | check x0.81 to x1.44 | 39.2 mW | whole room 0.261, breathing zone 0.149 |  14%,  38% (worker, standing desk, office) | 0.57 mW/m3 | spare  74% | well-mixed 2.5 air changes | 30% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 39%
+        5 up         | check x0.58 to x1.19 | 68.6 mW | whole room 0.399, breathing zone 0.199 |  19%,  60% (worker, standing desk, office) | 1.00 mW/m3 | spare  20% | well-mixed 3.8 air changes | 46% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 61%
+      * 10 up        | check x0.39 to x0.92 | 97.9 mW | whole room 0.476, breathing zone 0.196 |  21%,  68% (worker, standing desk, office) | 1.43 mW/m3 | spare   9% | well-mixed 4.5 air changes | 55% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 70%
+        15 up        | check x0.23 to x0.64 | 97.9 mW | whole room 0.380, breathing zone 0.115 |  15%,  46% (worker, standing desk, office) | 1.43 mW/m3 | spare  56% | well-mixed 3.6 air changes | 44% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 47%
+        20 up        | check x0.11 to x0.39 | 97.9 mW | whole room 0.286, breathing zone 0.057 |   9%,  25% (worker, standing desk, office) | 1.43 mW/m3 | spare 155% | well-mixed 2.7 air changes | 33% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 27%
+   every room, 3.6 m ceiling (60 rooms)
+        60 (default) | check x2.48 to x2.77 | 19.6 mW | whole room 0.171, breathing zone 0.162 |  20%,  33% (worker, standing desk, office) | 0.27 mW/m3 | spare  81% | well-mixed 1.6 air changes | 20% of the default aim at rated output
+        75           | check x1.46 to x1.90 | 39.2 mW | whole room 0.357, breathing zone 0.265 |  25%,  51% (staff: cashier, shop) | 0.53 mW/m3 | spare  31% | well-mixed 3.4 air changes | 42% of the default aim at rated output
+        level        | check x0.75 to x1.38 | 68.6 mW | whole room 0.521, breathing zone 0.273 |  24%,  65% (worker, standing desk, office) | 0.93 mW/m3 | spare   3% | well-mixed 4.9 air changes | 61% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 68%
+        5 up         | check x0.54 to x1.13 | 68.6 mW | whole room 0.469, breathing zone 0.204 |  19%,  58% (worker, standing desk, office) | 0.93 mW/m3 | spare  27% | well-mixed 4.4 air changes | 55% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 60%
+      * 10 up        | check x0.36 to x0.88 | 97.9 mW | whole room 0.586, breathing zone 0.190 |  21%,  65% (worker, standing desk, office) | 1.33 mW/m3 | spare  14% | well-mixed 5.5 air changes | 69% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 68%
+        15 up        | check x0.22 to x0.61 | 97.9 mW | whole room 0.494, breathing zone 0.111 |  15%,  43% (worker, standing desk, office) | 1.33 mW/m3 | spare  64% | well-mixed 4.7 air changes | 58% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 46%
+        20 up        | check x0.10 to x0.37 | 97.9 mW | whole room 0.399, breathing zone 0.057 |   9%,  23% (staff: guard, lobby) | 1.33 mW/m3 | spare 168% | well-mixed 3.8 air changes | 47% of the default aim at rated output | 7.8% reflection: 0 rooms over the check, a reflecting room's highest 27%
+   best rows, up to 4 fixtures: highest share of the limit 76% (82% in a reflecting room); 5 or more: 68%
+   any row of either group: highest 76%, in a reflecting room 82%
+   best rows of both groups: added ozone at 2 air changes per hour 0.4 to 1.2 ppb (constant 7.12 ppb/h per uW/cm2, surface loss 2.7 per hour); output per room volume 1.2 to 2.0 mW/m3; fluence rate above 1.8 m over the breathing zone's 3.0 to 6.2
+   up to 4 fixtures, best rows: 20 up 69 mW: whole room 0.25, well-mixed 2.4 air changes, above/breathing 6.2, ozone 0.4 ppb, 29% of default aim at rated, 15 up 98 mW: whole room 0.43, well-mixed 4.0 air changes, above/breathing 5.1, ozone 0.6 ppb, 51% of default aim at rated, 5 up 98 mW: whole room 0.58, well-mixed 5.4 air changes, above/breathing 3.4, ozone 0.9 ppb, 70% of default aim at rated, level 98 mW: whole room 0.61, well-mixed 5.8 air changes, above/breathing 3.0, ozone 0.9 ppb, 78% of default aim at rated, level 98 mW: whole room 0.67, well-mixed 6.3 air changes, above/breathing 3.0, ozone 1.0 ppb, 87% of default aim at rated
+   5 or more fixtures, best rows: 20 up 69 mW: whole room 0.41, well-mixed 3.8 air changes, above/breathing 4.6, ozone 0.6 ppb, 20 up 98 mW: whole room 0.52, well-mixed 4.9 air changes, above/breathing 5.1, ozone 0.8 ppb, 15 up 98 mW: whole room 0.64, well-mixed 6.0 air changes, above/breathing 4.2, ozone 1.0 ppb, 10 up 98 mW: whole room 0.69, well-mixed 6.5 air changes, above/breathing 3.5, ozone 1.0 ppb, 10 up 98 mW: whole room 0.76, well-mixed 7.2 air changes, above/breathing 3.9, ozone 1.2 ppb
+
+C. OCCUPANTS: the most exposed person's worst day in 250 as a share of the dose today's check assumes (whole day's dose; in brackets the worst eight hours in a row)
+   2.4 m  60 (default) | median  10% ( 10%), highest  23% ( 18%) staff: nurse, ward | typical person-day 0.8%
+   2.4 m  75           | median  16% ( 15%), highest  32% ( 26%) staff: nurse, ward | typical person-day 1.4%
+   2.4 m  level        | median  19% ( 18%), highest  38% ( 35%) worker, standing desk, office | typical person-day 2.2%
+   2.4 m  5 up         | median  20% ( 19%), highest  43% ( 41%) worker, standing desk, office
+   2.4 m  10 up        | median  20% ( 20%), highest  54% ( 52%) worker, standing desk, office
+   2.4 m  15 up        | median  24% ( 22%), highest  58% ( 55%) worker, standing desk, office | typical person-day 3.2%
+   2.4 m  20 up        | median  26% ( 26%), highest  65% ( 61%) worker, standing desk, office
+   2.7 m  60 (default) | median  21% ( 19%), highest  36% ( 28%) staff: nurse, ward | typical person-day 2.0%
+   2.7 m  75           | median  26% ( 24%), highest  48% ( 44%) worker, standing desk, office | typical person-day 3.6%
+   2.7 m  level        | median  28% ( 26%), highest  63% ( 60%) worker, standing desk, office | typical person-day 4.8%
+   2.7 m  5 up         | median  30% ( 28%), highest  61% ( 57%) worker, standing desk, office
+   2.7 m  10 up        | median  32% ( 32%), highest  64% ( 61%) worker, standing desk, office
+   2.7 m  15 up        | median  35% ( 34%), highest  73% ( 70%) worker, standing desk, office | typical person-day 7.0%
+   2.7 m  20 up        | median  39% ( 38%), highest  76% ( 72%) worker, standing desk, office
+   3.0 m  60 (default) | median  29% ( 27%), highest  53% ( 38%) in-patient, ward | typical person-day 3.7%
+   3.0 m  75           | median  32% ( 32%), highest  63% ( 60%) worker, standing desk, office | typical person-day 6.2%
+   3.0 m  level        | median  36% ( 36%), highest  66% ( 59%) in-patient, ward | typical person-day 6.9%
+   3.0 m  5 up         | median  38% ( 37%), highest  75% ( 68%) in-patient, ward
+   3.0 m  10 up        | median  39% ( 38%), highest  79% ( 72%) in-patient, ward
+   3.0 m  15 up        | median  46% ( 44%), highest  77% ( 73%) worker, standing desk, office | typical person-day 8.9%
+   3.0 m  20 up        | median  46% ( 42%), highest  80% ( 69%) staff: nurse, infusion
+   3.3 m  60 (default) | median  36% ( 33%), highest  65% ( 54%) in-patient, ward | typical person-day 2.7%
+   3.3 m  75           | median  41% ( 39%), highest  84% ( 81%) staff: cashier, shop | typical person-day 4.2%
+   3.3 m  level        | median  43% ( 42%), highest  93% ( 71%) in-patient, ward | typical person-day 5.2%
+   3.3 m  5 up         | median  45% ( 43%), highest  90% ( 75%) in-patient, ward
+   3.3 m  10 up        | median  49% ( 47%), highest  90% ( 74%) in-patient, ward
+   3.3 m  15 up        | median  50% ( 47%), highest  86% ( 71%) staff: nurse, infusion | typical person-day 4.8%
+   3.3 m  20 up        | median  50% ( 47%), highest  86% ( 70%) staff: nurse, ward
+   3.6 m  60 (default) | median  38% ( 37%), highest  60% ( 54%) worker, standing desk, office | typical person-day 2.9%
+   3.6 m  75           | median  43% ( 41%), highest  86% ( 81%) staff: cashier, shop | typical person-day 4.6%
+   3.6 m  level        | median  45% ( 44%), highest  76% ( 72%) worker, standing desk, office | typical person-day 5.2%
+   3.6 m  5 up         | median  47% ( 46%), highest  79% ( 75%) worker, standing desk, office
+   3.6 m  10 up        | median  52% ( 50%), highest  78% ( 74%) worker, standing desk, office
+   3.6 m  15 up        | median  51% ( 49%), highest  74% ( 70%) worker, standing desk, office | typical person-day 4.9%
+   3.6 m  20 up        | median  52% ( 49%), highest  73% ( 68%) staff: counter, restaurant
+   all 2268: median 37%, highest 93%, over the assumed dose 0; typical person-day (aims 60 to 15 up, 1296 configurations) 3.2%
+   by aim, all ceilings: 60 (default) 27% / 65%, 75 31% / 86%, level 36% / 93%, 5 up 38% / 90%, 10 up 40% / 90%, 15 up 43% / 86%, 20 up 45% / 86%
+   classroom  60 (default):  31%,  49% | 75:  32%,  55% | level:  34%,  52% | 5 up:  36%,  63% | 10 up:  39%,  58% | 15 up:  43%,  56% | 20 up:  41%,  55%
+   dental     60 (default):  25%,  41% | 75:  38%,  53% | level:  42%,  52% | 5 up:  40%,  59% | 10 up:  39%,  68% | 15 up:  39%,  65% | 20 up:  40%,  60%
+   exam       60 (default):   8%,  34% | 75:  11%,  35% | level:  11%,  25% | 5 up:   9%,  24% | 10 up:  11%,  23% | 15 up:  10%,  20% | 20 up:  10%,  22%
+   hall       60 (default):  36%,  52% | 75:  51%,  63% | level:  51%,  65% | 5 up:  50%,  60% | 10 up:  52%,  62% | 15 up:  52%,  71% | 20 up:  52%,  58%
+   infusion   60 (default):  19%,  35% | 75:  22%,  46% | level:  28%,  56% | 5 up:  32%,  57% | 10 up:  34%,  68% | 15 up:  37%,  86% | 20 up:  46%,  84%
+   lobby      60 (default):  33%,  56% | 75:  41%,  66% | level:  39%,  63% | 5 up:  44%,  62% | 10 up:  45%,  60% | 15 up:  48%,  58% | 20 up:  42%,  68%
+   office     60 (default):  30%,  60% | 75:  45%,  72% | level:  54%,  76% | 5 up:  56%,  79% | 10 up:  58%,  78% | 15 up:  58%,  77% | 20 up:  58%,  77%
+   restaurant 60 (default):  30%,  37% | 75:  30%,  46% | level:  34%,  37% | 5 up:  32%,  43% | 10 up:  35%,  55% | 15 up:  40%,  68% | 20 up:  51%,  73%
+   shop       60 (default):  54%,  57% | 75:  74%,  86% | level:  46%,  68% | 5 up:  50%,  61% | 10 up:  54%,  60% | 15 up:  54%,  66% | 20 up:  55%,  72%
+   waiting    60 (default):  22%,  52% | 75:  23%,  52% | level:  25%,  47% | 5 up:  28%,  51% | 10 up:  27%,  56% | 15 up:  29%,  61% | 20 up:  28%,  65%
+   ward       60 (default):  32%,  65% | 75:  33%,  73% | level:  47%,  93% | 5 up:  48%,  90% | 10 up:  50%,  90% | 15 up:  52%,  85% | 20 up:  54%,  86%
+
+D. SIDE CHECK: 7.8% reflection on every surface. What it adds to the check (median room, highest room) and to the breathing-zone fluence rate (median)
+   2.4 m  60 (default) | check +0.1%, +0.4% | breathing zone +6%
+   2.4 m  75           | check +0.2%, +0.7% | breathing zone +5%
+   2.4 m  level        | check +0.4%, +0.9% | breathing zone +6%
+   2.4 m  5 up         | check +0.6%, +1.8% | breathing zone +6%
+   2.4 m  10 up        | check +1.6%, +4.2% | breathing zone +7%
+   2.4 m  15 up        | check +2.5%, +6.1% | breathing zone +8%
+   2.4 m  20 up        | check +3.5%, +6.3% | breathing zone +11%
+   2.7 m  60 (default) | check +0.2%, +0.7% | breathing zone +6%
+   2.7 m  75           | check +0.5%, +1.3% | breathing zone +6%
+   2.7 m  level        | check +0.9%, +2.7% | breathing zone +7%
+   2.7 m  5 up         | check +1.8%, +3.6% | breathing zone +7%
+   2.7 m  10 up        | check +2.4%, +4.2% | breathing zone +8%
+   2.7 m  15 up        | check +3.3%, +5.4% | breathing zone +11%
+   2.7 m  20 up        | check +4.3%, +6.9% | breathing zone +16%
+   3.0 m  60 (default) | check +0.2%, +0.8% | breathing zone +6%
+   3.0 m  75           | check +0.9%, +1.9% | breathing zone +7%
+   3.0 m  level        | check +2.1%, +4.0% | breathing zone +8%
+   3.0 m  5 up         | check +2.7%, +4.6% | breathing zone +9%
+   3.0 m  10 up        | check +3.6%, +5.9% | breathing zone +11%
+   3.0 m  15 up        | check +4.5%, +8.3% | breathing zone +15%
+   3.0 m  20 up        | check +5.7%, +18.9% | breathing zone +24%
+   3.3 m  60 (default) | check +0.3%, +0.7% | breathing zone +7%
+   3.3 m  75           | check +1.6%, +2.7% | breathing zone +7%
+   3.3 m  level        | check +3.0%, +5.1% | breathing zone +9%
+   3.3 m  5 up         | check +3.9%, +7.1% | breathing zone +10%
+   3.3 m  10 up        | check +4.5%, +13.3% | breathing zone +12%
+   3.3 m  15 up        | check +5.5%, +19.2% | breathing zone +17%
+   3.3 m  20 up        | check +7.7%, +23.8% | breathing zone +27%
+   3.6 m  60 (default) | check +0.3%, +0.7% | breathing zone +7%
+   3.6 m  75           | check +2.0%, +3.2% | breathing zone +7%
+   3.6 m  level        | check +3.2%, +4.6% | breathing zone +9%
+   3.6 m  5 up         | check +4.3%, +8.2% | breathing zone +12%
+   3.6 m  10 up        | check +5.6%, +18.3% | breathing zone +16%
+   3.6 m  15 up        | check +7.5%, +21.7% | breathing zone +25%
+   3.6 m  20 up        | check +10.6%, +26.5% | breathing zone +45%
+   by aim, all ceilings (median, highest): 60 (default) +0.2% / +1%, 75 +0.9% / +3%, level +2.0% / +5%, 5 up +2.7% / +8%, 10 up +3.5% / +18%, 15 up +4.3% / +22%, 20 up +5.6% / +27%
+
+E. PATHOGENS, three hand-built rooms, 2.7 m ceiling, fixtures in the corners 0.1 m below the ceiling, OpenFOAM diffuser air. Equivalent air changes = (ventilation + deposition) x cut / (1 - cut), cut = reduction in inhaled dose
+   office: 20 days, 2 air changes per hour of ventilation, deposition 0.87 per hour, 12 rate constants [0.41, 1.14, 1.8, 2.36, 2.62, 4.11, 5.9, 6.3, 8.4, 12.4, 20.06, 20.8]
+      60 (default) conforms today  13.4 mW | inhaled SARS-CoV-2 dose cut 36.1% | equivalent air changes  1.6 (well-mixed formula  1.7, +4%) | breathing zone 0.167, above 1.8 m 0.234
+      60 (default) rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 81.3% | equivalent air changes 12.5 (well-mixed formula 12.3, -2%) | breathing zone 1.217, above 1.8 m 1.706
+      75           conforms today  22.1 mW | inhaled SARS-CoV-2 dose cut 48.6% | equivalent air changes  2.7 (well-mixed formula  2.8, +4%) | breathing zone 0.249, above 1.8 m 0.467
+      75           rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 81.4% | equivalent air changes 12.6 (well-mixed formula 12.4, -1%) | breathing zone 1.103, above 1.8 m 2.066
+      level        conforms today  42.5 mW | inhaled SARS-CoV-2 dose cut 58.9% | equivalent air changes  4.1 (well-mixed formula  4.3, +5%) | breathing zone 0.335, above 1.8 m 0.818
+      level        rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 77.0% | equivalent air changes  9.6 (well-mixed formula  9.9, +3%) | breathing zone 0.772, above 1.8 m 1.887
+      15 up        conforms today  97.9 mW | inhaled SARS-CoV-2 dose cut 64.4% | equivalent air changes  5.2 (well-mixed formula  5.8, +13%) | breathing zone 0.310, above 1.8 m 1.357
+      15 up        rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 64.4% | equivalent air changes  5.2 (well-mixed formula  5.8, +13%) | breathing zone 0.310, above 1.8 m 1.357
+   classroom: 20 days, 3 air changes per hour of ventilation, deposition 0.87 per hour, 12 rate constants [0.41, 1.14, 1.8, 2.36, 2.62, 4.11, 5.9, 6.3, 8.4, 12.4, 20.06, 20.8]
+      60 (default) conforms today  12.9 mW | inhaled SARS-CoV-2 dose cut 27.8% | equivalent air changes  1.5 (well-mixed formula  1.6, +8%) | breathing zone 0.163, above 1.8 m 0.221
+      60 (default) rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 73.3% | equivalent air changes 10.6 (well-mixed formula 12.2, +15%) | breathing zone 1.236, above 1.8 m 1.672
+      75           conforms today  21.9 mW | inhaled SARS-CoV-2 dose cut 39.1% | equivalent air changes  2.5 (well-mixed formula  2.7, +10%) | breathing zone 0.254, above 1.8 m 0.453
+      75           rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 73.2% | equivalent air changes 10.6 (well-mixed formula 12.3, +16%) | breathing zone 1.137, above 1.8 m 2.030
+      level        conforms today  42.4 mW | inhaled SARS-CoV-2 dose cut 48.9% | equivalent air changes  3.7 (well-mixed formula  4.2, +14%) | breathing zone 0.338, above 1.8 m 0.803
+      level        rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 68.0% | equivalent air changes  8.2 (well-mixed formula  9.7, +18%) | breathing zone 0.781, above 1.8 m 1.855
+      15 up        conforms today  97.9 mW | inhaled SARS-CoV-2 dose cut 54.0% | equivalent air changes  4.5 (well-mixed formula  5.7, +25%) | breathing zone 0.298, above 1.8 m 1.323
+      15 up        rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 54.0% | equivalent air changes  4.5 (well-mixed formula  5.7, +25%) | breathing zone 0.298, above 1.8 m 1.323
+   waiting: 10 days, 2 air changes per hour of ventilation, deposition 0.87 per hour, 12 rate constants [0.41, 1.14, 1.8, 2.36, 2.62, 4.11, 5.9, 6.3, 8.4, 12.4, 20.06, 20.8]
+      60 (default) conforms today  12.8 mW | inhaled SARS-CoV-2 dose cut 25.6% | equivalent air changes  1.0 (well-mixed formula  1.1, +13%) | breathing zone 0.113, above 1.8 m 0.161
+      60 (default) rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 70.0% | equivalent air changes  6.7 (well-mixed formula  8.5, +28%) | breathing zone 0.860, above 1.8 m 1.229
+      75           conforms today  21.9 mW | inhaled SARS-CoV-2 dose cut 36.1% | equivalent air changes  1.6 (well-mixed formula  1.9, +16%) | breathing zone 0.167, above 1.8 m 0.326
+      75           rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 69.5% | equivalent air changes  6.5 (well-mixed formula  8.4, +28%) | breathing zone 0.746, above 1.8 m 1.457
+      level        conforms today  42.4 mW | inhaled SARS-CoV-2 dose cut 45.0% | equivalent air changes  2.3 (well-mixed formula  2.8, +20%) | breathing zone 0.211, above 1.8 m 0.569
+      level        rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 63.8% | equivalent air changes  5.1 (well-mixed formula  6.5, +29%) | breathing zone 0.488, above 1.8 m 1.314
+      15 up        conforms today  97.9 mW | inhaled SARS-CoV-2 dose cut 49.8% | equivalent air changes  2.8 (well-mixed formula  3.8, +32%) | breathing zone 0.168, above 1.8 m 0.930
+      15 up        rated output    97.9 mW | inhaled SARS-CoV-2 dose cut 49.8% | equivalent air changes  2.8 (well-mixed formula  3.8, +32%) | breathing zone 0.168, above 1.8 m 0.930
+   office: equivalent air changes over 3.6 x k x fluence rate at 60, 75, level, 15 up: whole room 0.96, 0.97, 0.96, 0.89; breathing zone 1.03, 1.15, 1.30, 1.78
+   classroom: equivalent air changes over 3.6 x k x fluence rate at 60, 75, level, 15 up: whole room 0.92, 0.91, 0.88, 0.80; breathing zone 0.97, 1.04, 1.16, 1.62
+   waiting: equivalent air changes over 3.6 x k x fluence rate at 60, 75, level, 15 up: whole room 0.88, 0.86, 0.83, 0.76; breathing zone 0.93, 1.03, 1.18, 1.79
+   15 up against the default aim, both at the output that conforms: 3.2 times, 3.1 times, 2.9 times; default aim at rated output against 15 up: 2.4 times, 2.3 times, 2.4 times
+   well-mixed formula over the run: default aim +4%, +8%, +13%; level +5%, +14%, +20%; 15 up +13%, +25%, +32%
+
+F. ONE FIXTURE: where the brightest point of the eye plane at 1.8 m sits (floor distance from the fixture, straight-line distance, angle off the beam axis)
+   2.4 m ceiling, fixture at 2.25 m, 60 (default) | eye plane: 0.5 m along the floor, 0.7 m straight-line, 12 deg off axis | skin plane: 0.3 m, 28 deg
+   2.4 m ceiling, fixture at 2.25 m, 75           | eye plane: 0.6 m along the floor, 0.8 m straight-line, 21 deg off axis | skin plane: 0.5 m, 30 deg
+   2.4 m ceiling, fixture at 2.25 m, level        | eye plane: 0.9 m along the floor, 1.0 m straight-line, 27 deg off axis | skin plane: 0.8 m, 29 deg
+   2.4 m ceiling, fixture at 2.25 m, 5 up         | eye plane: 1.0 m along the floor, 1.1 m straight-line, 30 deg off axis | skin plane: 1.0 m, 30 deg
+   2.4 m ceiling, fixture at 2.25 m, 10 up        | eye plane: 1.3 m along the floor, 1.4 m straight-line, 29 deg off axis | skin plane: 1.1 m, 31 deg
+   2.4 m ceiling, fixture at 2.25 m, 15 up        | eye plane: 1.5 m along the floor, 1.6 m straight-line, 32 deg off axis | skin plane: 1.3 m, 34 deg
+   2.4 m ceiling, fixture at 2.25 m, 20 up        | eye plane: 1.8 m along the floor, 1.9 m straight-line, 34 deg off axis | skin plane: 1.6 m, 36 deg
+   2.7 m ceiling, fixture at 2.55 m, 60 (default) | eye plane: 0.9 m along the floor, 1.2 m straight-line, 11 deg off axis | skin plane: 0.5 m, 25 deg
+   2.7 m ceiling, fixture at 2.55 m, 75           | eye plane: 1.0 m along the floor, 1.2 m straight-line, 23 deg off axis | skin plane: 0.8 m, 28 deg
+   2.7 m ceiling, fixture at 2.55 m, level        | eye plane: 1.5 m along the floor, 1.7 m straight-line, 27 deg off axis | skin plane: 1.3 m, 30 deg
+   2.7 m ceiling, fixture at 2.55 m, 5 up         | eye plane: 1.7 m along the floor, 1.9 m straight-line, 28 deg off axis | skin plane: 1.6 m, 31 deg
+   2.7 m ceiling, fixture at 2.55 m, 10 up        | eye plane: 2.1 m along the floor, 2.2 m straight-line, 30 deg off axis | skin plane: 1.8 m, 32 deg
+   2.7 m ceiling, fixture at 2.55 m, 15 up        | eye plane: 2.6 m along the floor, 2.7 m straight-line, 31 deg off axis | skin plane: 2.2 m, 34 deg
+   2.7 m ceiling, fixture at 2.55 m, 20 up        | eye plane: 3.1 m along the floor, 3.2 m straight-line, 34 deg off axis | skin plane: 2.6 m, 36 deg
+   3.0 m ceiling, fixture at 2.85 m, 60 (default) | eye plane: 1.3 m along the floor, 1.6 m straight-line, 14 deg off axis | skin plane: 0.8 m, 23 deg
+   3.0 m ceiling, fixture at 2.85 m, 75           | eye plane: 1.4 m along the floor, 1.8 m straight-line, 22 deg off axis | skin plane: 1.1 m, 28 deg
+   3.0 m ceiling, fixture at 2.85 m, level        | eye plane: 2.0 m along the floor, 2.3 m straight-line, 28 deg off axis | skin plane: 1.8 m, 30 deg
+   3.0 m ceiling, fixture at 2.85 m, 5 up         | eye plane: 2.4 m along the floor, 2.6 m straight-line, 28 deg off axis | skin plane: 2.2 m, 31 deg
+   3.0 m ceiling, fixture at 2.85 m, 10 up        | eye plane: 2.9 m along the floor, 3.1 m straight-line, 30 deg off axis | skin plane: 2.5 m, 33 deg
+   3.0 m ceiling, fixture at 2.85 m, 15 up        | eye plane: 3.6 m along the floor, 3.8 m straight-line, 31 deg off axis | skin plane: 3.0 m, 34 deg
+   3.0 m ceiling, fixture at 2.85 m, 20 up        | eye plane: 4.3 m along the floor, 4.4 m straight-line, 34 deg off axis | skin plane: 3.6 m, 36 deg
+   3.3 m ceiling, fixture at 3.15 m, 60 (default) | eye plane: 1.7 m along the floor, 2.1 m straight-line, 9 deg off axis | skin plane: 1.0 m, 24 deg
+   3.3 m ceiling, fixture at 3.15 m, 75           | eye plane: 1.7 m along the floor, 2.2 m straight-line, 23 deg off axis | skin plane: 1.5 m, 27 deg
+   3.3 m ceiling, fixture at 3.15 m, level        | eye plane: 2.6 m along the floor, 2.9 m straight-line, 28 deg off axis | skin plane: 2.3 m, 30 deg
+   3.3 m ceiling, fixture at 3.15 m, 5 up         | eye plane: 3.1 m along the floor, 3.4 m straight-line, 29 deg off axis | skin plane: 2.8 m, 31 deg
+   3.3 m ceiling, fixture at 3.15 m, 10 up        | eye plane: 3.7 m along the floor, 3.9 m straight-line, 30 deg off axis | skin plane: 3.3 m, 32 deg
+   3.3 m ceiling, fixture at 3.15 m, 15 up        | eye plane: 4.6 m along the floor, 4.8 m straight-line, 31 deg off axis | skin plane: 4.0 m, 34 deg
+   3.3 m ceiling, fixture at 3.15 m, 20 up        | eye plane: 5.5 m along the floor, 5.7 m straight-line, 34 deg off axis | skin plane: 4.6 m, 36 deg
+   3.6 m ceiling, fixture at 3.20 m, 60 (default) | eye plane: 1.7 m along the floor, 2.2 m straight-line, 11 deg off axis | skin plane: 1.1 m, 23 deg
+   3.6 m ceiling, fixture at 3.20 m, 75           | eye plane: 1.8 m along the floor, 2.3 m straight-line, 22 deg off axis | skin plane: 1.6 m, 27 deg
+   3.6 m ceiling, fixture at 3.20 m, level        | eye plane: 2.8 m along the floor, 3.1 m straight-line, 27 deg off axis | skin plane: 2.4 m, 30 deg
+   3.6 m ceiling, fixture at 3.20 m, 5 up         | eye plane: 3.3 m along the floor, 3.6 m straight-line, 28 deg off axis | skin plane: 2.9 m, 31 deg
+   3.6 m ceiling, fixture at 3.20 m, 10 up        | eye plane: 3.8 m along the floor, 4.1 m straight-line, 30 deg off axis | skin plane: 3.4 m, 33 deg
+   3.6 m ceiling, fixture at 3.20 m, 15 up        | eye plane: 4.8 m along the floor, 5.0 m straight-line, 31 deg off axis | skin plane: 4.0 m, 34 deg
+   3.6 m ceiling, fixture at 3.20 m, 20 up        | eye plane: 5.8 m along the floor, 6.0 m straight-line, 33 deg off axis | skin plane: 4.8 m, 36 deg
+   SEVEN FIXTURES: the check with every fixture in the room against each fixture alone
+   v2o05_H30__wall__aerolamp level: 10.5 x 10.3 m, 7 fixtures: all x1.76, alone x1.34 to x1.34
+   v2L02_H33__wall__aerolamp level: 8.8 x 13.0 m, 7 fixtures: all x1.44, alone x0.81 to x0.81
+   v2o05_H27__wall__aerolamp 10 up: 10.5 x 10.3 m, 7 fixtures: all x1.61, alone x1.26 to x1.27
+
+wrote results/r12_numbers.json

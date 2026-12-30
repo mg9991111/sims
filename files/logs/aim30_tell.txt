@@ -1,0 +1,33 @@
+2916 configurations (324 rooms x 9 aims). Setting = the highest of 20/39/69/98 mW at which the 1.8 m check conforms in EVERY room of the group.
+
+UP TO FOUR FIXTURES
+   ceiling | aim: mW per fixture, whole-room fluence rate uW/cm2 (median room), breathing zone, check at that setting in the highest room
+   2.4 m (54 rooms) | best: 20 up 69 mW 0.25 | 30 up: 98 mW, whole room 0.16 (64% of the best row), breathing zone 0.037, check x0.20 at 1.8 m and x0.32 at 1.9 m; at rated output the check is x0.19 to x0.20
+          every aim: default (60) none; 75 none; level none; 5 up none; 10 up 20 mW 0.12; 15 up 39 mW 0.19; 20 up 69 mW 0.25; 25 up 98 mW 0.25; 30 up 98 mW 0.16
+   2.7 m (54 rooms) | best: 15 up 98 mW 0.43 | 30 up: 98 mW, whole room 0.15 (34% of the best row), breathing zone 0.020, check x0.13 at 1.8 m and x0.15 at 1.9 m; at rated output the check is x0.07 to x0.13
+          every aim: default (60) none; 75 none; level 20 mW 0.14; 5 up 39 mW 0.25; 10 up 69 mW 0.37; 15 up 98 mW 0.43; 20 up 98 mW 0.32; 25 up 98 mW 0.23; 30 up 98 mW 0.15
+   3.0 m (54 rooms) | best: 5 up 98 mW 0.58 | 30 up: 98 mW, whole room 0.13 (23% of the best row), breathing zone 0.011, check x0.07 at 1.8 m and x0.09 at 1.9 m; at rated output the check is x0.03 to x0.07
+          every aim: default (60) 20 mW 0.16; 75 20 mW 0.16; level 69 mW 0.46; 5 up 98 mW 0.58; 10 up 98 mW 0.49; 15 up 98 mW 0.39; 20 up 98 mW 0.29; 25 up 98 mW 0.20; 30 up 98 mW 0.13
+   3.3 m (66 rooms) | best: level 98 mW 0.61 | 30 up: 98 mW, whole room 0.12 (20% of the best row), breathing zone 0.009, check x0.04 at 1.8 m and x0.05 at 1.9 m; at rated output the check is x0.01 to x0.04
+          every aim: default (60) 20 mW 0.16; 75 39 mW 0.31; level 98 mW 0.61; 5 up 98 mW 0.54; 10 up 98 mW 0.45; 15 up 98 mW 0.36; 20 up 98 mW 0.27; 25 up 98 mW 0.19; 30 up 98 mW 0.12
+   3.6 m (42 rooms) | best: level 98 mW 0.67 | 30 up: 98 mW, whole room 0.20 (30% of the best row), breathing zone 0.010, check x0.04 at 1.8 m and x0.04 at 1.9 m; at rated output the check is x0.01 to x0.04
+          every aim: default (60) 20 mW 0.15; 75 39 mW 0.32; level 98 mW 0.67; 5 up 98 mW 0.60; 10 up 98 mW 0.53; 15 up 98 mW 0.45; 20 up 98 mW 0.36; 25 up 98 mW 0.27; 30 up 98 mW 0.20
+
+FIVE OR MORE FIXTURES
+   ceiling | aim: mW per fixture, whole-room fluence rate uW/cm2 (median room), breathing zone, check at that setting in the highest room
+   2.4 m (6 rooms) | best: 20 up 69 mW 0.41 | 30 up: 98 mW, whole room 0.25 (61% of the best row), breathing zone 0.083, check x0.37 at 1.8 m and x0.46 at 1.9 m; at rated output the check is x0.29 to x0.37
+          every aim: default (60) none; 75 none; level none; 5 up none; 10 up 20 mW 0.19; 15 up 39 mW 0.30; 20 up 69 mW 0.41; 25 up 98 mW 0.40; 30 up 98 mW 0.25
+   2.7 m (6 rooms) | best: 20 up 98 mW 0.52 | 30 up: 98 mW, whole room 0.22 (42% of the best row), breathing zone 0.052, check x0.20 at 1.8 m and x0.24 at 1.9 m; at rated output the check is x0.16 to x0.20
+          every aim: default (60) none; 75 none; level 20 mW 0.22; 5 up 39 mW 0.40; 10 up 39 mW 0.34; 15 up 69 mW 0.49; 20 up 98 mW 0.52; 25 up 98 mW 0.36; 30 up 98 mW 0.22
+   3.0 m (6 rooms) | best: 15 up 98 mW 0.64 | 30 up: 98 mW, whole room 0.20 (31% of the best row), breathing zone 0.035, check x0.12 at 1.8 m and x0.13 at 1.9 m; at rated output the check is x0.09 to x0.12
+          every aim: default (60) 20 mW 0.24; 75 20 mW 0.25; level 39 mW 0.42; 5 up 39 mW 0.37; 10 up 69 mW 0.56; 15 up 98 mW 0.64; 20 up 98 mW 0.48; 25 up 98 mW 0.33; 30 up 98 mW 0.20
+   3.3 m (18 rooms) | best: 10 up 98 mW 0.69 | 30 up: 98 mW, whole room 0.18 (26% of the best row), breathing zone 0.024, check x0.08 at 1.8 m and x0.09 at 1.9 m; at rated output the check is x0.05 to x0.08
+          every aim: default (60) 20 mW 0.23; 75 39 mW 0.46; level 39 mW 0.37; 5 up 69 mW 0.57; 10 up 98 mW 0.69; 15 up 98 mW 0.55; 20 up 98 mW 0.41; 25 up 98 mW 0.28; 30 up 98 mW 0.18
+   3.6 m (18 rooms) | best: 10 up 98 mW 0.76 | 30 up: 98 mW, whole room 0.28 (37% of the best row), breathing zone 0.022, check x0.07 at 1.8 m and x0.08 at 1.9 m; at rated output the check is x0.05 to x0.07
+          every aim: default (60) 20 mW 0.21; 75 39 mW 0.45; level 69 mW 0.68; 5 up 69 mW 0.61; 10 up 98 mW 0.76; 15 up 98 mW 0.64; 20 up 98 mW 0.51; 25 up 98 mW 0.39; 30 up 98 mW 0.28
+
+15 up against the default aim, same room, both at rated output: whole-room fluence rate x0.49, breathing zone x0.18, above 1.8 m x0.83 (median room)
+
+25 up against the default aim, same room, both at rated output: whole-room fluence rate x0.26, breathing zone x0.04, above 1.8 m x0.52 (median room)
+
+30 up against the default aim, same room, both at rated output: whole-room fluence rate x0.17, breathing zone x0.02, above 1.8 m x0.35 (median room)

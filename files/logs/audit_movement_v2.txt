@@ -1,0 +1,55 @@
+3 days per floor plan; medians over person-days unless marked
+
+ROOMS: floor area, people in the room at once (mean over the day / peak), floor area per person at the peak, share of the day the room is empty
+  office                 36 days | area   104 m2 | in the room   3.7 mean,    7 peak |  13.7 m2 per person at the peak |    9 different people a day | empty   3%
+  classroom              36 days | area    67 m2 | in the room  12.7 mean,   22 peak |   2.8 m2 per person at the peak |   24 different people a day | empty  22%
+  waiting                36 days | area    32 m2 | in the room   6.9 mean,   16 peak |   2.0 m2 per person at the peak |   92 different people a day | empty   5%
+  lobby                  18 days | area   116 m2 | in the room   1.3 mean,    6 peak |  22.2 m2 per person at the peak |    8 different people a day | empty  11%
+  shop                   18 days | area   127 m2 | in the room   7.2 mean,   17 peak |   7.5 m2 per person at the peak |  131 different people a day | empty   0%
+  restaurant             18 days | area    61 m2 | in the room  12.0 mean,   28 peak |   2.1 m2 per person at the peak |  114 different people a day | empty   2%
+  hall                   18 days | area   103 m2 | in the room  12.8 mean,   50 peak |   1.8 m2 per person at the peak |   82 different people a day | empty  22%
+  exam                   18 days | area    17 m2 | in the room   1.2 mean,    3 peak |   5.6 m2 per person at the peak |   18 different people a day | empty  34%
+  ward                   18 days | area    59 m2 | in the room   5.2 mean,    9 peak |   6.4 m2 per person at the peak |   14 different people a day | empty   0%
+  dental                 18 days | area    75 m2 | in the room  11.7 mean,   17 peak |   4.9 m2 per person at the peak |   60 different people a day | empty  19%
+  infusion               18 days | area    61 m2 | in the room   3.3 mean,    5 peak |  11.9 m2 per person at the peak |    9 different people a day | empty   5%
+
+PEOPLE, by role
+  room                 role                          n | hours  (max) | seat  lie stand walk | own place  longest leaves/h | out+back   m/h | stands elsewhere near fixture on a seat
+  office               worker                      206 |   4.9    8.0 |  92%   0%    7%   1% |       93%      75m      2.2 |        5    27 |               7%          44%        0%
+  office               worker, standing desk        66 |   4.7    8.2 |  69%   0%   30%   1% |       95%      80m      1.8 |        6    23 |               5%          44%        0%
+  office               visitor                      63 |   0.5    1.0 |  44%   0%   55%   1% |      100%      28m      2.2 |        0    18 |               0%          53%        0%
+  classroom            student                     792 |   5.2    6.5 |  92%   0%    8%   0% |       92%     106m      1.2 |        3    17 |               8%          40%        0%
+  classroom            teacher                      36 |   6.6    7.6 |  48%   0%   50%   1% |       52%      56m      4.8 |        2    49 |              47%          36%        1%
+  classroom            other adult                  23 |   1.2    4.2 |  52%   0%   47%   1% |       19%      14m      0.9 |        0    35 |              41%          34%        0%
+  waiting              staff: receptionist          46 |   7.3    7.8 |  89%   0%   10%   0% |       96%      49m      2.0 |        6    14 |               4%          21%        0%
+  waiting              visitor                    2720 |   0.5    4.2 |  89%   0%   10%   1% |       92%      25m      2.2 |        0    22 |              10%           5%        0%
+  waiting              visitor, standing           351 |   0.4    2.6 |   0%   0%   99%   1% |       43%      12m      3.1 |        0    45 |              51%          22%        0%
+  lobby                staff: receptionist          37 |   6.8    7.8 |  87%   0%   13%   1% |       96%      48m      2.0 |        3    21 |               4%          37%        0%
+  lobby                visitor                      63 |   0.2    0.3 |  88%   0%    9%   3% |       89%      10m      4.8 |        0   101 |               9%          29%        0%
+  lobby                visitor, waits standing      30 |   0.2    0.3 |   0%   0%   98%   2% |       90%      11m      4.8 |        0    85 |               8%          30%        0%
+  lobby                staff: guard                  9 |   6.7   10.7 |   0%   0%   99%   1% |       14%      26m      0.7 |        7    53 |              84%          65%        0%
+  shop                 staff: cashier               42 |   4.7    7.5 |   0%   0%  100%   0% |       86%      52m      2.4 |        4    16 |              15%          36%        0%
+  shop                 staff: floor                 54 |   4.9    7.4 |   0%   0%   99%   1% |       10%       9m      1.4 |        0    54 |              88%          17%        0%
+  shop                 customer                   2615 |   0.2    0.4 |   0%   0%   95%   5% |       22%       3m      5.2 |        0   185 |              72%          15%        0%
+  restaurant           staff: counter               36 |   3.9    6.2 |   0%   0%   98%   2% |       31%       7m     13.0 |       22    48 |              68%          41%        0%
+  restaurant           staff: waiter                43 |   2.7    4.3 |   0%   0%   93%   7% |       17%       3m      9.3 |       68   271 |              76%          21%        4%
+  restaurant           staff: host                  24 |   2.7    3.4 |   0%   0%   98%   2% |       60%      12m      6.9 |        2    62 |              38%          31%        7%
+  restaurant           patron                     2018 |   1.0    1.5 |  99%   0%    1%   0% |       99%      57m      1.0 |        0     9 |               1%          34%        6%
+  hall                 staff: technician            12 |   7.3    7.6 |  86%   0%   13%   1% |       95%      48m      2.3 |        6    22 |               4%          54%        0%
+  hall                 speaker                      36 |   1.3    1.5 |   0%   0%   99%   1% |       17%       6m      9.3 |        0    49 |              81%          16%        0%
+  hall                 attendee, all sessions      298 |   2.8    3.2 |  95%   0%    5%   0% |       99%      86m      0.7 |        1     9 |               5%          75%        0%
+  hall                 attendee                   1172 |   1.2    1.5 | 100%   0%    0%   0% |      100%      71m      0.8 |        0    11 |               0%         100%        0%
+  exam                 staff: clinician              9 |   7.2    7.2 |  87%   0%   12%   0% |       88%     107m      1.2 |        1     5 |              12%          67%        0%
+  exam                 patient                     258 |   0.4    0.6 |  89%  11%    0%   1% |       99%      17m      3.6 |        0    17 |               0%          33%        0%
+  exam                 companion                    54 |   0.4    0.6 | 100%   0%    0%   0% |      100%      22m      2.7 |        0    13 |               0%          44%        0%
+  exam                 staff: clinician, visiting      9 |   2.2    2.3 |  84%   0%   15%   1% |       85%      17m      5.9 |        8    25 |              15%           2%        0%
+  ward                 in-patient                   82 |  10.4   12.0 |  38%  62%    0%   0% |       90%     244m      0.5 |        2     3 |               0%          56%        6%
+  ward                 staff: nurse                 39 |   6.4    9.0 |  10%   0%   88%   2% |       27%      16m      2.4 |       15    67 |              69%          25%       11%
+  ward                 staff: doctor                56 |   0.4    0.6 |   0%   0%   99%   1% |       31%       7m      2.7 |        0    51 |              69%          19%       12%
+  ward                 visitor                      70 |   1.3    2.0 |  77%   0%   23%   0% |      100%      79m      0.8 |        0     7 |               0%          64%        0%
+  ward                 staff: cleaner               11 |   0.3    0.3 |   0%   0%   94%   6% |       14%       2m      6.3 |        0   233 |              79%          45%        0%
+  dental               staff: clinician             82 |   6.5    7.3 |  65%   0%   34%   1% |       88%      64m      2.3 |        1    21 |              10%          27%        0%
+  dental               staff: assistant             73 |   6.5    7.3 |  64%   0%   35%   1% |       89%      69m      2.2 |        1    21 |               9%          26%        0%
+  dental               patient                     694 |   0.6    1.0 |   3%  97%    0%   0% |      100%      39m      1.5 |        0    17 |               0%           0%        0%
+  infusion             day patient                 144 |   3.6    4.2 |  34%  66%    0%   0% |      100%     149m      0.5 |        1     4 |               0%          31%        0%
+  infusion             staff: nurse                 29 |   6.8    8.4 |  27%   0%   72%   1% |       33%      18m      2.0 |       10    52 |              60%          17%        0%

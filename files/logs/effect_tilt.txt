@@ -1,0 +1,45 @@
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+waiting: 10 days, 9 conditions, 28800 s of the day; check at 1.8 m by tilt {60: 7.63, 75: 4.47, 90: 2.31, 105: 0.67}; output that passes: [12.8, 21.9, 42.4, 97.9] mW per fixture
+waiting: 3364 s for 28800 s of room time (117 ms a step; a whole day would take 56 min), GPU memory peak 1.1 GB
+
+waiting: 10 days, OpenFOAM diffuser air, 2 air changes per hour, Aerolamp 98 mW in the corners, 2.7 m ceiling. No reflection.
+   check against the stored run (tilt 60, full output, same days): inhaled cut for SARS-CoV-2 70.0% here, 70.0% stored
+   tilt | output      | mW per fixture | fluence rate uW/cm2: whole room, breathing zone, above 1.8 m | inhaled dose cut, mean of days (lowest to highest day): k 0.41, k 2.62, k 8.4, k 20.8 | room-air virus cut, k 2.62 | well-mixed formula, k 2.62 | equivalent air changes per hour, k 2.62: from the run, from the formula
+     60 | passes today |  12.8 | 0.119, 0.113, 0.161 |   5% (5-5),  26% (24-26),  51% (49-53),  71% (68-73) |  26% |  28% |  1.0,  1.1
+     60 | full output  |  97.9 | 0.906, 0.860, 1.229 |  29% (27-30),  70% (67-72),  87% (84-88),  94% (92-95) |  71% |  75% |  6.7,  8.5
+     75 | passes today |  21.9 | 0.199, 0.167, 0.326 |   8% (8-9),  36% (34-37),  63% (60-65),  79% (77-81) |  37% |  40% |  1.6,  1.9
+     75 | full output  |  97.9 | 0.889, 0.746, 1.457 |  29% (27-29),  70% (67-71),  86% (84-88),  93% (92-95) |  71% |  75% |  6.5,  8.4
+     90 | passes today |  42.4 | 0.300, 0.211, 0.569 |  12% (11-12),  45% (43-46),  70% (68-72),  84% (81-86) |  47% |  50% |  2.3,  2.8
+     90 | full output  |  97.9 | 0.693, 0.488, 1.314 |  24% (22-24),  64% (61-66),  83% (80-85),  91% (89-93) |  66% |  69% |  5.1,  6.5
+    105 | passes today |  97.9 | 0.399, 0.168, 0.930 |  15% (14-15),  50% (47-51),  73% (70-75),  84% (82-87) |  52% |  57% |  2.8,  3.8
+    105 | full output  |  97.9 | 0.399, 0.168, 0.930 |  15% (14-15),  50% (47-51),  73% (70-75),  84% (82-87) |  52% |  57% |  2.8,  3.8
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+office: 20 days, 9 conditions, 28800 s of the day; check at 1.8 m by tilt {60: 7.3, 75: 4.42, 90: 2.31, 105: 0.67}; output that passes: [13.4, 22.1, 42.5, 97.9] mW per fixture
+office: 4585 s for 28800 s of room time (159 ms a step; a whole day would take 76 min), GPU memory peak 0.6 GB
+
+office: 20 days, OpenFOAM diffuser air, 2 air changes per hour, Aerolamp 98 mW in the corners, 2.7 m ceiling. No reflection.
+   check against the stored run (tilt 60, full output, same days): inhaled cut for SARS-CoV-2 81.3% here, 81.3% stored
+   tilt | output      | mW per fixture | fluence rate uW/cm2: whole room, breathing zone, above 1.8 m | inhaled dose cut, mean of days (lowest to highest day): k 0.41, k 2.62, k 8.4, k 20.8 | room-air virus cut, k 2.62 | well-mixed formula, k 2.62 | equivalent air changes per hour, k 2.62: from the run, from the formula
+     60 | passes today |  13.4 | 0.179, 0.167, 0.234 |   8% (8-8),  36% (34-38),  65% (61-68),  83% (79-86) |  35% |  37% |  1.6,  1.7
+     60 | full output  |  97.9 | 1.304, 1.217, 1.706 |  39% (37-41),  81% (77-84),  94% (91-96),  98% (96-99) |  79% |  81% | 12.5, 12.3
+     75 | passes today |  22.1 | 0.297, 0.249, 0.467 |  13% (12-13),  49% (46-50),  76% (72-78),  89% (86-92) |  48% |  49% |  2.7,  2.8
+     75 | full output  |  97.9 | 1.316, 1.103, 2.066 |  39% (37-41),  81% (78-84),  94% (91-96),  98% (96-99) |  80% |  81% | 12.6, 12.4
+     90 | passes today |  42.5 | 0.456, 0.335, 0.818 |  18% (17-19),  59% (56-60),  82% (79-84),  93% (89-94) |  58% |  60% |  4.1,  4.3
+     90 | full output  |  97.9 | 1.051, 0.772, 1.887 |  34% (32-35),  77% (73-79),  92% (88-94),  97% (94-98) |  75% |  78% |  9.6,  9.9
+    105 | passes today |  97.9 | 0.620, 0.310, 1.357 |  23% (22-24),  64% (61-67),  85% (80-88),  93% (89-96) |  63% |  67% |  5.2,  5.8
+    105 | full output  |  97.9 | 0.620, 0.310, 1.357 |  23% (22-24),  64% (61-67),  85% (80-88),  93% (89-96) |  63% |  67% |  5.2,  5.8
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+classroom: 20 days, 9 conditions, 28800 s of the day; check at 1.8 m by tilt {60: 7.57, 75: 4.48, 90: 2.31, 105: 0.67}; output that passes: [12.9, 21.9, 42.4, 97.9] mW per fixture
+classroom: 6916 s for 28800 s of room time (240 ms a step; a whole day would take 115 min), GPU memory peak 0.8 GB
+
+classroom: 20 days, OpenFOAM diffuser air, 3 air changes per hour, Aerolamp 98 mW in the corners, 2.7 m ceiling. No reflection.
+   check against the stored run (tilt 60, full output, same days): inhaled cut for SARS-CoV-2 73.3% here, 73.3% stored
+   tilt | output      | mW per fixture | fluence rate uW/cm2: whole room, breathing zone, above 1.8 m | inhaled dose cut, mean of days (lowest to highest day): k 0.41, k 2.62, k 8.4, k 20.8 | room-air virus cut, k 2.62 | well-mixed formula, k 2.62 | equivalent air changes per hour, k 2.62: from the run, from the formula
+     60 | passes today |  12.9 | 0.171, 0.163, 0.221 |   6% (5-6),  28% (26-30),  55% (51-58),  74% (69-79) |  30% |  29% |  1.5,  1.6
+     60 | full output  |  97.9 | 1.294, 1.236, 1.672 |  31% (29-34),  73% (69-78),  89% (85-93),  95% (92-98) |  76% |  76% | 10.6, 12.2
+     75 | passes today |  21.9 | 0.290, 0.254, 0.453 |   9% (9-10),  39% (36-42),  66% (61-71),  82% (77-87) |  42% |  41% |  2.5,  2.7
+     75 | full output  |  97.9 | 1.301, 1.137, 2.030 |  31% (29-34),  73% (68-78),  89% (84-93),  95% (91-98) |  76% |  76% | 10.6, 12.3
+     90 | passes today |  42.4 | 0.446, 0.338, 0.803 |  14% (12-15),  49% (45-53),  74% (68-80),  87% (81-92) |  52% |  52% |  3.7,  4.2
+     90 | full output  |  97.9 | 1.031, 0.781, 1.855 |  26% (24-29),  68% (62-73),  86% (80-91),  94% (88-97) |  71% |  72% |  8.2,  9.7
+    105 | passes today |  97.9 | 0.601, 0.298, 1.323 |  17% (15-18),  54% (49-59),  77% (71-84),  88% (81-94) |  58% |  59% |  4.5,  5.7
+    105 | full output  |  97.9 | 0.601, 0.298, 1.323 |  17% (15-18),  54% (49-59),  77% (71-84),  88% (81-94) |  58% |  59% |  4.5,  5.7

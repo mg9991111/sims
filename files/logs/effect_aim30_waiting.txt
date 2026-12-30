@@ -1,0 +1,12 @@
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+waiting: 10 days, 5 conditions, 28800 s of the day; check at 1.8 m by tilt {105: 0.67, 110: 0.36, 115: 0.16, 120: 0.06}; setting that passes: [97.9, 97.9, 97.9, 97.9] mW per fixture
+waiting: 3264 s for 28800 s of room time (113 ms a step; a whole day would take 54 min), GPU memory peak 1.0 GB
+
+waiting: 10 days, 2 lamps, 108 m3, OpenFOAM diffuser air, 2 air changes per hour (deposition 0.87), 2.7 m ceiling. No reflection.
+   check against effect_tilt.py (15 up, 98 mW, same days): inhaled cut for SARS-CoV-2 49.76% here, 49.76% stored
+   aim   | mW per fixture | check at 1.8 m, 1.9 m at that setting | fluence rate uW/cm2: whole room, breathing zone, above 1.8 m | SARS-CoV-2 (k 2.62): inhaled cut, mean (lowest to highest day); equivalent air changes; cfm per lamp | cut at k 0.41, 8.4, 20.8
+   15 up |  97.9 | x0.67, x0.87 | 0.399, 0.168, 0.930 | 49.8% (47-51); 2.84; 90 | 15%, 73%, 84%
+   20 up |  97.9 | x0.36, x0.47 | 0.294, 0.090, 0.737 | 41.9% (39-43); 2.07; 66 | 11%, 66%, 80%
+   25 up |  97.9 | x0.16, x0.21 | 0.200, 0.041, 0.532 | 32.4% (30-33); 1.38; 44 | 8%, 57%, 73%
+   30 up |  97.9 | x0.06, x0.08 | 0.124, 0.017, 0.343 | 22.3% (21-23); 0.83; 26 | 5%, 44%, 62%

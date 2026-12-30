@@ -1,0 +1,89 @@
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+
+office: lamps at 2.60 m, 4 lamps, 97.9 mW rated, ventilation + deposition 2.87 per hour
+   scaling check, tilt 60 at 13.4 mW: equivalent air changes from its own run / from the full-output run read at k x level: k 2.62: 1.62 / 1.62, k 8.4: 5.29 / 5.29, k 20.8: 13.69 / 13.73
+   full output by tilt: eye plane mJ/cm2 per 8 h | skin plane | ICNIRP check x limit (plane that sets it) | whole-room uW/cm2 | equivalent air changes (run = particle run, else interpolated)
+      tilt  60:  128.8 |  171.0 | x 7.30 (skin) | 1.304 | 12.50 run
+      tilt  65:  125.6 |  146.8 | x 6.26 (skin) | 1.348 | 12.92 
+      tilt  70:  119.4 |  114.2 | x 5.09 (eye) | 1.350 | 12.91 
+      tilt  75:  103.6 |   88.5 | x 4.42 (eye) | 1.316 | 12.55 run
+      tilt  80:   88.0 |   63.8 | x 3.76 (eye) | 1.250 | 11.83 
+      tilt  85:   70.7 |   45.4 | x 3.02 (eye) | 1.160 | 10.80 
+      tilt  90:   54.0 |   30.3 | x 2.31 (eye) | 1.051 |  9.59 run
+      tilt  95:   39.1 |   18.6 | x 1.67 (eye) | 0.922 |  8.23 
+      tilt 100:   26.0 |   10.7 | x 1.11 (eye) | 0.778 |  6.74 
+      tilt 105:   15.7 |    5.8 | x 0.67 (eye) | 0.620 |  5.19 run
+      tilt 110:   10.3 |    3.2 | x 0.44 (eye) | 0.457 |  3.83 
+      tilt 115:    6.3 |    1.8 | x 0.27 (eye) | 0.307 |  2.57 
+      tilt 120:    2.8 |    0.8 | x 0.12 (eye) | 0.186 |  1.56 
+   tilt 60 at full output: ACGIH eye x0.88, skin x0.40 (limits 146 and 424 mJ/cm2)
+   same EYE-plane dose (= same ACGIH check):
+      tilt 60 at 68.6 mW: 75% inhaled cut, 8.57 air changes | same dose at full output: tilt 79.5 -> 11.92 air changes (81%), x1.39 | same air changes at full output: tilt 93.8 -> 47% of the dimmed lamp's dose
+      tilt 60 at 39.2 mW: 63% inhaled cut, 4.81 air changes | same dose at full output: tilt 90.9 -> 9.36 air changes (77%), x1.95 | same air changes at full output: tilt 106.5 -> 25% of the dimmed lamp's dose
+      tilt 60 at 19.6 mW: 45% inhaled cut, 2.38 air changes | same dose at full output: tilt 100.1 -> 6.71 air changes (70%), x2.82 | same air changes at full output: tilt 115.9 -> 22% of the dimmed lamp's dose
+   same ICNIRP check (larger of skin and eye planes):
+      tilt 60 at 68.6 mW: 75% inhaled cut, 8.57 air changes | same dose at full output: tilt 69.8 -> 12.91 air changes (82%), x1.51 | same air changes at full output: tilt 93.8 -> 35% of the dimmed lamp's dose
+      tilt 60 at 39.2 mW: 63% inhaled cut, 4.81 air changes | same dose at full output: tilt 85.7 -> 10.64 air changes (79%), x2.21 | same air changes at full output: tilt 106.5 -> 19% of the dimmed lamp's dose
+      tilt 60 at 19.6 mW: 45% inhaled cut, 2.38 air changes | same dose at full output: tilt 96.8 -> 7.70 air changes (73%), x3.24 | same air changes at full output: tilt 115.9 -> 16% of the dimmed lamp's dose
+
+classroom: lamps at 2.60 m, 4 lamps, 97.9 mW rated, ventilation + deposition 3.87 per hour
+   scaling check, tilt 60 at 12.9 mW: equivalent air changes from its own run / from the full-output run read at k x level: k 2.62: 1.49 / 1.48, k 8.4: 4.64 / 4.64, k 20.8: 11.11 / 11.10
+   full output by tilt: eye plane mJ/cm2 per 8 h | skin plane | ICNIRP check x limit (plane that sets it) | whole-room uW/cm2 | equivalent air changes (run = particle run, else interpolated)
+      tilt  60:  125.4 |  177.5 | x 7.57 (skin) | 1.294 | 10.62 run
+      tilt  65:  122.5 |  146.0 | x 6.23 (skin) | 1.336 | 10.93 
+      tilt  70:  115.8 |  112.5 | x 4.94 (eye) | 1.337 | 10.90 
+      tilt  75:  105.0 |   87.9 | x 4.48 (eye) | 1.301 | 10.56 run
+      tilt  80:   88.1 |   64.3 | x 3.76 (eye) | 1.235 |  9.99 
+      tilt  85:   70.7 |   45.6 | x 3.02 (eye) | 1.143 |  9.19 
+      tilt  90:   54.1 |   30.4 | x 2.31 (eye) | 1.031 |  8.24 run
+      tilt  95:   39.1 |   18.7 | x 1.67 (eye) | 0.901 |  7.11 
+      tilt 100:   26.1 |   10.8 | x 1.12 (eye) | 0.757 |  5.86 
+      tilt 105:   15.7 |    5.9 | x 0.67 (eye) | 0.601 |  4.54 run
+      tilt 110:    8.4 |    3.2 | x 0.36 (eye) | 0.442 |  3.34 
+      tilt 115:    5.0 |    1.9 | x 0.21 (eye) | 0.297 |  2.24 
+      tilt 120:    2.3 |    0.8 | x 0.10 (eye) | 0.182 |  1.37 
+   tilt 60 at full output: ACGIH eye x0.86, skin x0.42 (limits 146 and 424 mJ/cm2)
+   same EYE-plane dose (= same ACGIH check):
+      tilt 60 at 68.6 mW: 66% inhaled cut, 7.54 air changes | same dose at full output: tilt 80.1 -> 9.97 air changes (72%), x1.32 | same air changes at full output: tilt 93.2 -> 50% of the dimmed lamp's dose
+      tilt 60 at 39.2 mW: 53% inhaled cut, 4.38 air changes | same dose at full output: tilt 91.3 -> 7.96 air changes (67%), x1.82 | same air changes at full output: tilt 105.7 -> 29% of the dimmed lamp's dose
+      tilt 60 at 19.6 mW: 37% inhaled cut, 2.23 air changes | same dose at full output: tilt 100.5 -> 5.73 air changes (60%), x2.57 | same air changes at full output: tilt 115.1 -> 19% of the dimmed lamp's dose
+   same ICNIRP check (larger of skin and eye planes):
+      tilt 60 at 68.6 mW: 66% inhaled cut, 7.54 air changes | same dose at full output: tilt 68.5 -> 10.91 air changes (74%), x1.45 | same air changes at full output: tilt 93.2 -> 36% of the dimmed lamp's dose
+      tilt 60 at 39.2 mW: 53% inhaled cut, 4.38 air changes | same dose at full output: tilt 85.0 -> 9.19 air changes (70%), x2.10 | same air changes at full output: tilt 105.7 -> 20% of the dimmed lamp's dose
+      tilt 60 at 19.6 mW: 37% inhaled cut, 2.23 air changes | same dose at full output: tilt 96.3 -> 6.79 air changes (64%), x3.05 | same air changes at full output: tilt 115.1 -> 14% of the dimmed lamp's dose
+
+waiting: lamps at 2.60 m, 2 lamps, 97.9 mW rated, ventilation + deposition 2.87 per hour
+   scaling check, tilt 60 at 12.8 mW: equivalent air changes from its own run / from the full-output run read at k x level: k 2.62: 0.99 / 0.98, k 8.4: 3.01 / 3.01, k 20.8: 6.92 / 6.92
+   full output by tilt: eye plane mJ/cm2 per 8 h | skin plane | ICNIRP check x limit (plane that sets it) | whole-room uW/cm2 | equivalent air changes (run = particle run, else interpolated)
+      tilt  60:  130.9 |  178.9 | x 7.63 (skin) | 0.906 |  6.68 run
+      tilt  65:  127.4 |  145.7 | x 6.22 (skin) | 0.926 |  6.83 
+      tilt  70:  120.5 |  115.4 | x 5.14 (eye) | 0.919 |  6.78 
+      tilt  75:  104.7 |   88.8 | x 4.47 (eye) | 0.889 |  6.55 run
+      tilt  80:   87.7 |   64.0 | x 3.74 (eye) | 0.838 |  6.16 
+      tilt  85:   70.6 |   45.1 | x 3.01 (eye) | 0.772 |  5.65 
+      tilt  90:   54.1 |   29.7 | x 2.31 (eye) | 0.693 |  5.06 run
+      tilt  95:   39.1 |   18.6 | x 1.67 (eye) | 0.602 |  4.37 
+      tilt 100:   26.1 |   10.5 | x 1.11 (eye) | 0.503 |  3.62 
+      tilt 105:   15.7 |    5.6 | x 0.67 (eye) | 0.399 |  2.84 run
+      tilt 110:    8.4 |    2.8 | x 0.36 (eye) | 0.294 |  2.07 run
+      tilt 115:    3.8 |    1.3 | x 0.16 (eye) | 0.200 |  1.38 run
+      tilt 120:    1.4 |    0.6 | x 0.06 (eye) | 0.124 |  0.83 run
+   tilt 60 at full output: ACGIH eye x0.90, skin x0.42 (limits 146 and 424 mJ/cm2)
+   same EYE-plane dose (= same ACGIH check):
+      tilt 60 at 68.6 mW: 63% inhaled cut, 4.83 air changes | same dose at full output: tilt 79.0 -> 6.25 air changes (69%), x1.29 | same air changes at full output: tilt 91.7 -> 53% of the dimmed lamp's dose
+      tilt 60 at 39.2 mW: 50% inhaled cut, 2.87 air changes | same dose at full output: tilt 90.6 -> 4.98 air changes (63%), x1.74 | same air changes at full output: tilt 104.9 -> 30% of the dimmed lamp's dose
+      tilt 60 at 19.6 mW: 34% inhaled cut, 1.48 air changes | same dose at full output: tilt 100.0 -> 3.62 air changes (56%), x2.45 | same air changes at full output: tilt 114.3 -> 16% of the dimmed lamp's dose
+   same ICNIRP check (larger of skin and eye planes):
+      tilt 60 at 68.6 mW: 63% inhaled cut, 4.83 air changes | same dose at full output: tilt 68.5 -> 6.80 air changes (70%), x1.41 | same air changes at full output: tilt 91.7 -> 39% of the dimmed lamp's dose
+      tilt 60 at 39.2 mW: 50% inhaled cut, 2.87 air changes | same dose at full output: tilt 84.8 -> 5.68 air changes (66%), x1.98 | same air changes at full output: tilt 104.9 -> 22% of the dimmed lamp's dose
+      tilt 60 at 19.6 mW: 34% inhaled cut, 1.48 air changes | same dose at full output: tilt 96.2 -> 4.19 air changes (59%), x2.84 | same air changes at full output: tilt 114.3 -> 12% of the dimmed lamp's dose
+
+summary, matched on the eye plane (office / classroom / waiting, then the median)
+   68.6 mW | same dose: tilt 80 / 80 / 79 (median 80) | air changes x1.39 / 1.32 / 1.29 (median 1.32) | same air changes: tilt 94 / 93 / 92 (median 93) | dose there, % of the dimmed lamp: 47 / 50 / 53 (median 50)
+   39.2 mW | same dose: tilt 91 / 91 / 91 (median 91) | air changes x1.95 / 1.82 / 1.74 (median 1.82) | same air changes: tilt 107 / 106 / 105 (median 106) | dose there, % of the dimmed lamp: 25 / 29 / 30 (median 29)
+   19.6 mW | same dose: tilt 100 / 101 / 100 (median 100) | air changes x2.82 / 2.57 / 2.45 (median 2.57) | same air changes: tilt 116 / 115 / 114 (median 115) | dose there, % of the dimmed lamp: 22 / 19 / 16 (median 19)
+
+summary, matched on the ICNIRP check (office / classroom / waiting, then the median)
+   68.6 mW | same dose: tilt 70 / 69 / 69 (median 69) | air changes x1.51 / 1.45 / 1.41 (median 1.45) | same air changes: tilt 94 / 93 / 92 (median 93) | dose there, % of the dimmed lamp: 35 / 36 / 39 (median 36)
+   39.2 mW | same dose: tilt 86 / 85 / 85 (median 85) | air changes x2.21 / 2.10 / 1.98 (median 2.10) | same air changes: tilt 107 / 106 / 105 (median 106) | dose there, % of the dimmed lamp: 19 / 20 / 22 (median 20)
+   19.6 mW | same dose: tilt 97 / 96 / 96 (median 96) | air changes x3.24 / 3.05 / 2.84 (median 3.05) | same air changes: tilt 116 / 115 / 114 (median 115) | dose there, % of the dimmed lamp: 16 / 14 / 12 (median 14)

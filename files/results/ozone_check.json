@@ -1,0 +1,942 @@
+{
+ "C": {
+  "aerolamp": 7.115575815172183,
+  "beacon": 7.134493468600053,
+  "lumenizer_zone": 6.8551583977658215,
+  "nukit_lantern": 6.665766390841471,
+  "nukit_torch": 6.665766390841471,
+  "sterilray": 6.682365240501449,
+  "ushio_b1": 6.994357847086161,
+  "ushio_b1.5": 7.084035936531691,
+  "uvpro222_b1": 6.964957167804933,
+  "uvpro222_b2": 7.040265070632382,
+  "visium": 7.034782000583546
+ },
+ "decay": 2.7,
+ "cases": {
+  "office__T60__aerolamp": {
+   "check": {
+    "output": 0.13705685999516887,
+    "ozone_ppb": 0.2706665731132295
+   },
+   "safe": {
+    "output": 0.4231211357350412,
+    "ozone_ppb": 0.8356002598134681
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.9748487826349608
+   }
+  },
+  "office__T60__beacon": {
+   "check": {
+    "output": 1,
+    "ozone_ppb": 0.2796015231620989
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.2796015231620989
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.2796015231620989
+   }
+  },
+  "office__T60__lumenizer_zone": {
+   "check": {
+    "output": 0.08135685400777698,
+    "ozone_ppb": 0.2124275273385543
+   },
+   "safe": {
+    "output": 0.28773154022033126,
+    "ozone_ppb": 0.7512839621413585
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 2.611058772236303
+   }
+  },
+  "office__T60__nukit_lantern": {
+   "check": {
+    "output": 0.422929944337231,
+    "ozone_ppb": 0.20714155439304985
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.4897774611766002
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.4897774611766002
+   }
+  },
+  "office__T60__nukit_torch": {
+   "check": {
+    "output": 1,
+    "ozone_ppb": 0.22785667868218712
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.22785667868218712
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.22785667868218712
+   }
+  },
+  "office__T60__sterilray": {
+   "check": {
+    "output": 0.0767549333471587,
+    "ozone_ppb": 0.28184005345406776
+   },
+   "safe": {
+    "output": 0.23782027469850023,
+    "ozone_ppb": 0.8732634634743982
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 3.6719470809689767
+   }
+  },
+  "office__T60__ushio_b1": {
+   "check": {
+    "output": 0.11120618955843577,
+    "ozone_ppb": 0.2638545129688071
+   },
+   "safe": {
+    "output": 0.3255775476282318,
+    "ozone_ppb": 0.7724849273599556
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 2.3726603169885507
+   }
+  },
+  "office__T60__ushio_b1.5": {
+   "check": {
+    "output": 0.573583635316422,
+    "ozone_ppb": 0.27195747344340726
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.4741374347149562
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.4741374347149562
+   }
+  },
+  "office__T60__uvpro222_b1": {
+   "check": {
+    "output": 0.11970380846898895,
+    "ozone_ppb": 0.2511887523099826
+   },
+   "safe": {
+    "output": 0.407354127162545,
+    "ozone_ppb": 0.8547996614225515
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 2.0984190521812582
+   }
+  },
+  "office__T60__uvpro222_b2": {
+   "check": {
+    "output": 0.4471879363358788,
+    "ozone_ppb": 0.27144831506882144
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.6070117125542025
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.6070117125542025
+   }
+  },
+  "office__T60__visium": {
+   "check": {
+    "output": 0.7135037340880143,
+    "ozone_ppb": 0.2738262729037398
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.3837769304091153
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.3837769304091153
+   }
+  },
+  "office__down__aerolamp": {
+   "check": {
+    "output": 0.055101499480125694,
+    "ozone_ppb": 0.056681707744755755
+   },
+   "safe": {
+    "output": 0.6281433046251663,
+    "ozone_ppb": 0.646157283386284
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.028678135432594
+   }
+  },
+  "office__down__beacon": {
+   "check": {
+    "output": 0.5781310080009576,
+    "ozone_ppb": 0.15588768885381837
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.2696407677437017
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.2696407677437017
+   }
+  },
+  "office__down__lumenizer_zone": {
+   "check": {
+    "output": 0.02706821255746798,
+    "ozone_ppb": 0.045562590972936176
+   },
+   "safe": {
+    "output": 0.36462425721758684,
+    "ozone_ppb": 0.6137540798138915
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.6832508196174076
+   }
+  },
+  "office__down__nukit_lantern": {
+   "check": {
+    "output": 0.20354331643015214,
+    "ozone_ppb": 0.0619443708268065
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.304330163786357
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.304330163786357
+   }
+  },
+  "office__down__nukit_torch": {
+   "check": {
+    "output": 0.4776909427146255,
+    "ozone_ppb": 0.060256328657394075
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.1261408230077987
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.1261408230077987
+   }
+  },
+  "office__down__sterilray": {
+   "check": {
+    "output": 0.03549343941527924,
+    "ozone_ppb": 0.12792403987880263
+   },
+   "safe": {
+    "output": 0.19291779716727428,
+    "ozone_ppb": 0.6953066365141665
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 3.6041601486423938
+   }
+  },
+  "office__down__ushio_b1": {
+   "check": {
+    "output": 0.04228264214163686,
+    "ozone_ppb": 0.0514760968118399
+   },
+   "safe": {
+    "output": 0.5028018623777359,
+    "ozone_ppb": 0.6121253553226458
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.2174285759959642
+   }
+  },
+  "office__down__ushio_b1.5": {
+   "check": {
+    "output": 0.34581347638053395,
+    "ozone_ppb": 0.17571128313256384
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.5081099932011057
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.5081099932011057
+   }
+  },
+  "office__down__uvpro222_b1": {
+   "check": {
+    "output": 0.054084369988407065,
+    "ozone_ppb": 0.0597574290293546
+   },
+   "safe": {
+    "output": 0.5357925270830687,
+    "ozone_ppb": 0.591993286017531
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.1048927636979695
+   }
+  },
+  "office__down__uvpro222_b2": {
+   "check": {
+    "output": 0.25911260411136533,
+    "ozone_ppb": 0.15576708737238915
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.6011559642441833
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.6011559642441833
+   }
+  },
+  "office__down__visium": {
+   "check": {
+    "output": 0.4169863512194098,
+    "ozone_ppb": 0.15811589873878792
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.379187228254362
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.379187228254362
+   }
+  },
+  "classroom__T60__aerolamp": {
+   "check": {
+    "output": 0.13206714374458675,
+    "ozone_ppb": 0.21329891300118176
+   },
+   "safe": {
+    "output": 0.48921913383301396,
+    "ozone_ppb": 0.7901277070682368
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.6150793221794395
+   }
+  },
+  "classroom__T60__beacon": {
+   "check": {
+    "output": 1,
+    "ozone_ppb": 0.2277814473859885
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.2277814473859885
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.2277814473859885
+   }
+  },
+  "classroom__T60__lumenizer_zone": {
+   "check": {
+    "output": 0.08572003216462884,
+    "ozone_ppb": 0.18622651287672795
+   },
+   "safe": {
+    "output": 0.321236431291883,
+    "ozone_ppb": 0.6978851838688063
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 2.172497001856839
+   }
+  },
+  "classroom__T60__nukit_lantern": {
+   "check": {
+    "output": 0.4380537694539532,
+    "ozone_ppb": 0.17635087194434637
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.40257814049670854
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.40257814049670854
+   }
+  },
+  "classroom__T60__nukit_torch": {
+   "check": {
+    "output": 1,
+    "ozone_ppb": 0.18762489522720122
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.18762489522720122
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.18762489522720122
+   }
+  },
+  "classroom__T60__sterilray": {
+   "check": {
+    "output": 0.0768515241201843,
+    "ozone_ppb": 0.2298811194830979
+   },
+   "safe": {
+    "output": 0.27901067269005697,
+    "ozone_ppb": 0.8345870367569841
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 2.9912369613333647
+   }
+  },
+  "classroom__T60__ushio_b1": {
+   "check": {
+    "output": 0.10908830594127462,
+    "ozone_ppb": 0.21114035964338868
+   },
+   "safe": {
+    "output": 0.3834376443241695,
+    "ozone_ppb": 0.7421433619750365
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.9354994820164466
+   }
+  },
+  "classroom__T60__ushio_b1.5": {
+   "check": {
+    "output": 0.5697327083288002,
+    "ozone_ppb": 0.21969420765997902
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.38560925930408513
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.38560925930408513
+   }
+  },
+  "classroom__T60__uvpro222_b1": {
+   "check": {
+    "output": 0.12223412566618705,
+    "ozone_ppb": 0.2110811999821581
+   },
+   "safe": {
+    "output": 0.4641020120162952,
+    "ozone_ppb": 0.8014391159312114
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.7268598178433925
+   }
+  },
+  "classroom__T60__uvpro222_b2": {
+   "check": {
+    "output": 0.4468483334846389,
+    "ozone_ppb": 0.22098415730277834
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.4945395131710276
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.4945395131710276
+   }
+  },
+  "classroom__T60__visium": {
+   "check": {
+    "output": 0.7139773443286281,
+    "ozone_ppb": 0.22303569117497932
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.31238482978014614
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.31238482978014614
+   }
+  },
+  "classroom__down__aerolamp": {
+   "check": {
+    "output": 0.05598109353679907,
+    "ozone_ppb": 0.04579863582658966
+   },
+   "safe": {
+    "output": 0.1927293730699493,
+    "ozone_ppb": 0.15767363251872352
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.8181089888228784
+   }
+  },
+  "classroom__down__beacon": {
+   "check": {
+    "output": 0.588298780831108,
+    "ozone_ppb": 0.12831093898801027
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.218105056765104
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.218105056765104
+   }
+  },
+  "classroom__down__lumenizer_zone": {
+   "check": {
+    "output": 0.0322449819000845,
+    "ozone_ppb": 0.04430606920206128
+   },
+   "safe": {
+    "output": 0.102854752223252,
+    "ozone_ppb": 0.1413270996363105
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.3740454046260506
+   }
+  },
+  "classroom__down__nukit_lantern": {
+   "check": {
+    "output": 0.2076802108966149,
+    "ozone_ppb": 0.05178620688512729
+   },
+   "safe": {
+    "output": 0.7090688202214477,
+    "ozone_ppb": 0.17681022405192262
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.24935551953434282
+   }
+  },
+  "classroom__down__nukit_torch": {
+   "check": {
+    "output": 0.467575764670489,
+    "ozone_ppb": 0.04741686778070824
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.10141002028649615
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.10141002028649615
+   }
+  },
+  "classroom__down__sterilray": {
+   "check": {
+    "output": 0.03581783720302331,
+    "ozone_ppb": 0.1024995549136909
+   },
+   "safe": {
+    "output": 0.12131590718185606,
+    "ozone_ppb": 0.3471685467664497
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 2.8616902336313905
+   }
+  },
+  "classroom__down__ushio_b1": {
+   "check": {
+    "output": 0.042571013294960595,
+    "ozone_ppb": 0.041250053585040185
+   },
+   "safe": {
+    "output": 0.14887035672382207,
+    "ozone_ppb": 0.14425097541215084
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.9689704423813472
+   }
+  },
+  "classroom__down__ushio_b1.5": {
+   "check": {
+    "output": 0.34890921321108015,
+    "ozone_ppb": 0.14310856644267864
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.41015989553735865
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.41015989553735865
+   }
+  },
+  "classroom__down__uvpro222_b1": {
+   "check": {
+    "output": 0.05470316326426864,
+    "ozone_ppb": 0.048165782810571045
+   },
+   "safe": {
+    "output": 0.1884499744341077,
+    "ozone_ppb": 0.1659289883365806
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.8804935571620275
+   }
+  },
+  "classroom__down__uvpro222_b2": {
+   "check": {
+    "output": 0.2639490158405634,
+    "ozone_ppb": 0.12797243909751901
+   },
+   "safe": {
+    "output": 0.8958908286769758,
+    "ozone_ppb": 0.43436166695216344
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.48483772023162186
+   }
+  },
+  "classroom__down__visium": {
+   "check": {
+    "output": 0.42102949469490114,
+    "ozone_ppb": 0.12836996605139323
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.30489542340594566
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.30489542340594566
+   }
+  },
+  "waiting__T60__aerolamp": {
+   "check": {
+    "output": 0.13104920888740115,
+    "ozone_ppb": 0.1797220985851517
+   },
+   "safe": {
+    "output": 0.3617252559953627,
+    "ozone_ppb": 0.4960733656514867
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.3714092600098853
+   }
+  },
+  "waiting__T60__beacon": {
+   "check": {
+    "output": 0.9928572242869642,
+    "ozone_ppb": 0.19261824966296337
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.19400397655493232
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.19400397655493232
+   }
+  },
+  "waiting__T60__lumenizer_zone": {
+   "check": {
+    "output": 0.08786612017470125,
+    "ozone_ppb": 0.16155334550950853
+   },
+   "safe": {
+    "output": 0.26606535457505226,
+    "ozone_ppb": 0.4891959275123356
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.838630693927278
+   }
+  },
+  "waiting__T60__nukit_lantern": {
+   "check": {
+    "output": 0.4416494682069309,
+    "ozone_ppb": 0.1515791907146691
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.343211532281633
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.343211532281633
+   }
+  },
+  "waiting__T60__nukit_torch": {
+   "check": {
+    "output": 1,
+    "ozone_ppb": 0.1529393304319785
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.1529393304319785
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.1529393304319785
+   }
+  },
+  "waiting__T60__sterilray": {
+   "check": {
+    "output": 0.0766241087765532,
+    "ozone_ppb": 0.19568092030233855
+   },
+   "safe": {
+    "output": 0.22593993558739695,
+    "ozone_ppb": 0.5770003101467948
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 2.5537774393301196
+   }
+  },
+  "waiting__T60__ushio_b1": {
+   "check": {
+    "output": 0.10997649023600861,
+    "ozone_ppb": 0.18172412725654843
+   },
+   "safe": {
+    "output": 0.2786610323374706,
+    "ozone_ppb": 0.46045689213452684
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.6523906779218906
+   }
+  },
+  "waiting__T60__ushio_b1.5": {
+   "check": {
+    "output": 0.5780221397410145,
+    "ozone_ppb": 0.19000509886878592
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.32871595360329725
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.32871595360329725
+   }
+  },
+  "waiting__T60__uvpro222_b1": {
+   "check": {
+    "output": 0.11847303687830214,
+    "ozone_ppb": 0.17251292135037963
+   },
+   "safe": {
+    "output": 0.35053110286118405,
+    "ozone_ppb": 0.5104211571859211
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.4561365682521359
+   }
+  },
+  "waiting__T60__uvpro222_b2": {
+   "check": {
+    "output": 0.44384704485984594,
+    "ozone_ppb": 0.1866653723917044
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.4205623864199612
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.4205623864199612
+   }
+  },
+  "waiting__T60__visium": {
+   "check": {
+    "output": 0.7100469361709123,
+    "ozone_ppb": 0.18887334624434823
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.2660012129097975
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.2660012129097975
+   }
+  },
+  "waiting__down__aerolamp": {
+   "check": {
+    "output": 0.055534468861353575,
+    "ozone_ppb": 0.04303452526242702
+   },
+   "safe": {
+    "output": 0.9208779980167315,
+    "ozone_ppb": 0.7136027098449923
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.7749155820660911
+   }
+  },
+  "waiting__down__beacon": {
+   "check": {
+    "output": 0.5849256425350787,
+    "ozone_ppb": 0.11813751007893265
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.2019701334462317
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.2019701334462317
+   }
+  },
+  "waiting__down__lumenizer_zone": {
+   "check": {
+    "output": 0.030613888518737722,
+    "ozone_ppb": 0.03938577774534789
+   },
+   "safe": {
+    "output": 0.5169168598322792,
+    "ozone_ppb": 0.6650305968716174
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 1.2865329969840713
+   }
+  },
+  "waiting__down__nukit_lantern": {
+   "check": {
+    "output": 0.2028219939776214,
+    "ozone_ppb": 0.04731371692918451
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.23327705246012387
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.23327705246012387
+   }
+  },
+  "waiting__down__nukit_torch": {
+   "check": {
+    "output": 0.4917596896223599,
+    "ozone_ppb": 0.04693715425388127
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.09544733991906904
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.09544733991906904
+   }
+  },
+  "waiting__down__sterilray": {
+   "check": {
+    "output": 0.03588355748166367,
+    "ozone_ppb": 0.0961995379205828
+   },
+   "safe": {
+    "output": 0.28138700915919157,
+    "ozone_ppb": 0.7543650116575347
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 2.680880734016975
+   }
+  },
+  "waiting__down__ushio_b1": {
+   "check": {
+    "output": 0.042374293926592074,
+    "ozone_ppb": 0.03887798058429708
+   },
+   "safe": {
+    "output": 0.7173375985245853,
+    "ozone_ppb": 0.6581498980523085
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.9174897557384226
+   }
+  },
+  "waiting__down__ushio_b1.5": {
+   "check": {
+    "output": 0.35053481674177467,
+    "ozone_ppb": 0.13206914307324438
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.37676469430577153
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.37676469430577153
+   }
+  },
+  "waiting__down__uvpro222_b1": {
+   "check": {
+    "output": 0.05415039502762307,
+    "ozone_ppb": 0.04509172871405358
+   },
+   "safe": {
+    "output": 0.8753523988409413,
+    "ozone_ppb": 0.7289171736899946
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.8327128304613751
+   }
+  },
+  "waiting__down__uvpro222_b2": {
+   "check": {
+    "output": 0.2616862028957148,
+    "ozone_ppb": 0.11754237022410471
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.44917297482033014
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.44917297482033014
+   }
+  },
+  "waiting__down__visium": {
+   "check": {
+    "output": 0.41942787863673225,
+    "ozone_ppb": 0.11888110476059936
+   },
+   "safe": {
+    "output": 1,
+    "ozone_ppb": 0.2834363446392715
+   },
+   "full": {
+    "output": 1.0,
+    "ozone_ppb": 0.2834363446392715
+   }
+  }
+ }
+}

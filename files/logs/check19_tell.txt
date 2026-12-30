@@ -1,0 +1,32 @@
+Dose at the brightest point, 8 h, every fixture on, no reflection: how much higher on the 1.9 m and 2.0 m planes than on the 1.8 m plane (median over the rooms; lowest to highest)
+   ceiling 2.4 m: 60 (default) x1.62 / x3.02; 75 x1.64 / x3.06; level x1.65 / x3.16; 5 up x1.64 / x3.15; 10 up x1.65 / x3.19; 15 up x1.65 / x3.21; 20 up x1.65 / x3.23
+   ceiling 2.7 m: 60 (default) x1.33 / x1.83; 75 x1.33 / x1.85; level x1.33 / x1.85; 5 up x1.33 / x1.86; 10 up x1.33 / x1.85; 15 up x1.33 / x1.86; 20 up x1.33 / x1.86
+   ceiling 3.0 m: 60 (default) x1.22 / x1.51; 75 x1.22 / x1.52; level x1.22 / x1.52; 5 up x1.22 / x1.52; 10 up x1.22 / x1.52; 15 up x1.22 / x1.53; 20 up x1.21 / x1.49
+   ceiling 3.3 m: 60 (default) x1.16 / x1.37; 75 x1.16 / x1.38; level x1.17 / x1.38; 5 up x1.17 / x1.38; 10 up x1.17 / x1.38; 15 up x1.11 / x1.26; 20 up x1.14 / x1.29
+   ceiling 3.6 m: 60 (default) x1.15 / x1.34; 75 x1.16 / x1.36; level x1.16 / x1.36; 5 up x1.16 / x1.36; 10 up x1.16 / x1.36; 15 up x1.10 / x1.23; 20 up x1.13 / x1.28
+
+UP TO FOUR FIXTURES. Best row = the aim with the most whole-room fluence rate at a setting that conforms in every room of the group.
+   ceiling | checked at 1.8 m only (r12's table): aim, mW per fixture, whole-room uW/cm2, margin, most exposed person | that row on the 1.9 m and 2.0 m planes, multiple of the limit (highest room) || checked at 1.8 and 1.9 m: aim, mW, whole-room, margin, most exposed person, on the 2.0 m plane | whole-room kept
+   2.4 m | 20 up   69 mW  0.25   27%   41% | x1.30, x2.56 || 20 up   39 mW  0.14   34%   23%  x1.46 |  57%
+          every aim with 1.9 m included: 60 (default) none; 75 none; level none; 5 up none; 10 up none; 15 up 20 mW 0.09; 20 up 39 mW 0.14
+   2.7 m | 15 up   98 mW  0.43   31%   47% | x1.01, x1.42 || 20 up   98 mW  0.32   85%   30%  x0.75 |  75%
+          every aim with 1.9 m included: 60 (default) none; 75 none; level 20 mW 0.14; 5 up 20 mW 0.12; 10 up 39 mW 0.21; 15 up 69 mW 0.30; 20 up 98 mW 0.32
+   3.0 m | 5 up    98 mW  0.58    3%   73% | x1.18, x1.48 || 10 up   98 mW  0.49   26%   53%  x0.99 |  85%
+          every aim with 1.9 m included: 60 (default) none; 75 20 mW 0.16; level 39 mW 0.26; 5 up 69 mW 0.40; 10 up 98 mW 0.49; 15 up 98 mW 0.39; 20 up 98 mW 0.29
+   3.3 m | level   98 mW  0.61    6%   76% | x1.04, x1.12 || 5 up    98 mW  0.54   28%   59%  x0.81 |  88%
+          every aim with 1.9 m included: 60 (default) 20 mW 0.16; 75 39 mW 0.31; level 69 mW 0.43; 5 up 98 mW 0.54; 10 up 98 mW 0.45; 15 up 98 mW 0.36; 20 up 98 mW 0.27
+   3.6 m | level   98 mW  0.67   12%   53% | x0.99, x1.07 || level   98 mW  0.67    1%   53%  x1.07 | 100%
+          every aim with 1.9 m included: 60 (default) 20 mW 0.15; 75 39 mW 0.32; level 98 mW 0.67; 5 up 98 mW 0.60; 10 up 98 mW 0.53; 15 up 98 mW 0.45; 20 up 98 mW 0.36
+
+FIVE OR MORE FIXTURES. Best row = the aim with the most whole-room fluence rate at a setting that conforms in every room of the group.
+   ceiling | checked at 1.8 m only (r12's table): aim, mW per fixture, whole-room uW/cm2, margin, most exposed person | that row on the 1.9 m and 2.0 m planes, multiple of the limit (highest room) || checked at 1.8 and 1.9 m: aim, mW, whole-room, margin, most exposed person, on the 2.0 m plane | whole-room kept
+   2.4 m | 20 up   69 mW  0.41   13%   54% | x1.30, x2.54 || 20 up   39 mW  0.23   34%   31%  x1.45 |  57%
+          every aim with 1.9 m included: 60 (default) none; 75 none; level none; 5 up none; 10 up none; 15 up 20 mW 0.15; 20 up 39 mW 0.23
+   2.7 m | 20 up   98 mW  0.52   24%   57% | x0.92, x1.07 || 20 up   98 mW  0.52    8%   57%  x1.07 | 100%
+          every aim with 1.9 m included: 60 (default) none; 75 none; level 20 mW 0.22; 5 up 20 mW 0.20; 10 up 39 mW 0.34; 15 up 69 mW 0.49; 20 up 98 mW 0.52
+   3.0 m | 15 up   98 mW  0.64   14%   63% | x0.96, x1.06 || 15 up   98 mW  0.64    4%   63%  x1.06 | 100%
+          every aim with 1.9 m included: 60 (default) none; 75 20 mW 0.25; level 39 mW 0.42; 5 up 39 mW 0.37; 10 up 69 mW 0.56; 15 up 98 mW 0.64; 20 up 98 mW 0.48
+   3.3 m | 10 up   98 mW  0.69    9%   68% | x0.99, x1.11 || 10 up   98 mW  0.69    1%   68%  x1.11 | 100%
+          every aim with 1.9 m included: 60 (default) 20 mW 0.23; 75 39 mW 0.46; level 39 mW 0.37; 5 up 69 mW 0.57; 10 up 98 mW 0.69; 15 up 98 mW 0.55; 20 up 98 mW 0.41
+   3.6 m | 10 up   98 mW  0.76   14%   65% | x0.95, x1.05 || 10 up   98 mW  0.76    5%   65%  x1.05 | 100%
+          every aim with 1.9 m included: 60 (default) 20 mW 0.21; 75 39 mW 0.45; level 39 mW 0.39; 5 up 69 mW 0.61; 10 up 98 mW 0.76; 15 up 98 mW 0.64; 20 up 98 mW 0.51

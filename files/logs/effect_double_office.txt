@@ -1,0 +1,22 @@
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+gentle: below-normal priority and 14 of 20 cores, read back from Windows
+office: fields at rated output (97.9 mW a lamp)
+   base   4 lamps, 15 up | check x0.67 (skin plane x0.25, eye plane x0.67) | whole room 0.620, breathing zone 0.310, above 1.8 m 1.357 uW/cm2
+   double 8 lamps, 10 up | check x2.14 (skin plane x0.87, eye plane x2.14) | whole room 1.454, breathing zone 0.811, above 1.8 m 3.046 uW/cm2
+   double 8 lamps, 15 up | check x1.52 (skin plane x0.65, eye plane x1.52) | whole room 1.150, breathing zone 0.524, above 1.8 m 2.592 uW/cm2
+   double 8 lamps, 20 up | check x1.06 (skin plane x0.41, eye plane x1.06) | whole room 0.845, breathing zone 0.292, above 1.8 m 2.050 uW/cm2
+   double 8 lamps, 25 up | check x0.57 (skin plane x0.20, eye plane x0.57) | whole room 0.567, breathing zone 0.138, above 1.8 m 1.470 uW/cm2
+office: 20 days, 9 conditions, 28800 s of the day: off; base 15 up rated 98 mW; double 10 up today 46 mW; double 10 up step 39 mW; double 15 up today 64 mW; double 15 up step 39 mW; double 20 up today 92 mW; double 20 up step 69 mW; double 25 up today 98 mW
+office: 3782 s for 28800 s of room time (131 ms a step; a whole day would take 63 min), GPU memory peak 0.6 GB
+
+office: 20 days, 60 m2, OpenFOAM diffuser air, 2 air changes per hour (deposition 0.87 per hour), 2.7 m ceiling, lamps 0.1 m below it. No reflection.
+   check against effect_tilt.py (same lamps, 15 up, rated, same days): inhaled cut for SARS-CoV-2 64.41% here, 64.41% there
+   layout | lamps | floor per lamp | aim | output | mW per lamp | check | fluence rate uW/cm2: whole room, breathing zone, above 1.8 m | mW per m3 | inhaled dose cut, mean of days (lowest to highest day): k 0.41, k 2.62, k 5.9, k 20.8 | room-air virus cut, k 2.62 | equivalent air changes per hour, k 2.62: run, well-mixed formula | against the base layout
+   base   | 4 | 15.0 m2 | 15 up | rated |  97.9 | x0.67 | 0.620, 0.310, 1.357 |  2.4 |  23% (22-24),  64% (61-67),  80% (76-83),  93% (89-96) |  63% |  5.2,  5.8 | x1.00
+   double | 8 |  7.5 m2 | 10 up | today |  45.7 | x1.00 | 0.678, 0.378, 1.421 |  2.3 |  25% (23-26),  67% (64-70),  82% (78-85),  94% (90-97) |  66% |  5.9,  6.4 | x1.14
+   double | 8 |  7.5 m2 | 10 up | step  |  39.2 | x0.86 | 0.582, 0.324, 1.218 |  1.9 |  22% (21-23),  64% (60-67),  80% (76-83),  93% (89-96) |  63% |  5.1,  5.5 | x0.98
+   double | 8 |  7.5 m2 | 15 up | today |  64.5 | x1.00 | 0.757, 0.345, 1.706 |  3.2 |  26% (25-28),  69% (65-72),  83% (78-86),  94% (90-97) |  68% |  6.4,  7.1 | x1.23
+   double | 8 |  7.5 m2 | 15 up | step  |  39.2 | x0.61 | 0.460, 0.210, 1.037 |  1.9 |  18% (17-19),  58% (54-60),  75% (71-78),  91% (86-94) |  57% |  3.9,  4.3 | x0.76
+   double | 8 |  7.5 m2 | 20 up | today |  92.3 | x1.00 | 0.796, 0.276, 1.932 |  4.6 |  27% (25-28),  69% (65-72),  83% (78-86),  94% (89-97) |  68% |  6.4,  7.5 | x1.22
+   double | 8 |  7.5 m2 | 20 up | step  |  68.6 | x0.74 | 0.591, 0.205, 1.435 |  3.4 |  22% (20-23),  63% (59-66),  78% (74-82),  92% (87-95) |  62% |  4.8,  5.6 | x0.92
+   double | 8 |  7.5 m2 | 25 up | today |  97.9 | x0.57 | 0.567, 0.138, 1.470 |  4.8 |  20% (19-22),  60% (56-63),  76% (71-80),  90% (85-94) |  59% |  4.3,  5.4 | x0.83

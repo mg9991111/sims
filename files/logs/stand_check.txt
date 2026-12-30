@@ -1,0 +1,52 @@
+7.0 ft done, 5 s
+7.5 ft done, 7 s
+8.0 ft done, 9 s
+8.5 ft done, 12 s
+9.0 ft done, 13 s
+9.5 ft done, 16 s
+10.0 ft done, 18 s
+two stands facing, 6 m apart 19 s
+two stands facing, 10 m apart 20 s
+four at the corners of an 8 m square, aimed at its centre 22 s
+row of four, 4 m apart, aimed the same way 24 s
+eight round a 20 x 15 m hall, aimed in 26 s
+sixteen round a 20 x 15 m hall, aimed in 30 s
+ceiling 2.7 32 s
+ceiling 3.5 34 s
+ceiling 5.0 36 s
+ceiling 7.5 39 s
+wrote C:\Users\dreth\OneDrive\Desktop\naturo shots\radar_icnirp_abm\results\stand_check.json 39 s
+
+ONE STAND, open floor. Check at 1.8 m, 8 h, rated 98 mW: multiple of the ICNIRP limit (highest setting that passes, mW)
+height                   level            5 up           10 up           15 up           20 up           25 up           30 up
+ 7.0 ft 2.13 m    13.17 (  0)     9.49 (  0)     6.35 (  0)     3.83 ( 20)     2.05 ( 39)     0.94 ( 98)     0.36 ( 98)
+ 7.5 ft 2.29 m     6.26 (  0)     4.51 ( 20)     3.02 ( 20)     1.81 ( 39)     0.97 ( 98)     0.44 ( 98)     0.17 ( 98)
+ 8.0 ft 2.44 m     3.63 ( 20)     2.61 ( 20)     1.75 ( 39)     1.05 ( 69)     0.56 ( 98)     0.26 ( 98)     0.10 ( 98)
+ 8.5 ft 2.59 m     2.37 ( 39)     1.71 ( 39)     1.14 ( 69)     0.68 ( 98)     0.36 ( 98)     0.17 ( 98)     0.06 ( 98)
+ 9.0 ft 2.74 m     1.67 ( 39)     1.20 ( 69)     0.80 ( 98)     0.48 ( 98)     0.26 ( 98)     0.12 ( 98)     0.04 ( 98)
+ 9.5 ft 2.90 m     1.24 ( 69)     0.89 ( 98)     0.59 ( 98)     0.36 ( 98)     0.19 ( 98)     0.09 ( 98)     0.03 ( 98)
+10.0 ft 3.05 m     0.95 ( 98)     0.69 ( 98)     0.46 ( 98)     0.27 ( 98)     0.15 ( 98)     0.07 ( 98)     0.03 ( 98)
+
+where the peak is at 8.5 ft (m ahead of the stand, m to the side, plane that sets it):
+    0 up: x2.37  1.5 ahead, +0.0 side, eye (skin x1.29, eye x2.37), grid 0.10 m
+    5 up: x1.71  1.9 ahead, +0.0 side, eye (skin x0.79, eye x1.71), grid 0.10 m
+   10 up: x1.14  2.2 ahead, -0.0 side, eye (skin x0.44, eye x1.14), grid 0.10 m
+   15 up: x0.68  2.7 ahead, +0.0 side, eye (skin x0.22, eye x0.68), grid 0.10 m
+   20 up: x0.36  3.2 ahead, +0.0 side, eye (skin x0.10, eye x0.36), grid 0.10 m
+   25 up: x0.17  4.1 ahead, +0.0 side, eye (skin x0.04, eye x0.17), grid 0.10 m
+   30 up: x0.06  4.9 ahead, +0.2 side, eye (skin x0.02, eye x0.06), grid 0.10 m
+
+SEVERAL STANDS at 8.5 ft, rated output: check at 10 / 15 / 20 / 25 up
+   two stands facing, 6 m apart                              x1.14  x0.68  x0.36  x0.17
+   two stands facing, 10 m apart                             x1.14  x0.68  x0.36  x0.17
+   four at the corners of an 8 m square, aimed at its centre x1.14  x0.68  x0.36  x0.17
+   row of four, 4 m apart, aimed the same way                x1.14  x0.69  x0.37  x0.18
+   eight round a 20 x 15 m hall, aimed in                    x1.14  x0.68  x0.42  x0.23
+   sixteen round a 20 x 15 m hall, aimed in                  x1.70  x1.03  x0.64  x0.33
+
+ONE STAND at 8.5 ft by the long wall of a 20 x 15 m hall: well-mixed CADR for SARS-CoV-2, cfm (share of the light above 1.8 m)
+ceiling            level         10 up         15 up         20 up         25 up         30 up
+ 2.7 m        356 ( 51%)     276 ( 55%)     225 ( 58%)     168 ( 63%)     110 ( 68%)      60 ( 72%)
+ 3.5 m        497 ( 65%)     434 ( 71%)     387 ( 76%)     330 ( 81%)     265 ( 86%)     202 ( 90%)
+ 5.0 m        636 ( 73%)     606 ( 80%)     570 ( 84%)     521 ( 89%)     463 ( 93%)     399 ( 96%)
+ 7.5 m        757 ( 77%)     775 ( 85%)     762 ( 88%)     734 ( 92%)     692 ( 95%)     640 ( 97%)

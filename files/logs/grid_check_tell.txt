@@ -1,0 +1,25 @@
+
+Check at 1.8 m on a 0.05 m grid over the stored check (50 x 50 points; 0.08 to 0.35 m apart on the longer side): median (lowest to highest room)
+   ceiling 2.4 m: 60 (default) x1.056 (0.996 to 1.227); 75 x1.020 (0.996 to 1.116); level x1.015 (1.000 to 1.070); 5 up x1.007 (0.999 to 1.038); 10 up x1.005 (1.000 to 1.055); 15 up x1.003 (0.999 to 1.022); 20 up x1.003 (0.999 to 1.023)
+   ceiling 2.7 m: 60 (default) x1.015 (0.997 to 1.078); 75 x1.005 (0.999 to 1.037); level x1.003 (0.999 to 1.019); 5 up x1.003 (1.000 to 1.061); 10 up x1.003 (0.999 to 1.060); 15 up x1.001 (1.000 to 1.049); 20 up x1.001 (0.996 to 1.018)
+   ceiling 3.0 m: 60 (default) x1.008 (0.998 to 1.051); 75 x1.004 (1.000 to 1.058); level x1.001 (1.000 to 1.061); 5 up x1.001 (1.000 to 1.076); 10 up x1.002 (0.996 to 1.036); 15 up x1.001 (1.000 to 1.141); 20 up x1.001 (0.998 to 1.352)
+   ceiling 3.3 m: 60 (default) x1.006 (1.000 to 1.036); 75 x1.003 (0.999 to 1.080); level x1.002 (0.999 to 1.061); 5 up x1.001 (0.997 to 1.026); 10 up x1.001 (0.999 to 1.198); 15 up x1.001 (1.000 to 1.321); 20 up x1.001 (0.997 to 1.328)
+   ceiling 3.6 m: 60 (default) x1.008 (0.999 to 1.040); 75 x1.003 (1.000 to 1.082); level x1.001 (1.000 to 1.054); 5 up x1.001 (1.000 to 1.027); 10 up x1.001 (0.999 to 1.243); 15 up x1.001 (0.999 to 1.322); 20 up x1.001 (0.999 to 1.317)
+   all 2,268: median x1.0023, highest x1.3518, lowest x0.9957; above x1.02 in 281, above x1.05 in 81
+
+Output that conforms at the default aim, median over the rooms, mW per fixture: stored grid -> fine grid
+   2.4 m 4.3 -> 4.0; 2.7 m 11.4 -> 11.2; 3.0 m 22.0 -> 21.9; 3.3 m 36.1 -> 36.0; 3.6 m 38.8 -> 38.6
+
+UP TO FOUR FIXTURES. r12 rule (highest setting that conforms in every room; the aim with the most whole-room fluence rate). stored grid || fine grid: aim, mW, whole-room uW/cm2, margin, highest room x limit
+   2.4 m | 20 up    69 mW 0.25 margin  27% || same row on the fine grid: highest room x0.789, setting that conforms  69 mW || best row on the fine grid: 20 up    69 mW 0.25 margin  27%
+   2.7 m | 15 up    98 mW 0.43 margin  31% || same row on the fine grid: highest room x0.762, setting that conforms  98 mW || best row on the fine grid: 15 up    98 mW 0.43 margin  31%
+   3.0 m | 5 up     98 mW 0.58 margin   3% || same row on the fine grid: highest room x0.969, setting that conforms  98 mW || best row on the fine grid: 5 up     98 mW 0.58 margin   3%
+   3.3 m | level    98 mW 0.61 margin   6% || same row on the fine grid: highest room x0.948, setting that conforms  98 mW || best row on the fine grid: level    98 mW 0.61 margin   5%
+   3.6 m | level    98 mW 0.67 margin  12% || same row on the fine grid: highest room x0.893, setting that conforms  98 mW || best row on the fine grid: level    98 mW 0.67 margin  12%
+
+FIVE OR MORE FIXTURES. r12 rule (highest setting that conforms in every room; the aim with the most whole-room fluence rate). stored grid || fine grid: aim, mW, whole-room uW/cm2, margin, highest room x limit
+   2.4 m | 20 up    69 mW 0.41 margin  13% || same row on the fine grid: highest room x0.894, setting that conforms  69 mW || best row on the fine grid: 20 up    69 mW 0.41 margin  12%
+   2.7 m | 20 up    98 mW 0.52 margin  24% || same row on the fine grid: highest room x0.807, setting that conforms  98 mW || best row on the fine grid: 20 up    98 mW 0.52 margin  24%
+   3.0 m | 15 up    98 mW 0.64 margin  14% || same row on the fine grid: highest room x0.874, setting that conforms  98 mW || best row on the fine grid: 15 up    98 mW 0.64 margin  14%
+   3.3 m | 10 up    98 mW 0.69 margin   9% || same row on the fine grid: highest room x0.915, setting that conforms  98 mW || best row on the fine grid: 10 up    98 mW 0.69 margin   9%
+   3.6 m | 10 up    98 mW 0.76 margin  14% || same row on the fine grid: highest room x0.879, setting that conforms  98 mW || best row on the fine grid: 10 up    98 mW 0.76 margin  14%
